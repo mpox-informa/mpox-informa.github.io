@@ -26,6 +26,23 @@
   "validade_dias": 365
  },
  {
+  "id": "vacinometro",
+  "tema": "Vacinômetro: doses aplicadas e enviadas",
+  "pagina": "numeros.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, painel de vacinação (RNDS)",
+    "url": "https://infoms.saude.gov.br/extensions/SEIDIGI_DEMAS_VACINACAO_CALENDARIO_NACIONAL_OCORRENCIA/index.html"
+   },
+   {
+    "nome": "Ministério da Saúde, painel de distribuição de vacinas (SIES)",
+    "url": "https://infoms.saude.gov.br/extensions/SEIDIGI_DEMAS_DISTRIBUICAO_VACINA/index.html"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 7
+ },
+ {
   "id": "o-que-e",
   "tema": "O que é a mpox",
   "pagina": "sobre.html",

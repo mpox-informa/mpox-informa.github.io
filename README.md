@@ -46,3 +46,11 @@ A página https://mpox-informa.pages.dev/painel tem o passo a passo, as fichas e
 Sintomas, regra da vacina, orientações para profissionais e números nacionais ficam fora do painel de propósito: mudam no código, com revisão.
 
 Tudo aqui é público, inclusive fichas em revisão e o histórico. Nada de dado de paciente, resposta da pesquisa ou contato pessoal.
+
+## Contador de acessos
+
+`functions/api/conta.js` soma visitas, páginas vistas e cliques (pesquisa, WhatsApp, telefone, mapa) em um banco D1 da Cloudflare, `mpox-informa-acessos`, ligado ao projeto com o nome `DB`. Só totais por dia: sem cookie, IP ou identificação. Os números aparecem em `/painel`; no rodapé, a partir de 100 visitas.
+
+## Vacinômetro
+
+`dados/vacinometro.json`, lido nos dois painéis do Ministério indicados em `informacoes.json` (id `vacinometro`). Rever a cada 7 dias.

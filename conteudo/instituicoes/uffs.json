@@ -4,7 +4,7 @@
   "logo": "img/marcas/uffs.webp",
   "papel": "Parceria",
   "url": "https://www.uffs.edu.br/",
-  "quem_somos": true,
+  "quem_somos": false,
   "pesquisa": true,
   "ordem": 7
 }

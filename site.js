@@ -82,3 +82,22 @@ var f=document.querySelector('form.cor');if(f){var q=new URLSearchParams(locatio
 f.addEventListener('submit',function(ev){ev.preventDefault();var t='Correção no site: '+f.pagina.value,c='Página: '+f.pagina.value+'\n\nO que está errado ou desatualizado:\n'+f.erro.value+'\n\nInformação correta e fonte:\n'+f.fonte.value+'\n';
 location.href='mailto:'+f.dataset.email+'?subject='+encodeURIComponent(t)+'&body='+encodeURIComponent(c);document.getElementById('ok').hidden=false})}
 })();
+
+/* contador de acessos: só totais, sem cookie nem identificação (functions/api/conta.js) */
+(function(){
+if(!/^https?:$/.test(location.protocol)||navigator.webdriver||!window.fetch)return;
+var U='/api/conta',P=(location.pathname.replace(/^\/|\.html$|\/$/g,'')||'index'),F=function(n){return Number(n).toLocaleString('pt-BR')},D=function(s){return s.split('-').reverse().join('/')};
+function manda(o){var s=JSON.stringify(o);try{if(navigator.sendBeacon&&navigator.sendBeacon(U,s))return}catch(e){}fetch(U,{method:'POST',body:s,keepalive:true}).catch(function(){})}
+if(P!=='painel'){var v=0;try{if(!sessionStorage.getItem('visita')){sessionStorage.setItem('visita','1');v=1}}catch(e){}manda({p:P,v:v})}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,c=/forms\.gle|docs\.google\.com\/forms/.test(h)?'pesquisa':/wa\.me/.test(h)?'whatsapp':/^tel:/.test(h)?'ligar':/google\.com\/maps/.test(h)?'mapa':'';if(c)manda({c:c})});
+var R=document.getElementById('visitas'),A=document.getElementById('ac');
+fetch(U).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(x){
+if(!x.ligado)throw 0;
+if(R&&x.visitas.total>=100){R.textContent=F(x.visitas.total)+' visitas desde '+D(x.desde);R.hidden=false}
+if(!A)return;
+var N=JSON.parse(A.dataset.n),C={pesquisa:'Abrir o formulário da pesquisa',whatsapp:'Compartilhar no WhatsApp',ligar:'Ligar para um serviço',mapa:'Ver um local no mapa'};
+function tab(t,l,n){return '<div><h3>'+t+'</h3>'+(l.length?'<table><thead><tr><th></th><th class="n">Hoje</th><th class="n">30 dias</th><th class="n">Total</th></tr></thead><tbody>'+l.map(function(r){return '<tr><td>'+(n[r.nome]||r.nome).replace(/</g,'&lt;')+'</td><td class="n">'+F(r.hoje)+'</td><td class="n">'+F(r.mes)+'</td><td class="n">'+F(r.total)+'</td></tr>'}).join('')+'</tbody></table>':'<p>Ainda sem registro.</p>')+'</div>'}
+document.getElementById('ac-st').textContent=x.desde?'Contando desde '+D(x.desde)+'.':'O contador está ligado e ainda não registrou visitas.';
+A.innerHTML='<ul class="nums"><li><b>'+F(x.visitas.hoje)+'</b>visitas hoje</li><li><b>'+F(x.visitas.mes)+'</b>nos últimos 30 dias</li><li><b>'+F(x.visitas.total)+'</b>no total</li></ul><div class="duas" style="margin-top:2rem">'+tab('Cliques',x.cliques,C)+tab('Páginas mais vistas',x.paginas.slice(0,15),N)+'</div>'
+}).catch(function(){var s=document.getElementById('ac-st');if(s)s.textContent='Os números não carregaram agora. Tente de novo mais tarde.'})
+})();

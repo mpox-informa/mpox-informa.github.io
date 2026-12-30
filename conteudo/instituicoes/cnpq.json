@@ -4,7 +4,7 @@
   "logo": "img/marcas/cnpq.webp",
   "papel": "Apoio",
   "url": "https://www.gov.br/cnpq/pt-br",
-  "quem_somos": true,
+  "quem_somos": false,
   "pesquisa": true,
   "ordem": 13
 }

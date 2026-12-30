@@ -51,7 +51,7 @@
   "nome": "Universidade Federal da Fronteira Sul (UFFS)",
   "logo": "img/marcas/uffs.webp",
   "url": "https://www.uffs.edu.br/",
-  "quem_somos": true,
+  "quem_somos": false,
   "pesquisa": true,
   "papel": "Parceria"
  },
@@ -99,7 +99,7 @@
   "nome": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
   "logo": "img/marcas/cnpq.webp",
   "url": "https://www.gov.br/cnpq/pt-br",
-  "quem_somos": true,
+  "quem_somos": false,
   "pesquisa": true,
   "papel": "Apoio"
  }
