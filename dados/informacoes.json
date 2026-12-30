@@ -187,6 +187,31 @@
   "validade_dias": 30
  },
  {
+  "id": "festas",
+  "tema": "Festas e aglomerações",
+  "pagina": "festas.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   },
+   {
+    "nome": "Agência Gov, ações para festas e Carnaval, dezembro de 2026",
+    "url": "https://agenciagov.ebc.com.br/noticias/202612/ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros-para-reforcar-prevencao-a-mpox"
+   },
+   {
+    "nome": "OMS, saúde pública e eventos, 2022",
+    "url": "https://www.MoPH.gov.lb/userfiles/files/Prevention/CommunicableDiseases/Public%20Health%20Advice%20for%20Gatherings%20during%20the%20current%20Monkeypox%20Outbreak/WHO-MPX-Gatherings-2022_1-eng.pdf"
+   },
+   {
+    "nome": "CDC, encontros sociais e mpox",
+    "url": "https://stacks.cdc.gov/view/cdc/129901/cdc_129901_DS1.pdf"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 15
+ },
+ {
   "id": "elegibilidade",
   "tema": "Classificador da vacina",
   "pagina": "vacina.html",

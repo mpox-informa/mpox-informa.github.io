@@ -1,0 +1,95 @@
+[
+ {
+  "nome": "Réveillon",
+  "onde": "Todo o país",
+  "ini": "2026-12-31",
+  "fim": "2027-01-01",
+  "ufs": []
+ },
+ {
+  "nome": "Lavagem do Bonfim",
+  "onde": "Salvador",
+  "ini": "2027-01-14",
+  "fim": "2027-01-14",
+  "ufs": [
+   "BA"
+  ],
+  "url": "https://aloalobahia.com/noticias/2026/12/15/veja-os-feriados-de-2027-e-as-possibilidades-de-folgas-prolongadas-em-salvador/",
+  "f": "Alô Alô Bahia"
+ },
+ {
+  "nome": "Carnaval de rua do Rio",
+  "onde": "Rio de Janeiro",
+  "ini": "2027-01-16",
+  "fim": "2027-02-09",
+  "ufs": [
+   "RJ"
+  ],
+  "url": "https://benway.com.br/blog/carnaval-2027-data",
+  "f": "imprensa, com previsão da prefeitura",
+  "nota": "início previsto pela prefeitura"
+ },
+ {
+  "nome": "Carnaval de Belo Horizonte",
+  "onde": "Belo Horizonte",
+  "ini": "2027-01-23",
+  "fim": "2027-02-14",
+  "ufs": [
+   "MG"
+  ],
+  "url": "https://voyagevoyage.com.br/carnaval/",
+  "f": "imprensa, com dados da prefeitura"
+ },
+ {
+  "nome": "Pré-Carnaval de Salvador",
+  "onde": "Salvador",
+  "ini": "2027-01-29",
+  "fim": "2027-02-03",
+  "ufs": [
+   "BA"
+  ],
+  "url": "https://aloalobahia.com/noticias/2026/10/28/faltam-99-dias-para-o-carnaval-de-salvador-2027-confira-o-calendario-da-folia/",
+  "f": "Alô Alô Bahia"
+ },
+ {
+  "nome": "Carnaval de rua de São Paulo",
+  "onde": "São Paulo",
+  "ini": "2027-01-30",
+  "fim": "2027-02-14",
+  "ufs": [
+   "SP"
+  ],
+  "url": "https://prefeitura.sp.gov.br/w/carnaval-de-rua-2027-tem-780-blocos-inscritos-alta-de-quase-14-em-rela%C3%A7%C3%A3o-a-2026-veja-hor%C3%A1rios-e-trajetos",
+  "f": "Prefeitura de São Paulo",
+  "nota": "30 e 31/01, 6 a 9/02, 13 e 14/02"
+ },
+ {
+  "nome": "Festa de Iemanjá",
+  "onde": "Salvador",
+  "ini": "2027-02-02",
+  "fim": "2027-02-02",
+  "ufs": [
+   "BA"
+  ],
+  "url": "https://aloalobahia.com/noticias/2026/12/15/veja-os-feriados-de-2027-e-as-possibilidades-de-folgas-prolongadas-em-salvador/",
+  "f": "Alô Alô Bahia"
+ },
+ {
+  "nome": "Carnaval de Salvador",
+  "onde": "Salvador",
+  "ini": "2027-02-04",
+  "fim": "2027-02-09",
+  "ufs": [
+   "BA"
+  ],
+  "url": "https://aloalobahia.com/noticias/2026/10/28/faltam-99-dias-para-o-carnaval-de-salvador-2027-confira-o-calendario-da-folia/",
+  "f": "Alô Alô Bahia"
+ },
+ {
+  "nome": "Carnaval",
+  "onde": "Todo o país",
+  "ini": "2027-02-06",
+  "fim": "2027-02-09",
+  "ufs": []
+ }
+]
