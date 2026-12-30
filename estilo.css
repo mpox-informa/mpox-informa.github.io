@@ -1,0 +1,97 @@
+@font-face{font-family:"Fira Sans";font-weight:400;font-display:swap;src:url(fontes-tipograficas/fira-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Fira Sans";font-weight:400;font-style:italic;font-display:swap;src:url(fontes-tipograficas/fira-sans-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Fira Sans";font-weight:600;font-display:swap;src:url(fontes-tipograficas/fira-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Fira Cartaz";font-weight:700;font-display:swap;src:url(fontes-tipograficas/fira-sans-extra-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Fira Cartaz";font-weight:800;font-display:swap;src:url(fontes-tipograficas/fira-sans-extra-condensed-latin-800-normal.woff2) format("woff2")}
+:root{--ameixa:#430f3a;--roxo:#70116a;--carmim:#c3123f;--coral:#e62f4b;--laranja:#ff7a1c;--limao:#c6cf2e;--ouro:#ecc238;--lilas:#f6eef6;--linha:#ddcbdc;--tinta:#2a1026;--suave:#62475e;--w:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:400 1.09rem/1.58 "Fira Sans",system-ui,sans-serif}
+img,svg{max-width:100%}a{color:var(--roxo);text-underline-offset:.16em}a:hover{color:var(--carmim)}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Fira Cartaz","Fira Sans",sans-serif;font-weight:800;line-height:1;color:var(--ameixa);margin:0;text-wrap:balance}
+h1{font-size:clamp(2.7rem,5.6vw,4.5rem);letter-spacing:-.005em}h2{font-size:clamp(2.1rem,3.7vw,3rem)}h3{font-size:1.6rem;line-height:1.08}
+p{margin:0 0 1em;max-width:66ch}ul,ol{max-width:66ch}li{margin:.3em 0}
+.w{width:min(var(--w),100% - 2.5rem);margin-inline:auto}
+.pular{position:absolute;left:-999px}.pular:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99}
+.aviso-teste{background:var(--ameixa);color:#fff;font-size:.95rem;padding:.5rem 0}.aviso-teste p{margin-block:0;max-width:none}
+/* topo */
+.topo{background:#fff;border-bottom:1px solid var(--linha);position:sticky;top:0;z-index:20}
+.topo .w{display:flex;align-items:center;gap:1.6rem;min-height:72px}
+.marca{display:flex;align-items:center;gap:.6rem;text-decoration:none;font:800 1.75rem/1 "Fira Cartaz";color:var(--ameixa)}.gente .vir:last-child{z-index:2}.marca img{width:94px;height:auto;display:block}
+.menu{margin-left:auto;display:flex;align-items:center;gap:1.35rem}.menu a{color:var(--tinta);text-decoration:none;font-weight:600;font-size:1rem;padding:.35rem 0;border-bottom:3px solid transparent}
+.menu a:hover{border-color:var(--laranja)}.menu a[aria-current]{border-color:var(--carmim)}
+.menu a.b{color:#fff;border:0;padding:.7rem 1.1rem}.abre{display:none}
+.b{display:inline-block;background:var(--carmim);color:#fff;text-decoration:none;font:600 1.06rem/1.2 "Fira Sans";padding:.95rem 1.4rem;border-radius:10px;border:0;cursor:pointer}
+.b:hover{background:#9c0b30;color:#fff}.b.esc{background:var(--ameixa)}.b.esc:hover{background:var(--roxo)}
+.b.cla{background:#fff;color:var(--ameixa);box-shadow:inset 0 0 0 3px var(--ameixa)}.b.cla:hover{background:var(--ameixa);color:#fff}
+/* cartaz */
+.cartaz{position:relative;overflow:hidden;background:radial-gradient(60% 90% at 0 0,#c4ce2c 0,#c4ce2c00 100%),radial-gradient(60% 90% at 100% 0,#f0c437 0,#f0c43700 100%),radial-gradient(60% 80% at 0 100%,#dd4a66 0,#dd4a6600 100%),radial-gradient(60% 90% at 100% 100%,#7a2270 0,#7a227000 100%),linear-gradient(#e0b03a,#ec8a3c 55%,#dc6248)}
+.capa .w{position:relative;min-height:600px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:1rem}
+.capa .txt{align-self:center;padding:2.6rem 0 7.5rem;position:relative;z-index:3}.capa .txt img{width:min(430px,84%);display:block;margin:0 0 1.1rem -10px}
+.capa h1{font-size:clamp(2.3rem,3.9vw,3.4rem)}.capa .txt p{font-size:1.2rem;margin:1rem 0 0;max-width:34ch;font-weight:600;color:var(--ameixa)}
+.gente{position:relative;align-self:end;margin-right:-5%}.gente>*{display:block;width:100%;height:auto}.gente .fita{position:absolute;inset:0;height:100%;overflow:visible}
+.vir{position:absolute;pointer-events:none}.turvo{filter:blur(7px);opacity:.75}
+.portas{position:relative;z-index:5;margin-top:-64px;background:#fff;border:4px solid var(--ameixa);border-radius:26px;display:grid;grid-template-columns:1.12fr 1fr 1fr;overflow:hidden}
+.portas>*{padding:1.6rem 1.6rem 1.7rem;color:inherit;text-decoration:none;border-left:2px solid var(--linha)}.portas>:first-child{border:0;background:var(--carmim);color:#fff}
+.portas h2{font-size:2rem;margin-bottom:.35rem}.portas :first-child h2{color:#fff}.portas p{margin:0;font-size:1.03rem;line-height:1.42}.portas a:hover h2{text-decoration:underline;text-decoration-thickness:3px}
+.portas a:not(:first-child):hover{background:var(--lilas);color:inherit}.portas a:first-child:hover{background:#9c0b30;color:#fff}
+.sel{display:flex;gap:.5rem;margin-top:.7rem}select,input,textarea{font:400 1.05rem/1.3 "Fira Sans";color:var(--tinta);padding:.75rem .8rem;border:2px solid var(--ameixa);border-radius:10px;background:#fff;width:100%}
+.sel .b{padding:.75rem 1rem}
+/* secoes */
+section{padding:4.6rem 0}.lil{background:var(--lilas)}.cab{margin-bottom:2rem}.cab p{margin:.8rem 0 0}
+.duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3.2rem;align-items:start}.duas.l{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.duas.r{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}.duas.i{grid-template-columns:minmax(0,15rem) minmax(0,1fr)}.passos+.fonte{margin-top:1.2rem}
+.nums{display:flex;gap:2.4rem;flex-wrap:wrap;margin:1.4rem 0 1rem;padding:0;list-style:none}.nums b{display:block;font:800 3.5rem/1 "Fira Cartaz";color:var(--ameixa)}.nums li{margin:0;color:var(--suave)}.nums li:first-child b{color:var(--carmim);font-size:4.6rem;line-height:.78}
+.fonte{font-size:.94rem;color:var(--suave);line-height:1.45;max-width:none}.fonte a{color:inherit}.fonte .venc{color:var(--carmim);font-weight:600}
+figure{margin:0}figcaption{font-weight:600;color:var(--ameixa);margin-bottom:.6rem}
+.graf{position:relative}.graf svg{display:block;width:100%;height:auto;overflow:visible}.graf text{font:400 13px "Fira Sans";fill:var(--suave)}.graf .bar{fill:var(--carmim)}.graf .rec{fill:#e79bb0}.graf g.s:hover rect.bar,.graf g.s:focus rect.bar{fill:var(--ameixa)}.graf g.s{outline:0}
+.dica{position:absolute;pointer-events:none;background:var(--ameixa);color:#fff;font-size:.92rem;line-height:1.3;padding:.45rem .65rem;border-radius:8px;transform:translate(-50%,-112%);white-space:nowrap;opacity:0;z-index:4}.dica.on{opacity:1}
+details.tab{margin-top:.8rem}summary{cursor:pointer;font-weight:600;color:var(--roxo)}
+table{border-collapse:collapse;width:100%;font-size:1.02rem}th{text-align:left;color:var(--ameixa);border-bottom:3px solid var(--ameixa);padding:.6rem .7rem .5rem 0;vertical-align:bottom;line-height:1.2}td{border-bottom:1px solid var(--linha);padding:.62rem .7rem .62rem 0}.n{text-align:right;font-variant-numeric:tabular-nums}
+.rola{overflow-x:auto}
+/* contato */
+.risco{list-style:none;padding:0;margin:0;max-width:none;border-top:3px solid var(--ameixa)}.risco li{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--linha);margin:0}.risco b{font:800 1.6rem/1.05 "Fira Cartaz";color:var(--ameixa)}.risco p{margin:0}
+/* mapa */
+.mapa{position:relative}.mapa svg{width:100%;height:auto;display:block}.mapa path{stroke:#b795b4;stroke-width:1.1;transition:none}.mapa a:hover path,.mapa a:focus path{stroke:var(--ameixa);stroke-width:2.6}.mapa a:focus{outline:0}
+.leg{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.94rem;color:var(--suave);margin:.6rem 0 0;padding:0;list-style:none}.leg i{box-shadow:inset 0 0 0 1px #b795b4;display:inline-block;width:18px;height:14px;border-radius:3px;margin-right:.4rem;vertical-align:-1px}.leg li{margin:0}
+.ufs{columns:3;column-gap:2rem;list-style:none;padding:0;margin:0;max-width:none}.ufs a{display:flex;justify-content:space-between;gap:.5rem;padding:.42rem 0;border-bottom:1px solid var(--linha);text-decoration:none;color:var(--tinta);break-inside:avoid}.ufs li{margin:0;break-inside:avoid}.ufs a:hover{color:var(--carmim)}.ufs span{color:var(--suave);font-variant-numeric:tabular-nums}
+/* interna */
+.titulo .w{padding:3.4rem 0 3.6rem;position:relative}.titulo h1{max-width:17ch}.titulo p{font-weight:600;font-size:1.2rem;color:var(--ameixa);margin:1rem 0 0;max-width:46ch}
+.volta{display:inline-block;margin-bottom:1rem;color:var(--ameixa);font-weight:600}
+.passos{list-style:none;padding:0;margin:0;counter-reset:p;max-width:none}.passos>li{counter-increment:p;display:grid;grid-template-columns:4.2rem 1fr;gap:1.2rem;padding:1.7rem 0;border-bottom:1px solid var(--linha);margin:0}.passos>li:before{content:counter(p);font:800 4rem/.85 "Fira Cartaz";color:var(--carmim)}.passos h3{margin-bottom:.5rem}.passos p:last-child,.passos ul:last-child{margin-bottom:0}
+.quadro{border:4px solid var(--ameixa);border-radius:22px;padding:1.6rem 1.7rem;background:#fff}.quadro h2,.quadro h3{margin-bottom:.8rem}.quadro.urg{background:var(--carmim);border-color:var(--carmim);color:#fff}.quadro.urg h2,.quadro.urg a{color:#fff}.quadro>:last-child{margin-bottom:0}
+.fixo{position:sticky;top:96px}
+.sim-nao{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem}.sim-nao ul{padding:0;list-style:none;margin:.8rem 0 0}.sim-nao li{padding:.55rem 0 .55rem 2rem;border-bottom:1px solid var(--linha);position:relative;margin:0}.sim-nao svg{position:absolute;left:0;top:.8rem;width:20px;height:20px}
+.indice{list-style:none;padding:0;margin:0}.indice li{margin:0}.indice a{display:block;padding:.5rem 0;border-bottom:1px solid var(--linha);text-decoration:none;font-weight:600}
+.texto>section{padding:0 0 3.2rem}.texto h2{margin-bottom:1rem}
+.fases{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;list-style:none;padding:0;margin:1.4rem 0;max-width:none}.fases svg{display:block;width:100%;max-width:130px;margin-bottom:.5rem}.fases b{display:block;color:var(--ameixa)}.fases li{margin:0;font-size:1rem;line-height:1.35}
+.duv details{border-bottom:1px solid var(--linha);padding:.95rem 0}.duv summary{font:700 1.5rem/1.15 "Fira Cartaz";color:var(--ameixa)}.duv details p{margin:.7rem 0 0}
+.uf-n{display:flex;gap:2.6rem;flex-wrap:wrap;align-items:flex-end}.uf-n div b{display:block;font:800 5rem/.85 "Fira Cartaz";color:var(--carmim)}.uf-n div+div b{color:var(--ameixa);font-size:3.4rem}.uf-n span{color:var(--suave);display:block;margin-top:.5rem;line-height:1.35;max-width:22ch}
+.pend{background:var(--lilas);border-left:6px solid var(--laranja);padding:1rem 1.2rem;border-radius:0 12px 12px 0}.pend p:last-child{margin:0}
+/* pesquisa */
+.capa.pq .w{min-height:560px}.pq .txt{padding-bottom:3rem}.pilula{display:inline-block;background:#fff;border:4px solid var(--ameixa);border-radius:26px;padding:.9rem 1.4rem;font:800 clamp(1.6rem,2.7vw,2.3rem)/1.02 "Fira Cartaz";color:var(--ameixa);text-transform:uppercase}
+.pq .b{margin-top:1.3rem;font-size:1.2rem;padding:1.1rem 1.7rem}.marcas{display:flex;flex-wrap:wrap;gap:1.6rem 2.6rem;align-items:center;margin:1rem 0 2.2rem;padding:0;list-style:none;max-width:none}.marcas li{margin:0}.marcas img{height:58px;width:auto;display:block}
+dl{margin:0}dt{font:700 1.4rem/1.1 "Fira Cartaz";color:var(--ameixa);margin-top:1.2rem}dd{margin:.3rem 0 0}
+.chama .w{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;align-items:end;position:relative}.chama .t{padding:3.6rem 0}.chama h2{font-size:clamp(2.4rem,4.4vw,3.6rem)}.chama p{font-weight:600;color:var(--ameixa);margin:1rem 0 1.4rem}
+/* cuidometro */
+.cuid{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:3rem;align-items:center}.lado{text-align:center}.termo{width:min(210px,56%);height:auto}.nivel{transition:clip-path .5s cubic-bezier(.3,1.3,.5,1)}
+.conta{margin:.8rem auto 0;max-width:22ch}.conta b{display:block;font:800 2.8rem/1 "Fira Cartaz";color:var(--ameixa)}.conta span{font-weight:600;color:var(--carmim);display:block;margin-top:.3rem;line-height:1.3;min-height:2.6em}
+.cu{margin-top:1rem;border-top:3px solid var(--ameixa)}.it{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid var(--linha)}.it label{display:flex;flex:1;gap:.9rem;align-items:center;padding:.85rem 0;color:var(--tinta);cursor:pointer;line-height:1.35}.it a{font-size:.98rem;white-space:nowrap}
+.it input{appearance:none;flex:none;width:30px;height:30px;padding:0;border:3px solid var(--ameixa);border-radius:9px;background:#fff;cursor:pointer}.it input:checked{background:var(--carmim) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4L16 6' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/82% no-repeat;border-color:var(--carmim)}
+.barra{height:34px;border:4px solid var(--ameixa);border-radius:20px;margin:1rem 0 .7rem;overflow:hidden}.barra i{display:block;height:100%;background:linear-gradient(90deg,var(--limao),var(--laranja),var(--carmim))}
+/* checagem, perfil, tabela */
+.chk .it,.dat label{font-weight:600}.chk .it:first-of-type{border-top:3px solid var(--ameixa);margin-top:1rem}.dat label{margin-top:1rem;max-width:260px}
+.resp{margin:1.3rem 0;padding:1.1rem 1.3rem;border:4px solid var(--ameixa);border-radius:18px;background:#fff}.resp p{margin:0}.resp p+p{margin-top:.6rem}.resp h3{margin-bottom:.4rem}.resp.urg{background:var(--carmim);border-color:var(--carmim);color:#fff}.resp.urg h3,.resp.urg a{color:#fff}.resp dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;align-items:baseline}.resp dt{margin:0;font-size:1.7rem;color:var(--carmim)}.resp dd{margin:0}.resp dl{margin-bottom:.9rem}
+.perf{list-style:none;padding:0;margin:0;max-width:none}.perf li{display:grid;grid-template-columns:1fr auto;align-items:end;margin:0 0 1.3rem}.perf span{font-weight:600}.perf b{font:800 2.3rem/1 "Fira Cartaz";color:var(--ameixa)}.perf i{grid-column:1/-1;height:16px;background:#e6d6e6;border-radius:4px;margin-top:.4rem}.perf u{display:block;height:100%;background:var(--carmim);border-radius:4px}
+.ord button{font:600 1em "Fira Sans";color:inherit;background:none;border:0;padding:.4rem 0;cursor:pointer}.ord button:after{content:"";display:inline-block;margin-left:.4em;border:5px solid transparent;border-top-color:#b795b4;vertical-align:-2px}.ord [aria-sort=descending] button:after{border-top-color:var(--carmim)}.ord [aria-sort=ascending] button:after{border-top-color:transparent;border-bottom-color:var(--carmim);vertical-align:4px}
+/* corrigir */
+form.cor{display:grid;gap:1.1rem;max-width:620px}label{font-weight:600;color:var(--ameixa);display:grid;gap:.35rem}label small{font-weight:400;color:var(--suave)}textarea{min-height:8rem;resize:vertical}
+.corrige{border-top:1px solid var(--linha);padding:1.5rem 0}.corrige p{margin:0;max-width:none}
+/* rodape */
+.pe{background:var(--ameixa);color:#f3e4f1;padding:3rem 0}.pe a{color:#fff}.pe .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.4rem}.pe p{font-size:1rem}.pe img{width:130px;margin-bottom:.8rem}.pe ul{list-style:none;padding:0;margin:0}.pe b{color:#fff}
+@media(max-width:960px){.menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1.25rem 1.2rem;border-bottom:3px solid var(--ameixa)}.menu.on{display:flex}.menu a{padding:.85rem 0;border-bottom:1px solid var(--linha);font-size:1.12rem}.menu a.b{margin-top:1rem;text-align:center}.abre{display:block;margin-left:auto;background:none;border:2px solid var(--ameixa);border-radius:10px;font:600 1rem "Fira Sans";color:var(--ameixa);padding:.55rem .9rem}
+.capa .w,.capa.pq .w{grid-template-columns:1fr;min-height:0}.capa .txt{padding:2rem 0 0}.pq .txt{padding-bottom:0}.gente{margin:0 -1rem;margin-top:-1rem}.capa .txt img{width:min(330px,78%)}
+.portas{grid-template-columns:1fr;margin-top:-30px}.portas>*{border-left:0;border-top:2px solid var(--linha)}
+.duas,.duas.l,.duas.r,.duas.i,.cuid,.sim-nao,.chama .w,.pe .w{grid-template-columns:1fr;gap:2rem}.chama .t{padding:2.6rem 0 0}.fixo{position:static}.ufs{columns:2}.fases{grid-template-columns:repeat(2,1fr)}section{padding:3.2rem 0}}
+@media(max-width:560px){.graf text{font-size:23px}.graf svg{margin-bottom:.6rem}.titulo .so-g,.titulo .turvo{display:none}.nums{flex-wrap:wrap!important}.capa .txt img{margin-bottom:.2rem}.it{display:block;padding-bottom:.2rem}.it a{display:inline-block;margin:0 0 .8rem 2.85rem}body{font-size:1.04rem}.ufs{columns:1}.risco li{grid-template-columns:1fr;gap:.2rem}.passos>li{grid-template-columns:2.7rem 1fr;gap:.8rem}.passos>li:before{font-size:2.9rem}.nums{gap:1.1rem;flex-wrap:nowrap}.nums b{font-size:2.6rem}.nums li:first-child b{font-size:3.2rem;line-height:.85}.nums li{font-size:.95rem;line-height:1.3}.marca span{font-size:1.5rem}.marca img{width:78px}.marcas img{height:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nivel{transition:none}}
+@media print{.topo,.portas .sel,.corrige,.aviso-teste{display:none}}

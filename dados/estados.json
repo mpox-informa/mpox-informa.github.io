@@ -1,0 +1,538 @@
+[
+ {
+  "uf": "AC",
+  "nome": "Acre",
+  "em": "no",
+  "populacao": 887794,
+  "ministerio": 0,
+  "secretaria": {
+   "casos": 1,
+   "data": "2026-12-17",
+   "fonte": "Governo do Acre",
+   "url": "https://agencia.ac.gov.br/nota-publica-sobre-confirmacao-de-um-caso-de-mpox-no-acre/",
+   "oficial": true
+  },
+  "vacina": {
+   "texto": "A vacina não é aplicada nas UBS. Quem faz parte do público indicado deve procurar o serviço de referência onde já faz acompanhamento.",
+   "locais": [],
+   "data": "2026-12-21",
+   "fonte": "Governo do Acre",
+   "url": "https://agencia.ac.gov.br/acre-recebe-doses-de-vacina-contra-a-mpox-destinadas-a-pacientes-de-grupos-prioritarios-entenda/"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Notícia do governo do estado",
+   "url": "https://agencia.ac.gov.br/acre-recebe-doses-de-vacina-contra-a-mpox-destinadas-a-pacientes-de-grupos-prioritarios-entenda/"
+  }
+ },
+ {
+  "uf": "AL",
+  "nome": "Alagoas",
+  "em": "em",
+  "populacao": 3221128,
+  "ministerio": 6,
+  "secretaria": {
+   "casos": 12,
+   "data": "2026-12-25",
+   "fonte": "Secretaria da Saúde de Alagoas",
+   "url": "https://www.saude.al.gov.br/boletim-epidemiologico-monkeypox/",
+   "oficial": true
+  },
+  "vacina": {
+   "texto": "Nos casos de prevenção, a vacina é aplicada nos Serviços de Assistência Especializada (SAE), que entram em contato com seus pacientes para agendar: não é preciso ir por conta própria. Depois de uma exposição de alto risco, a aplicação é no CRIE de Alagoas, após avaliação.",
+   "locais": [],
+   "data": "2026-12-23",
+   "fonte": "Secretaria da Saúde de Alagoas",
+   "url": "https://www.saude.al.gov.br/alagoas-recebe-lote-da-vacina-contra-a-mpox-para-imunizacao-de-grupos-prioritarios/"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Boletins da secretaria",
+   "url": "https://www.saude.al.gov.br/boletim-epidemiologico-monkeypox/"
+  }
+ },
+ {
+  "uf": "AP",
+  "nome": "Amapá",
+  "em": "no",
+  "populacao": 809953,
+  "ministerio": 0,
+  "secretaria": {
+   "casos": 3,
+   "data": "2026-12-29",
+   "fonte": "SelesNafes, citando a saúde do Amapá",
+   "url": "https://selesnafes.com/2026/12/crianca-vinda-do-para-com-mpox-esta-entre-os-novos-casos-em-macapa/",
+   "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "AM",
+  "nome": "Amazonas",
+  "em": "no",
+  "populacao": 4360926,
+  "ministerio": 3,
+  "secretaria": {
+   "casos": 3,
+   "data": "2026-12-16",
+   "fonte": "FVS-RCP",
+   "url": "https://www.fvs.am.gov.br/ver_painel/3",
+   "oficial": true
+  },
+  "vacina": null,
+  "teste": null,
+  "link": {
+   "texto": "Painel da FVS-RCP",
+   "url": "https://www.fvs.am.gov.br/ver_painel/3"
+  }
+ },
+ {
+  "uf": "BA",
+  "nome": "Bahia",
+  "em": "na",
+  "populacao": 14889472,
+  "ministerio": 82,
+  "secretaria": {
+   "casos": 28,
+   "data": "2026-12-04",
+   "fonte": "Interior da Bahia, citando a Sesab",
+   "url": "https://interiordabahia.com.br/2026/12/05/bahia-ocupa-a-11a-posicao-no-ranking-nacional-de-mpox-salvador-lidera-casos/",
+   "oficial": false
+  },
+  "vacina": {
+   "texto": "Em Salvador, as equipes da prefeitura fazem busca ativa das pessoas indicadas, e a cidade recebeu 13 frascos. Não encontramos uma lista oficial de postos para esta vacina.",
+   "locais": [],
+   "data": "2026-12-28",
+   "fonte": "Secretaria Municipal da Saúde de Salvador",
+   "url": "https://saude.salvador.ba.gov.br/sms-reforca-acoes-de-vigilancia-e-testagem-contra-mpox-municipio-recebeu-13-frascos-do-imunizante-encaminhados-pelo-ministerio-da-saude/"
+  },
+  "teste": {
+   "texto": "Salvador publica a lista das unidades que coletam o exame de mpox.",
+   "fonte": "Secretaria Municipal da Saúde de Salvador",
+   "url": "https://saude.salvador.ba.gov.br/wp-content/uploads/2026/12/unidades_testagem_mpox_salvador.pdf",
+   "data": "2026-12-28"
+  },
+  "link": {
+   "texto": "Página da secretaria municipal de Salvador",
+   "url": "https://saude.salvador.ba.gov.br/sms-reforca-acoes-de-vigilancia-e-testagem-contra-mpox-municipio-recebeu-13-frascos-do-imunizante-encaminhados-pelo-ministerio-da-saude/"
+  }
+ },
+ {
+  "uf": "CE",
+  "nome": "Ceará",
+  "em": "no",
+  "populacao": 9302211,
+  "ministerio": 503,
+  "secretaria": null,
+  "vacina": null,
+  "teste": {
+   "texto": "Em Fortaleza, a prefeitura orienta procurar qualquer posto de saúde ou UPA.",
+   "fonte": "Prefeitura de Fortaleza",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-neste-sabado-e-domingo-12-e-13-12-com-testagem-para-mpox-vacinacao-e-entrega-de-medicamentos",
+   "data": "2026-12-12"
+  },
+  "link": {
+   "texto": "Painel IntegraSUS",
+   "url": "https://integrasus.saude.ce.gov.br/#/indicadores/indicadores-vigilancia-saude/situacao-epidemiologica/monkeypox"
+  }
+ },
+ {
+  "uf": "DF",
+  "nome": "Distrito Federal",
+  "em": "no",
+  "populacao": 3009996,
+  "ministerio": 155,
+  "secretaria": {
+   "casos": 171,
+   "data": "2026-12-22",
+   "fonte": "Secretaria de Saúde do DF",
+   "url": "https://www.saude.df.gov.br/w/saude-amplia-locais-de-vacinacao-contra-mpox",
+   "oficial": true
+  },
+  "vacina": {
+   "texto": "A vacina é aplicada no Hospital Universitário de Brasília (HUB) e em seis UBS, para quem se enquadra nos grupos prioritários. A lista das UBS está no site da secretaria.",
+   "locais": [],
+   "data": "2026-12-23",
+   "fonte": "Secretaria de Saúde do DF",
+   "url": "https://www.saude.df.gov.br/w/saude-amplia-locais-de-vacinacao-contra-mpox"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Vacinação contra mpox no DF",
+   "url": "https://www.saude.df.gov.br/vacinacao-mpox"
+  }
+ },
+ {
+  "uf": "ES",
+  "nome": "Espírito Santo",
+  "em": "no",
+  "populacao": 4150692,
+  "ministerio": 6,
+  "secretaria": null,
+  "vacina": null,
+  "teste": null,
+  "link": {
+   "texto": "Boletins da secretaria",
+   "url": "https://saude.es.gov.br/Mpox"
+  }
+ },
+ {
+  "uf": "GO",
+  "nome": "Goiás",
+  "em": "em",
+  "populacao": 7495033,
+  "ministerio": 58,
+  "secretaria": {
+   "casos": 41,
+   "data": "2026-12-22",
+   "fonte": "Semana7, citando a SES-GO",
+   "url": "https://www.semana7.com.br/saude/goias-confirma-primeira-morte-por-mpox-e-investiga-outros-26-casos-da-doenca/85404",
+   "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "MA",
+  "nome": "Maranhão",
+  "em": "no",
+  "populacao": 7024557,
+  "ministerio": 80,
+  "secretaria": null,
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "MT",
+  "nome": "Mato Grosso",
+  "em": "em",
+  "populacao": 3950330,
+  "ministerio": 10,
+  "secretaria": {
+   "casos": 7,
+   "data": "2026-12-15",
+   "fonte": "Muvuca Popular, citando a SES-MT",
+   "url": "https://www.muvucapopular.com.br/2026/12/23/casos-de-mpox-chegam-a-nove-em-mato-grosso-e-ministerio-da-saude-reforca-alerta-para-festas-de-fim-de-ano/",
+   "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "MS",
+  "nome": "Mato Grosso do Sul",
+  "em": "em",
+  "populacao": 2946317,
+  "ministerio": 57,
+  "secretaria": {
+   "casos": 35,
+   "data": "2026-12-10",
+   "fonte": "Nova Lima News, citando a SES-MS",
+   "url": "https://novalima.news/brasil-ultrapassa-3-mil-casos-de-mpox-em-2026-mato-grosso-do-sul-soma-35-registros/",
+   "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "MG",
+  "nome": "Minas Gerais",
+  "em": "em",
+  "populacao": 21460311,
+  "ministerio": 157,
+  "secretaria": {
+   "casos": 77,
+   "data": "2026-12-01",
+   "fonte": "SES-MG",
+   "url": "https://www.saude.mg.gov.br/mpox/",
+   "oficial": true
+  },
+  "vacina": {
+   "texto": "Em Belo Horizonte, a vacinação é de segunda a sexta, das 8h às 16h, conforme o serviço onde a pessoa é acompanhada e enquanto houver estoque. Desde 28/12, a primeira dose é só para pessoas vivendo com HIV ou aids e CD4 abaixo de 200. A partir de 7/1/2027, a prefeitura prevê incluir as demais pessoas vivendo com HIV ou aids, usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox.",
+   "locais": [
+    "Hospital Eduardo de Menezes: Estrada Sanatório Eduardo de Menezes, 100, Bonsucesso",
+    "URS Centro-Sul / Saúde do Viajante: Rua Paraíba, 890, Funcionários",
+    "CTA SAE Sagrada Família: Rua Joaquim Felício, 141, Sagrada Família",
+    "CTR Orestes Diniz: Al. Vereador Álvaro Celso, 241, Santa Efigênia",
+    "CRIE: Rua Domingos Vieira, 488, Santa Efigênia"
+   ],
+   "data": "2026-12-28",
+   "fonte": "Prefeitura de Belo Horizonte",
+   "url": "https://prefeitura.pbh.gov.br/saude/monkeypox"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Página de mpox da secretaria",
+   "url": "https://www.saude.mg.gov.br/mpox/"
+  }
+ },
+ {
+  "uf": "PA",
+  "nome": "Pará",
+  "em": "no",
+  "populacao": 8756324,
+  "ministerio": 28,
+  "secretaria": null,
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "PB",
+  "nome": "Paraíba",
+  "em": "na",
+  "populacao": 4182828,
+  "ministerio": 117,
+  "secretaria": {
+   "casos": 140,
+   "data": "2026-12-28",
+   "fonte": "Governo da Paraíba",
+   "url": "https://paraiba.pb.gov.br/noticias/paraiba-recebe-nova-remessa-de-150-frascos-da-vacina-contra-a-mpox",
+   "oficial": true
+  },
+  "vacina": {
+   "texto": "São três serviços de referência: João Pessoa, Campina Grande e Patos (SAE). Confirme na página oficial qual atende o seu município.",
+   "locais": [
+    "João Pessoa, CRIE: Av. Júlia Freire, 35, Torre. Segunda a sexta, das 8h às 12h e das 13h às 16h. Telefone (83) 3255-8364",
+    "Campina Grande, SAE: Av. Floriano Peixoto, 1.877, Jardim Tavares"
+   ],
+   "data": "2026-12-29",
+   "fonte": "Governo da Paraíba",
+   "url": "https://paraiba.pb.gov.br/noticias/paraiba-recebe-nova-remessa-de-150-frascos-da-vacina-contra-a-mpox"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Boletins da secretaria",
+   "url": "https://paraiba.pb.gov.br/diretas/saude/consultas/vigilancia-em-saude/boletins-epidemiologicos"
+  }
+ },
+ {
+  "uf": "PR",
+  "nome": "Paraná",
+  "em": "no",
+  "populacao": 11952456,
+  "ministerio": 39,
+  "secretaria": null,
+  "vacina": {
+   "texto": "A vacina não é aplicada nas UBS, e sim nos Centros de Orientação e Aconselhamento (COA) e nos Serviços de Atenção Especializada em HIV/Aids (SAE), para grupos específicos.",
+   "locais": [],
+   "data": "2026-11-18",
+   "fonte": "Secretaria da Saúde do Paraná",
+   "url": "https://www.saude.pr.gov.br/Noticia/Estrategias-integradas-Parana-registra-reducao-de-68-nos-casos-de-Mpox-em-2026"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Página de mpox da secretaria",
+   "url": "https://www.saude.pr.gov.br/Pagina/Mpox"
+  }
+ },
+ {
+  "uf": "PE",
+  "nome": "Pernambuco",
+  "em": "em",
+  "populacao": 9583176,
+  "ministerio": 67,
+  "secretaria": {
+   "casos": 54,
+   "data": "2026-12-22",
+   "fonte": "Secretaria de Saúde de Pernambuco",
+   "url": "https://portal.saude.pe.gov.br/saude-de-pernambuco-reune-profissionais-da-rede-de-urgencia-e-emergencia-para-qualificar-o-atendimento-aos-casos-de-mpox-no-estado/",
+   "oficial": true
+  },
+  "vacina": null,
+  "teste": null,
+  "link": {
+   "texto": "Notícia da secretaria",
+   "url": "https://portal.saude.pe.gov.br/saude-de-pernambuco-reune-profissionais-da-rede-de-urgencia-e-emergencia-para-qualificar-o-atendimento-aos-casos-de-mpox-no-estado/"
+  }
+ },
+ {
+  "uf": "PI",
+  "nome": "Piauí",
+  "em": "no",
+  "populacao": 3392617,
+  "ministerio": 38,
+  "secretaria": {
+   "casos": 42,
+   "data": "2026-12-28",
+   "fonte": "ConectaPiauí, citando a Sesapi",
+   "url": "https://conectapiaui.com.br/noticia/saude/piaui-registra-42-casos-confirmados-de-mpox-em-2026-aponta-sesapi-24619.html",
+   "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "RN",
+  "nome": "Rio Grande do Norte",
+  "em": "no",
+  "populacao": 3463737,
+  "ministerio": 30,
+  "secretaria": null,
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "RS",
+  "nome": "Rio Grande do Sul",
+  "em": "no",
+  "populacao": 11233317,
+  "ministerio": 69,
+  "secretaria": {
+   "casos": 53,
+   "data": "2026-12-21",
+   "fonte": "Secretaria da Saúde do RS",
+   "url": "https://saude.rs.gov.br/casos-mpox",
+   "oficial": true
+  },
+  "vacina": {
+   "texto": "Em Porto Alegre, a vacina é para pessoas com HIV e CD4 abaixo de 200, contatos de alto risco encaminhados pela Vigilância e quem precisa da segunda dose. Não há atendimento por livre demanda, então confirme antes de ir.",
+   "locais": [
+    "SAE IAPI: Rua 3 de Abril, 90, Área 12",
+    "Craip João Pessoa: Av. João Pessoa, 1.327"
+   ],
+   "data": "2026-12-29",
+   "fonte": "Prefeitura de Porto Alegre",
+   "url": "https://prefeitura.poa.br/sms/noticias/saude-amplia-publico-apto-receber-vacina-contra-mpox-na-capital"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Página de casos da secretaria",
+   "url": "https://saude.rs.gov.br/casos-mpox"
+  }
+ },
+ {
+  "uf": "RJ",
+  "nome": "Rio de Janeiro",
+  "em": "no",
+  "populacao": 17225410,
+  "ministerio": 943,
+  "secretaria": null,
+  "vacina": {
+   "texto": "Na capital, a prefeitura informou em novembro cinco unidades para usuários de PrEP, com receita ou laudo. Confirme antes de ir, porque a oferta depende do estoque.",
+   "locais": [
+    "Super Centro Carioca de Vacinação Botafogo: Rua General Severiano, 91",
+    "Super Centro Carioca de Vacinação Zona Norte: Shopping Nova América, Del Castilho",
+    "Super Centro Carioca de Vacinação Zona Oeste: ParkShopping Campo Grande",
+    "Centro Especial de Vacinação Dr. Álvaro Aguiar (CEVAA)",
+    "CRIE do Instituto Nacional de Infectologia, Fiocruz"
+   ],
+   "data": "2026-11-17",
+   "fonte": "Prefeitura do Rio",
+   "url": "https://prefeitura.rio/saude/rio-amplia-vacinacao-contra-mpox/"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Painel da secretaria",
+   "url": "https://cisshiny.saude.rj.gov.br/mpox/"
+  }
+ },
+ {
+  "uf": "RO",
+  "nome": "Rondônia",
+  "em": "em",
+  "populacao": 1757338,
+  "ministerio": 21,
+  "secretaria": null,
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "RR",
+  "nome": "Roraima",
+  "em": "em",
+  "populacao": 761012,
+  "ministerio": 3,
+  "secretaria": {
+   "casos": 2,
+   "data": "2026-12-11",
+   "fonte": "Vigilância em Saúde de Roraima",
+   "url": "https://vigilancia.saude.rr.gov.br/paineis-de-monitoramento-2026/",
+   "oficial": true
+  },
+  "vacina": null,
+  "teste": null,
+  "link": {
+   "texto": "Painéis da vigilância",
+   "url": "https://vigilancia.saude.rr.gov.br/paineis-de-monitoramento-2026/"
+  }
+ },
+ {
+  "uf": "SC",
+  "nome": "Santa Catarina",
+  "em": "em",
+  "populacao": 8312759,
+  "ministerio": 84,
+  "secretaria": {
+   "casos": 56,
+   "data": "2026-12-21",
+   "fonte": "SCC10, citando a SES-SC",
+   "url": "https://scc10.com.br/cotidiano/saude/mpox-santa-catarina-56-casos-isolamento-preconceito/",
+   "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "SP",
+  "nome": "São Paulo",
+  "em": "em",
+  "populacao": 46179008,
+  "ministerio": 1111,
+  "secretaria": {
+   "casos": 1108,
+   "data": "2026-12-30",
+   "fonte": "CIEVS São Paulo",
+   "url": "https://cievs.saude.sp.gov.br/mpox/",
+   "oficial": true
+  },
+  "vacina": {
+   "texto": "Na capital, a vacina é aplicada por demanda espontânea, conforme a disponibilidade de doses, nos Serviços de Atenção Especializada (SAE), no CRT DST/Aids e no CRIE do Emílio Ribas. A prefeitura lista os endereços por região. Nas outras cidades, pergunte na secretaria municipal.",
+   "locais": [
+    "CRT DST/Aids: Rua Santa Cruz, 81, Vila Mariana",
+    "CRIE do Emílio Ribas: Av. Dr. Arnaldo, 165, Pacaembu",
+    "SAE Campos Elíseos: Alameda Cleveland, 374"
+   ],
+   "data": "2026-12-23",
+   "fonte": "Prefeitura de São Paulo",
+   "url": "https://prefeitura.sp.gov.br/web/saude/w/vacina%C3%A7%C3%A3o-contra-a-mpox"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Painel do CIEVS",
+   "url": "https://cievs.saude.sp.gov.br/mpox/"
+  }
+ },
+ {
+  "uf": "SE",
+  "nome": "Sergipe",
+  "em": "em",
+  "populacao": 2307255,
+  "ministerio": 4,
+  "secretaria": null,
+  "vacina": null,
+  "teste": null,
+  "link": null
+ },
+ {
+  "uf": "TO",
+  "nome": "Tocantins",
+  "em": "no",
+  "populacao": 1595994,
+  "ministerio": 2,
+  "secretaria": null,
+  "vacina": null,
+  "teste": null,
+  "link": null
+ }
+]

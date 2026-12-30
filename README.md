@@ -1,2 +1,22 @@
-# mpox-informa.github.io
-Site informativo sobre mpox no Brasil
+# Mpox Informa
+
+Site com informações sobre mpox no Brasil, com fonte e data em cada informação. Também divulga a Pesquisa Nacional da Situação de Saúde dos Homens (o questionário fica no Google Forms, nunca aqui).
+
+## Como atualizar
+
+1. Confira a informação na fonte oficial.
+2. Mude o valor e a data no arquivo certo em `dados/`: `brasil.json`, `estados.json` ou `informacoes.json`.
+3. Rode `python3 tools/construir.py`. As páginas `.html` são geradas: não edite à mão.
+4. Peça revisão antes de publicar.
+
+`python3 tools/verificar.py` lista o que venceu. Toda segunda-feira o GitHub faz isso e abre um lembrete em Issues.
+
+`dados/participacao.json`: com `respostas`, `meta` e `atualizado_em` preenchidos com números reais, a página da pesquisa mostra a barra de participação.
+
+## Regras
+
+- Sem fonte, não entra. Se não deu para confirmar, a página diz que não foi confirmado.
+- Nunca colocar aqui respostas da pesquisa, dados de pacientes ou senhas: este repositório é público.
+- `rascunho: true` em `dados/config.json` mostra o aviso de teste e esconde o site dos buscadores.
+
+Mapa: @svg-maps/brazil (CC BY 4.0). Fontes: Fira Sans (OFL).

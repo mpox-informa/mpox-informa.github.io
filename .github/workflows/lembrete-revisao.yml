@@ -1,0 +1,29 @@
+name: Lembrete de revisão
+on:
+  schedule:
+    - cron: "23 11 * * 1" # segunda-feira, 8h23 em Salvador
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  lembrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ver prazos e links
+        id: ver
+        run: |
+          if python3 tools/verificar.py --links > relatorio.md; then echo "pendente=nao" >> "$GITHUB_OUTPUT"
+          elif [ -s relatorio.md ]; then echo "pendente=sim" >> "$GITHUB_OUTPUT"
+          else echo "verificar.py falhou"; exit 1; fi
+      - name: Abrir ou atualizar o lembrete
+        if: steps.ver.outputs.pendente == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create revisao --color C3123F --description "Informação para conferir" 2>/dev/null || true
+          n=$(gh issue list --label revisao --state open --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file relatorio.md
+          else gh issue create --title "Informações para conferir no site" --label revisao --body-file relatorio.md; fi

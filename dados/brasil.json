@@ -1,0 +1,88 @@
+{
+ "suspeitos": 4807,
+ "perfil": {
+  "casos": 3379,
+  "data": "2026-12-22",
+  "itens": [
+   [
+    "São homens",
+    94.3
+   ],
+   [
+    "Têm de 30 a 39 anos",
+    44.8
+   ],
+   [
+    "Vivem com HIV",
+    33.0
+   ],
+   [
+    "Precisaram de internação",
+    10.4
+   ]
+  ],
+  "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+ },
+ "ano": 2026,
+ "confirmados": 3563,
+ "provaveis": 121,
+ "obitos": 6,
+ "dados_ate": "2026-12-28",
+ "painel_atualizado": "2026-12-29",
+ "lido_em": "2026-12-30",
+ "semanas": [
+  17,
+  14,
+  19,
+  18,
+  13,
+  15,
+  15,
+  38,
+  31,
+  19,
+  15,
+  17,
+  13,
+  20,
+  17,
+  4,
+  15,
+  13,
+  18,
+  17,
+  13,
+  4,
+  8,
+  14,
+  6,
+  7,
+  2,
+  10,
+  5,
+  14,
+  7,
+  10,
+  17,
+  10,
+  8,
+  14,
+  9,
+  31,
+  30,
+  54,
+  55,
+  82,
+  131,
+  234,
+  346,
+  452,
+  535,
+  392,
+  422,
+  324,
+  90
+ ],
+ "fonte": "Painel Mpox, Ministério da Saúde",
+ "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox"
+}

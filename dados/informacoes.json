@@ -1,0 +1,253 @@
+[
+ {
+  "id": "numeros",
+  "tema": "Números de casos e mortes",
+  "pagina": "index.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, Painel Mpox",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 7
+ },
+ {
+  "id": "populacao",
+  "tema": "População usada nas taxas",
+  "pagina": "estados.html",
+  "fontes": [
+   {
+    "nome": "IBGE, estimativa 2026",
+    "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N3[all]"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 365
+ },
+ {
+  "id": "o-que-e",
+  "tema": "O que é a mpox",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
+  "id": "transmissao",
+  "tema": "Transmissão",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   },
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
+  "id": "sintomas",
+  "tema": "Sintomas",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
+  "id": "diagnostico",
+  "tema": "Teste e tratamento",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
+  "id": "prevencao",
+  "tema": "Prevenção",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
+  "id": "perfil",
+  "tema": "Perfil dos casos",
+  "pagina": "numeros.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 30
+ },
+ {
+  "id": "profissionais",
+  "tema": "Para profissionais",
+  "pagina": "profissionais.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   },
+   {
+    "nome": "Ministério da Saúde, protocolo de isolamento domiciliar",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 30
+ },
+ {
+  "id": "vacina",
+  "tema": "Vacina: quem pode",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   },
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Ministério da Saúde, perguntas frequentes",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/faq"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 15
+ },
+ {
+  "id": "mitos",
+  "tema": "Mitos e dúvidas",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, perguntas frequentes",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/faq"
+   },
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
+  "id": "suspeita",
+  "tema": "O que fazer na suspeita",
+  "pagina": "suspeita.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Ministério da Saúde, protocolo de isolamento domiciliar",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 60
+ },
+ {
+  "id": "sinais",
+  "tema": "Sinais para voltar ao serviço",
+  "pagina": "suspeita.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, protocolo de isolamento domiciliar",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 60
+ },
+ {
+  "id": "locais",
+  "tema": "Locais de vacina por estado",
+  "pagina": "estados.html",
+  "fontes": [
+   {
+    "nome": "Secretarias estaduais e municipais, ver cada página",
+    "url": "estados.html"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 15
+ },
+ {
+  "id": "pesquisa",
+  "tema": "Pesquisa nacional",
+  "pagina": "pesquisa.html",
+  "fontes": [
+   {
+    "nome": "Formulário e termo de consentimento da pesquisa",
+    "url": "https://forms.gle/vfynb4VniZYaCMg79"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 30
+ }
+]
