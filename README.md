@@ -1,5 +1,7 @@
 # Mpox Informa
 
+Endereço: https://mpox-informa.github.io
+
 Site com informações sobre mpox no Brasil, com fonte e data em cada informação. Também divulga a Pesquisa Nacional da Situação de Saúde dos Homens (o questionário fica no Google Forms, nunca aqui).
 
 ## Como atualizar
