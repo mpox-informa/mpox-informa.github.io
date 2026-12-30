@@ -1,6 +1,6 @@
 (function(){
 // menu: grupos abrem no clique, no teclado e, no computador, ao passar o mouse
-var m=document.querySelector('.abre'),n=document.querySelector('.menu'),gs=[].slice.call(document.querySelectorAll('.menu .grupo')),largo=window.matchMedia('(min-width:1160px)');
+var m=document.querySelector('.abre'),n=document.querySelector('.menu'),gs=[].slice.call(document.querySelectorAll('.menu .grupo')),largo=window.matchMedia('(min-width:1240px)');
 function abre(g,o){g.classList.toggle('on',o);g.querySelector('button').setAttribute('aria-expanded',o)}
 function so(g){gs.forEach(function(x){if(x!==g)abre(x,false)})}
 gs.forEach(function(g){var b=g.querySelector('button'),t;
@@ -11,12 +11,15 @@ g.addEventListener('focusout',function(e){if(largo.matches&&e.relatedTarget&&!g.
 document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var g=document.querySelector('.menu .grupo.on');if(g&&largo.matches){abre(g,false);if(g.contains(document.activeElement))g.querySelector('button').focus()}else if(n.classList.contains('on')){m.click();m.focus()}});
 document.addEventListener('click',function(e){if(largo.matches&&!e.target.closest('.grupo'))so()});
 if(m)m.addEventListener('click',function(){var o=n.classList.toggle('on');m.setAttribute('aria-expanded',o);m.textContent=o?'Fechar':'Menu';if(o){var q=n.querySelector('.aqui');if(q)abre(q.parentNode,true)}});
-document.querySelectorAll('.sel').forEach(function(s){s.querySelector('button').addEventListener('click',function(){var v=s.querySelector('select');if(v.value)location.href=v.value;else v.focus()})});
+document.querySelectorAll('.sel').forEach(function(s){s.querySelector('button').addEventListener('click',function(){var v=s.querySelector('select');if(v.value)location.href=v.value;else v.focus()});s.querySelector('select').addEventListener('change',function(e){s.querySelector('button').textContent=e.target.value?'Abrir':'Ver'})});
 // dica dos gráficos e do mapa
 document.querySelectorAll('[data-dicas]').forEach(function(g){var d=document.createElement('div');d.className='dica';g.appendChild(d);
 function on(e){var a=e.target.closest('[data-d]');if(!a){d.classList.remove('on');return}var r=(a.querySelector('.alvo')||a).getBoundingClientRect(),b=g.getBoundingClientRect();d.textContent=a.getAttribute('data-d');
 var x=r.left+r.width/2-b.left,h=d.offsetWidth/2;d.style.left=Math.max(h,Math.min(b.width-h,x))+'px';d.style.top=(r.top-b.top+(a.querySelector('.alvo')?0:r.height*.35))+'px';d.classList.add('on')}
 g.addEventListener('mousemove',on);g.addEventListener('focusin',on);g.addEventListener('mouseleave',function(){d.classList.remove('on')});g.addEventListener('focusout',function(){d.classList.remove('on')})});
+// notícia velha sai da página inicial; cidade digitada filtra a lista do estado
+document.querySelectorAll('[data-some]').forEach(function(e){if(new Date()>new Date(e.getAttribute('data-some')+'T23:59:59'))e.remove()});
+var fc=document.getElementById('fc');if(fc){var cs=[].slice.call(document.querySelectorAll('.cid')),nd=document.querySelector('.nada'),lim=function(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()};fc.addEventListener('input',function(){var q=lim(fc.value.trim()),n=0;cs.forEach(function(c){var v=lim(c.querySelector('summary').firstChild.textContent).indexOf(q)>=0;c.hidden=!v;if(v)n++;c.open=!!q&&v&&n<3});nd.hidden=n>0})}
 // informação com prazo de revisão vencido avisa sozinha
 document.querySelectorAll('[data-vence]').forEach(function(e){if(new Date()>new Date(e.getAttribute('data-vence')+'T23:59:59')){var s=document.createElement('span');s.className='venc';s.textContent=' Prazo de revisão vencido: confirme na fonte antes de usar.';e.appendChild(s)}});
 // cuidômetro: só conta na tela, não guarda nem envia nada

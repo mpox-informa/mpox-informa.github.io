@@ -108,22 +108,22 @@
   "populacao": 14889472,
   "ministerio": 82,
   "secretaria": {
-   "casos": 28,
-   "data": "2026-12-04",
-   "fonte": "Interior da Bahia, citando a Sesab",
-   "url": "https://interiordabahia.com.br/2026/12/05/bahia-ocupa-a-11a-posicao-no-ranking-nacional-de-mpox-salvador-lidera-casos/",
-   "oficial": false
+   "casos": 79,
+   "data": "2026-12-16",
+   "fonte": "Governo da Bahia, com dados da Sesab",
+   "url": "https://www.ba.gov.br/noticias/386634/bahia-ocupa-a-8-posicao-no-pais-em-casos-de-mpox-em-2026",
+   "oficial": true
   },
   "vacina": {
-   "texto": "Em Salvador, as equipes da prefeitura fazem busca ativa das pessoas indicadas, e a cidade recebeu 13 frascos. Não encontramos uma lista oficial de postos para esta vacina.",
+   "texto": "As primeiras doses vão para 36 municípios, na capital e no interior. Não há vacinação aberta: o serviço de referência identifica, chama e agenda quem tem indicação, começando por pessoas vivendo com HIV e imunidade muito baixa. Se você acha que se encaixa, ligue para o serviço onde já é acompanhado ou para o mais perto de você. Em Salvador, a prefeitura também faz busca ativa.",
    "locais": [],
-   "data": "2026-12-28",
-   "fonte": "Secretaria Municipal da Saúde de Salvador",
-   "url": "https://saude.salvador.ba.gov.br/sms-reforca-acoes-de-vigilancia-e-testagem-contra-mpox-municipio-recebeu-13-frascos-do-imunizante-encaminhados-pelo-ministerio-da-saude/",
-   "nivel": "geral"
+   "data": "2026-12-18",
+   "fonte": "Governo da Bahia",
+   "url": "https://www.ba.gov.br/noticias/386634/bahia-ocupa-a-8-posicao-no-pais-em-casos-de-mpox-em-2026",
+   "nivel": "oficial"
   },
   "teste": {
-   "texto": "Salvador publica a lista das unidades que coletam o exame de mpox.",
+   "texto": "Em Salvador, 26 unidades básicas e 18 de urgência coletam o exame de mpox, e a lista está logo abaixo. No interior, procure a unidade de saúde mais perto.",
    "fonte": "Secretaria Municipal da Saúde de Salvador",
    "url": "https://saude.salvador.ba.gov.br/wp-content/uploads/2026/12/unidades_testagem_mpox_salvador.pdf",
    "data": "2026-12-28"
@@ -176,15 +176,7 @@
   },
   "vacina": {
    "texto": "A secretaria chama quem tem direito, e quem se encaixa também pode procurar um dos locais para saber como agendar. Hoje a vacina é para pessoas vivendo com HIV ou aids, de 18 anos ou mais, com CD4 abaixo de 200. Em 31/12, só até 13h30. Não há vacinação de 1 a 3 de janeiro.",
-   "locais": [
-    "Hospital Universitário de Brasília: SGAN 605, Av. L2 Norte. Segunda a sexta, 8h às 12h e 13h30 às 17h. Telefone (61) 2028-5376",
-    "UBS 2 Sobradinho II: Rodovia DF 420, ao lado da UPA. Segunda, quarta e sexta, 8h às 12h",
-    "UBS 1 São Sebastião: Av. Comercial, Centro de Múltiplas Atividades. Quarta, 13h às 18h; quinta, 7h30 às 12h",
-    "UBS 2 Gama: AE 11, Setor Sul, Quadra 11. Terça, 13h às 17h30; quinta, 7h30 às 11h30",
-    "UBS 1 Candangolândia: EQ 5/7. Terça, quinta e sábado, 8h às 11h30",
-    "UBS 6 Taguatinga: Setor C Sul, AE 01. Terça, 13h às 17h30; quinta, 7h30 às 11h30",
-    "UBS 3 Ceilândia: QNM 15, Lote D. Quarta, 9h às 15h"
-   ],
+   "locais": [],
    "data": "2026-12-28",
    "fonte": "Secretaria de Saúde do DF",
    "url": "https://www.saude.df.gov.br/pt/vacinacao-mpox",
@@ -240,11 +232,7 @@
   },
   "vacina": {
    "texto": "Há referências em Goiânia e no Entorno do DF. Ligue antes de ir.",
-   "locais": [
-    "Hospital Estadual de Doenças Tropicais (HDT), Goiânia: (62) 3801-3658",
-    "Hospital Estadual da Mulher (Hemu), Goiânia: (62) 3956-2901",
-    "CRIE do Hospital Estadual de Águas Lindas de Goiás"
-   ],
+   "locais": [],
    "data": "2026-12-22",
    "fonte": "Mais Goiás",
    "url": "https://www.maisgoias.com.br/cidades/goiania/goias-registra-primeira-morte-por-mpox-desde-o-inicio-do-monitoramento-da-doenca/",
@@ -306,9 +294,7 @@
   },
   "vacina": {
    "texto": "A vacina é aplicada nos Serviços de Assistência Especializada (SAE) de 11 cidades: Campo Grande, Três Lagoas, Corumbá, Nova Andradina, Dourados, Naviraí, Paranaíba, Coxim, Jardim, Ponta Porã e Anastácio.",
-   "locais": [
-    "Em Campo Grande: SAE/CTA, Centro de Doenças Infectoparasitárias (Cedip) e Hospital Dia"
-   ],
+   "locais": [],
    "data": "2026-12-21",
    "fonte": "A Crítica, citando a SES-MS",
    "url": "https://acritica.net/saude/ms-recebe-350-doses-vacina-mpox-aplicacao-11-municipios/",
@@ -332,14 +318,8 @@
    "oficial": true
   },
   "vacina": {
-   "texto": "Em Belo Horizonte, a vacinação é de segunda a sexta, das 8h às 16h, conforme o serviço onde a pessoa é acompanhada e enquanto houver estoque. Desde 28/12, a primeira dose é só para pessoas vivendo com HIV ou aids e CD4 abaixo de 200. A partir de 7/1/2027, a prefeitura prevê incluir as demais pessoas vivendo com HIV ou aids, usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox.",
-   "locais": [
-    "Hospital Eduardo de Menezes: Estrada Sanatório Eduardo de Menezes, 100, Bonsucesso",
-    "URS Centro-Sul / Saúde do Viajante: Rua Paraíba, 890, Funcionários",
-    "CTA SAE Sagrada Família: Rua Joaquim Felício, 141, Sagrada Família",
-    "CTR Orestes Diniz: Al. Vereador Álvaro Celso, 241, Santa Efigênia",
-    "CRIE: Rua Domingos Vieira, 488, Santa Efigênia"
-   ],
+   "texto": "Em Belo Horizonte, a vacinação é de segunda a sexta, das 8h às 16h, conforme o serviço onde a pessoa é acompanhada e enquanto houver estoque. Desde 28/12, a primeira dose é só para pessoas vivendo com HIV ou aids e CD4 abaixo de 200. A partir de 7/1/2027, a prefeitura prevê incluir as demais pessoas vivendo com HIV ou aids, usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox. No interior, Uberlândia e Uberaba já tinham usado as doses que receberam em 22/12 e pediram mais.",
+   "locais": [],
    "data": "2026-12-28",
    "fonte": "Prefeitura de Belo Horizonte",
    "url": "https://prefeitura.pbh.gov.br/saude/monkeypox",
@@ -391,10 +371,7 @@
   },
   "vacina": {
    "texto": "São três serviços de referência: João Pessoa, Campina Grande e Patos (SAE). Confirme na página oficial qual atende o seu município.",
-   "locais": [
-    "João Pessoa, CRIE: Av. Júlia Freire, 35, Torre. Segunda a sexta, das 8h às 12h e das 13h às 16h. Telefone (83) 3255-8364",
-    "Campina Grande, SAE: Av. Floriano Peixoto, 1.877, Jardim Tavares"
-   ],
+   "locais": [],
    "data": "2026-12-29",
    "fonte": "Governo da Paraíba",
    "url": "https://paraiba.pb.gov.br/noticias/paraiba-recebe-nova-remessa-de-150-frascos-da-vacina-contra-a-mpox",
@@ -415,12 +392,12 @@
   "ministerio": 39,
   "secretaria": null,
   "vacina": {
-   "texto": "A vacina não é aplicada nas UBS, e sim nos Centros de Orientação e Aconselhamento (COA) e nos Serviços de Atenção Especializada em HIV/Aids (SAE), para grupos específicos.",
+   "texto": "A vacina não é aplicada nas UBS, e sim nos Centros de Orientação e Aconselhamento (COA) e nos Serviços de Atenção Especializada em HIV/Aids (SAE), para grupos específicos. O Paraná ficou fora da remessa de 18/12 e aguardava novas doses, então ligue antes.",
    "locais": [],
-   "data": "2026-11-18",
-   "fonte": "Secretaria da Saúde do Paraná",
-   "url": "https://www.saude.pr.gov.br/Noticia/Estrategias-integradas-Parana-registra-reducao-de-68-nos-casos-de-Mpox-em-2026",
-   "nivel": "oficial"
+   "data": "2026-12-21",
+   "fonte": "Blog do Raoni, citando a Sesa",
+   "url": "https://blogdoraoni.com/mpox-parana-fica-fora-do-primeiro-envio-das-novas-vacinas-veja-quem-pode-se-vacinar-pelo-sus/",
+   "nivel": "imprensa"
   },
   "teste": null,
   "site": "https://www.saude.pr.gov.br/",
@@ -442,7 +419,14 @@
    "url": "https://portal.saude.pe.gov.br/saude-de-pernambuco-reune-profissionais-da-rede-de-urgencia-e-emergencia-para-qualificar-o-atendimento-aos-casos-de-mpox-no-estado/",
    "oficial": true
   },
-  "vacina": null,
+  "vacina": {
+   "texto": "O estado recebeu 250 doses em novembro e mais 180 em 29/12, para grupos prioritários. Quem se encaixa deve falar com o serviço onde já é acompanhado. Caruaru, Gravatá e Vitória de Santo Antão estão entre as cidades que receberam. O programa estadual de imunização informa pelo telefone (81) 3184-4000.",
+   "locais": [],
+   "data": "2026-12-30",
+   "fonte": "Portal de Prefeitura, citando a SES-PE",
+   "url": "https://portaldeprefeitura.com.br/pernambuco/2026/12/30/pernambuco-recebe-180-doses-de-vacina-contra-mpox-estado-confirma-62-casos-da-doenca.html",
+   "nivel": "imprensa"
+  },
   "teste": null,
   "site": "https://portal.saude.pe.gov.br/",
   "link": {
@@ -490,10 +474,7 @@
   },
   "vacina": {
    "texto": "A retomada foi prevista para 23/12, em Natal. Fale antes com o serviço que acompanha você para confirmar dose, critério e agendamento.",
-   "locais": [
-    "CRIE do Hospital Giselda Trigueiro, Natal",
-    "Serviço de Atendimento Especializado (SAE), no Alecrim, Natal"
-   ],
+   "locais": [],
    "data": "2026-12-22",
    "fonte": "Agora RN, citando a Sesap",
    "url": "https://agorarn.com.br/saude/rn-recebe-300-doses-vacina-mpox-retomada-vacinacao-quarta/",
@@ -517,11 +498,8 @@
    "oficial": true
   },
   "vacina": {
-   "texto": "Em Porto Alegre, a vacina é para pessoas com HIV e CD4 abaixo de 200, contatos de alto risco encaminhados pela Vigilância e quem precisa da segunda dose. Não há atendimento por livre demanda, então confirme antes de ir.",
-   "locais": [
-    "SAE IAPI: Rua 3 de Abril, 90, Área 12",
-    "Craip João Pessoa: Av. João Pessoa, 1.327"
-   ],
+   "texto": "Em Porto Alegre, a vacina é para pessoas com HIV e CD4 abaixo de 200, contatos de alto risco encaminhados pela Vigilância e quem precisa da segunda dose. Não há atendimento por livre demanda, então confirme antes de ir. Em Caxias do Sul, não havia doses em 22/12.",
+   "locais": [],
    "data": "2026-12-29",
    "fonte": "Prefeitura de Porto Alegre",
    "url": "https://prefeitura.poa.br/sms/noticias/saude-amplia-publico-apto-receber-vacina-contra-mpox-na-capital",
@@ -542,18 +520,12 @@
   "ministerio": 943,
   "secretaria": null,
   "vacina": {
-   "texto": "Na capital, a prefeitura informou em novembro cinco unidades para usuários de PrEP, com receita ou laudo. Confirme antes de ir, porque a oferta depende do estoque.",
-   "locais": [
-    "Super Centro Carioca de Vacinação Botafogo: Rua General Severiano, 91",
-    "Super Centro Carioca de Vacinação Zona Norte: Shopping Nova América, Del Castilho",
-    "Super Centro Carioca de Vacinação Zona Oeste: ParkShopping Campo Grande",
-    "Centro Especial de Vacinação Dr. Álvaro Aguiar (CEVAA)",
-    "CRIE do Instituto Nacional de Infectologia, Fiocruz"
-   ],
-   "data": "2026-11-17",
-   "fonte": "Prefeitura do Rio",
-   "url": "https://prefeitura.rio/saude/rio-amplia-vacinacao-contra-mpox/",
-   "nivel": "oficial"
+   "texto": "Em 14/12, só a capital e Niterói vacinavam, para grupos prioritários. O estado recebeu nova remessa em 19/12, então pergunte também na sua cidade. Na capital, a prefeitura informou cinco unidades em novembro. Confirme antes de ir, porque a oferta depende do estoque.",
+   "locais": [],
+   "data": "2026-12-14",
+   "fonte": "A Voz da Serra",
+   "url": "http://avozdaserra.com.br/noticias/mpox-estado-registra-terceira-morte-e-vacinacao-ainda-nao-chegou-ao-interior",
+   "nivel": "imprensa"
   },
   "teste": null,
   "site": "https://www.rj.gov.br/saude/",
@@ -615,7 +587,14 @@
    "url": "https://scc10.com.br/cotidiano/saude/mpox-santa-catarina-56-casos-isolamento-preconceito/",
    "oficial": false
   },
-  "vacina": null,
+  "vacina": {
+   "texto": "O estado entrou na remessa de dezembro, mas não achamos a lista de locais por cidade. Fale com o serviço de referência onde você é acompanhado ou com o mais perto de você.",
+   "locais": [],
+   "data": "2026-12-24",
+   "fonte": "SCC10",
+   "url": "https://scc10.com.br/cotidiano/saude/mpox-santa-catarina-56-casos-isolamento-preconceito/",
+   "nivel": "geral"
+  },
   "teste": null,
   "site": "https://www.saude.sc.gov.br/",
   "link": null
@@ -634,15 +613,11 @@
    "oficial": true
   },
   "vacina": {
-   "texto": "Na capital, a vacina é aplicada por demanda espontânea, conforme a disponibilidade de doses, nos Serviços de Atenção Especializada (SAE), no CRT DST/Aids e no CRIE do Emílio Ribas. A prefeitura lista os endereços por região. Nas outras cidades, pergunte na secretaria municipal.",
-   "locais": [
-    "CRT DST/Aids: Rua Santa Cruz, 81, Vila Mariana",
-    "CRIE do Emílio Ribas: Av. Dr. Arnaldo, 165, Pacaembu",
-    "SAE Campos Elíseos: Alameda Cleveland, 374"
-   ],
-   "data": "2026-12-23",
-   "fonte": "Prefeitura de São Paulo",
-   "url": "https://prefeitura.sp.gov.br/web/saude/w/vacina%C3%A7%C3%A3o-contra-a-mpox",
+   "texto": "Na capital, a vacina é aplicada conforme a disponibilidade de doses nos Serviços de Atenção Especializada (SAE), no CRT DST/Aids e nos CRIE. O estado enviou doses a todas as regiões em 21/12: nas outras cidades, a aplicação é em serviços especializados, e cada município organiza a sua.",
+   "locais": [],
+   "data": "2026-12-22",
+   "fonte": "Governo de São Paulo",
+   "url": "https://www.agenciasp.sp.gov.br/saude/mpox-tire-suas-duvidas-sobre-vacinacao-sintomas-e-prevencao/",
    "nivel": "oficial"
   },
   "teste": null,

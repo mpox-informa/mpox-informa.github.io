@@ -1,0 +1,101 @@
+[
+ {
+  "titulo": "Quantos de nós serão necessários? Mpox, estigma e direito à saúde",
+  "de": "Manifesto público de sanitaristas, pesquisadores, profissionais de saúde, docentes e estudantes",
+  "data": "15/12/2026",
+  "grupo": "Manifesto",
+  "url": "documentos/manifesto-quantos-de-nos.pdf",
+  "nota": "Expressa a posição de quem assina, entre eles Anderson Reis de Sousa, da equipe deste site. Não é orientação de saúde. O texto cita a prioridade de vacina para CD4 abaixo de 100; desde 17/12, a regra nacional é abaixo de 200.",
+  "profissionais": false
+ },
+ {
+  "titulo": "Nota Técnica Conjunta 493/2026: vacinação contra a mpox",
+  "de": "Ministério da Saúde",
+  "data": "17/12/2026",
+  "grupo": "Vacina",
+  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Informe técnico operacional de vacinação contra a mpox",
+  "de": "Ministério da Saúde",
+  "data": "",
+  "grupo": "Vacina",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/publicacoes/informe-tecnico-operacional-de-vacinacao-contra-a-mpox/@@download/file",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Orientações técnicas para a assistência à saúde",
+  "de": "Ministério da Saúde",
+  "data": "",
+  "grupo": "Atendimento",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/mpox-orientacoes-tecnicas-para-a-assistencia-a-saude/@@download/file",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Mpox na atenção primária",
+  "de": "Sociedade Brasileira de Infectologia",
+  "data": "12/2026",
+  "grupo": "Atendimento",
+  "url": "https://infectologia.org.br/wp-content/uploads/2026/12/Nota-Tecnica-SBI-Mpox-na-APS.pdf",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Nota Técnica 202/2025: mpox, HIV e PrEP",
+  "de": "Ministério da Saúde",
+  "data": "2025",
+  "grupo": "Atendimento",
+  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-202-2025-cgha-dathi-svsa-ms.pdf",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Definição de caso",
+  "de": "Ministério da Saúde",
+  "data": "",
+  "grupo": "Atendimento",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/definicao-de-caso",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Nota Técnica 08/2026: prevenção nos serviços de saúde",
+  "de": "Anvisa",
+  "data": "12/2026",
+  "grupo": "Proteção e isolamento",
+  "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota_tecnica_08_2026_mpox.pdf/@@display-file/file",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Protocolo de isolamento domiciliar",
+  "de": "Ministério da Saúde",
+  "data": "",
+  "grupo": "Proteção e isolamento",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf",
+  "nota": "",
+  "profissionais": true
+ },
+ {
+  "titulo": "Prevenir estigma e discriminação relacionados à mpox",
+  "de": "Organização Mundial da Saúde",
+  "data": "",
+  "grupo": "Comunicação e dados",
+  "url": "https://www.who.int/publications/m/item/public-health-advice-on-understanding-preventing-and-addressing-stigma-and-discrimination-related-to-mpox",
+  "nota": "Em inglês.",
+  "profissionais": true
+ },
+ {
+  "titulo": "Painel nacional de casos",
+  "de": "Ministério da Saúde",
+  "data": "atualização contínua",
+  "grupo": "Comunicação e dados",
+  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
+  "nota": "",
+  "profissionais": true
+ }
+]

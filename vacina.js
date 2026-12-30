@@ -49,9 +49,11 @@ if(falta.length){R.className='resp vres';R.innerHTML=falta.length>1&&!chips('ida
 var o=elegivel({idade:chips('idade'),sint:m('sint'),hiv:m('hiv')?chips('cd4'):'',prep:m('prep'),lab:m('lab'),imun:m('imun'),cont:m('cont')?chips('tipo'):'',dias:chips('dias'),ja:m('ja'),dose:m('vac')?chips('dose'):'0',aldose:m('aldose'),alcomp:m('alcomp'),gest:m('gest')});
 var h='<h3>'+o.t+'</h3><p>'+o.p+'</p><h4>O que fazer</h4><p>'+o.f+'</p>';
 if(o.n.length&&o.s!=='nao'||o.n.length&&m('cont'))h+='<ul>'+o.n.filter(function(x){return o.s!=='nao'||x.indexOf('covid')<0}).map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul>';
-var u=UF[f.elements.uf.value];
-if(u&&o.s!=='nao'&&o.s!=='antes')h+='<h4>'+u.nome+'</h4><p>'+(u.t?u.t+' <span class="fonte">'+u.f+', '+u.d+'.</span>':'Ainda não confirmamos os locais de vacina.')+' <a href="'+f.elements.uf.value+'">Abrir a página do estado</a>.</p>';
 R.className='resp vres '+o.s;R.innerHTML=h;vb.innerHTML='<b>'+o.t+'</b><span>Ver o que fazer</span>';}
+// o estado aparece assim que é escolhido, sem depender do resto do formulário
+var su=f.elements.uf,cx=document.querySelector('.noest');
+function est(){var u=UF[su.value];cx.innerHTML=u?'<h3>'+u.em.charAt(0).toUpperCase()+u.em.slice(1)+' '+u.nome+'</h3><p>'+(u.t||'Ainda não achamos informação publicada sobre a vacina. Fale com o serviço de referência.')+'</p>'+(u.t?'<p class="fonte">'+u.f+', '+u.d+'.</p>':'')+'<p><a class="b" href="onde-ir.html?uf='+u.uf+'">Achar o mais perto de mim</a></p><p><a href="'+su.value+'#locais">Ver '+(u.n>1?'os '+u.n+' locais':'o local')+' '+u.em+' '+u.nome+'</a></p>':''}
+su.addEventListener('change',est);est();
 f.addEventListener('change',ver);f.addEventListener('submit',function(e){e.preventDefault()});
 f.addEventListener('reset',function(){setTimeout(function(){ver()},0)});ver();
 })();

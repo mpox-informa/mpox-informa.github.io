@@ -27,3 +27,13 @@ Mapa: @svg-maps/brazil (CC BY 4.0). Fontes: Fira Sans (OFL).
 ## Classificador da vacina
 
 A regra fica em `vacina.js`. Se a norma mudar, altere a regra e a tabela de conferência em `tools/testar_vacina.js` e rode `node tools/testar_vacina.js`. O teste passa por todas as combinações de respostas.
+
+## O que editar em cada arquivo
+
+- `dados/estados.json`: texto da vacina, casos e exame de cada estado.
+- `dados/locais.json`: locais de atendimento. `selo` pode ser `vacina`, `doses`, `referencia` ou `exame`. Só use `vacina` com fonte que diga que o serviço aplica.
+- `dados/noticias.json`: notícias. Depois de 45 dias, saem sozinhas da página inicial.
+- `dados/documentos.json`: documentos importantes. `profissionais: true` mostra também na página de profissionais.
+- `dados/equipe.json` e `dados/instituicoes.json`: pessoas, fotos (`img/equipe/`) e instituições.
+
+Depois de mudar um arquivo, rode `python3 tools/construir.py` e envie. Os arquivos em `dados/` são a versão que vale.

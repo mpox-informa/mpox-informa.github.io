@@ -81,6 +81,27 @@
   "validade_dias": 90
  },
  {
+  "id": "mulheres",
+  "tema": "Mulheres e gestantes",
+  "pagina": "sobre.html",
+  "fontes": [
+   {
+    "nome": "OMS, perguntas e respostas sobre mpox",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/mpox"
+   },
+   {
+    "nome": "Ministério da Saúde, orientações para profissionais",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/publicacoes/orientacoes-para-profissionais-de-saude.pdf"
+   },
+   {
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
   "id": "diagnostico",
   "tema": "Teste e tratamento",
   "pagina": "sobre.html",
@@ -376,11 +397,19 @@
  },
  {
   "id": "locais",
-  "tema": "Locais de vacina por estado",
-  "pagina": "estados.html",
+  "tema": "Locais de vacina, exame e referência",
+  "pagina": "onde-ir.html",
   "fontes": [
    {
-    "nome": "Secretarias estaduais e municipais, ver cada página",
+    "nome": "Cadastro Nacional de Estabelecimentos de Saúde (CNES)",
+    "url": "https://cnes.datasus.gov.br/"
+   },
+   {
+    "nome": "Ministério da Saúde, serviços de saúde por estado, 2022",
+    "url": "https://www.gov.br/aids/pt-br/acesso-a-informacao/servicos-de-saude"
+   },
+   {
+    "nome": "Página de cada estado, com a fonte da vacina",
     "url": "estados.html"
    }
   ],

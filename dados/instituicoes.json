@@ -1,0 +1,67 @@
+[
+ {
+  "nome": "Universidade Federal da Bahia",
+  "logo": "img/marcas/ufba.webp",
+  "papel": "Realização"
+ },
+ {
+  "nome": "Escola de Enfermagem da UFBA",
+  "logo": "img/marcas/enfermagem-ufba.webp",
+  "papel": "Realização"
+ },
+ {
+  "nome": "Programa de Pós-Graduação em Enfermagem e Saúde da UFBA",
+  "logo": "img/marcas/ppg-enfermagem.webp",
+  "papel": "Realização"
+ },
+ {
+  "nome": "NECTA",
+  "logo": "img/marcas/necta.webp",
+  "papel": "Realização"
+ },
+ {
+  "nome": "Cuida Homem",
+  "logo": "img/marcas/cuida-homem.webp",
+  "papel": "Realização"
+ },
+ {
+  "nome": "Universidade de São Paulo, Ribeirão Preto",
+  "logo": "img/marcas/usp.webp",
+  "papel": "Parceria"
+ },
+ {
+  "nome": "Universidade Federal da Fronteira Sul",
+  "logo": "img/marcas/uffs.webp",
+  "papel": "Parceria"
+ },
+ {
+  "nome": "Universidade Federal de Mato Grosso do Sul",
+  "logo": "img/marcas/ufms.webp",
+  "papel": "Parceria"
+ },
+ {
+  "nome": "Instituto Multiverso",
+  "logo": "img/marcas/multiverso.webp",
+  "papel": "Parceria"
+ },
+ {
+  "nome": "Impulse",
+  "logo": "img/marcas/impulse.webp",
+  "papel": "Parceria"
+ },
+ {
+  "nome": "Universidade Federal do Tocantins",
+  "logo": "img/marcas/uft.webp",
+  "papel": "Parceria"
+ },
+ {
+  "nome": "Universidade Federal do Estado do Rio de Janeiro",
+  "logo": "img/marcas/unirio.webp",
+  "papel": "Parceria"
+ },
+ {
+  "nome": "CNPq",
+  "logo": "img/marcas/cnpq.webp",
+  "papel": "Apoio"
+ }
+]
