@@ -28,5 +28,5 @@ if '--links' in sys.argv:
         except Exception: pass  # site lento ou que recusa robôs não conta como link quebrado
 for t,l in (('Prazo vencido',venc),('Vence em até 7 dias',perto),('Links quebrados',quebr)):
     if l: print(f'## {t}\n\n'+'\n'.join(l)+'\n')
-print(f'## Vacina ainda sem fonte confirmada\n\n{", ".join(sem)}.\n\nDepois de conferir na fonte, atualize o arquivo em `dados/` (valor e data) e rode `python3 tools/construir.py`.')
+print(f'## Vacina ainda sem fonte confirmada\n\n{", ".join(sem)}.\n\nDepois de conferir na fonte, atualize a ficha em `conteudo/` ou o arquivo em `dados/` (valor e data) e rode `python3 tools/construir.py`.')
 sys.exit(1 if venc or perto or quebr else 0)

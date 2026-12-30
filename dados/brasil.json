@@ -30,6 +30,9 @@
  "dados_ate": "2026-12-28",
  "painel_atualizado": "2026-12-29",
  "lido_em": "2026-12-30",
+ "fonte": "Painel Mpox, Ministério da Saúde",
+ "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
+ "semana_1": "2026-01-04",
  "semanas": [
   17,
   14,
@@ -82,7 +85,5 @@
   422,
   324,
   90
- ],
- "fonte": "Painel Mpox, Ministério da Saúde",
- "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox"
+ ]
 }
