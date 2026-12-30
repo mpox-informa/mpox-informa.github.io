@@ -1,0 +1,53 @@
+{
+ "_leia": "Nome, formação e links conforme o Lattes de cada pessoa. 'registro' só com o número do conselho; vazio = não aparece. 'revisou_em' só depois que a pessoa ler o conteúdo de saúde inteiro.",
+ "pessoas": [
+  {
+   "nome": "Nilo Manoel Pereira Vieira Barreto",
+   "papel": "Pesquisador e responsável pelo site",
+   "resumo": "Enfermeiro, com graduação em Medicina pela UFBA (2020 a 2026). Mestre e doutor em Processos Interativos dos Órgãos e Sistemas pela UFBA, com ênfase em epidemiologia, saúde coletiva e doenças infecciosas e parasitárias. Fez pós-doutorado em Saúde do Adulto na Escola de Enfermagem da UFBA, onde cursa o segundo doutorado, em Enfermagem e Saúde.",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/0009402578671537",
+   "orcid": "https://orcid.org/0000-0002-1397-1362",
+   "registro": "",
+   "revisou_em": ""
+  },
+  {
+   "nome": "Anderson Reis de Sousa",
+   "papel": "Orientador e pesquisador responsável pela pesquisa nacional",
+   "resumo": "Enfermeiro, mestre e doutor pela UFBA, com pós-doutorado na Toronto Metropolitan University, no Canadá. É professor adjunto da Escola de Enfermagem da UFBA e um dos líderes do NECTA, o Núcleo de Estudos em Cuidado e Tecnologia da Saúde do Adulto. Pesquisa saúde de homens e masculinidades.",
+   "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/0532233090665413",
+   "orcid": "https://orcid.org/0000-0001-8534-1960",
+   "registro": "",
+   "revisou_em": ""
+  }
+ ],
+ "artigos": [
+  {
+   "titulo": "Health vulnerability behaviors among men who have sex with men in the context of mpox",
+   "tema": "Comportamentos de vulnerabilidade entre homens que fazem sexo com homens no Brasil, em 2022",
+   "revista": "Epidemiologia e Serviços de Saúde, 2026",
+   "de": "Nilo e Anderson",
+   "url": "https://doi.org/10.1590/S2237-96222026v35e20250393.en"
+  },
+  {
+   "titulo": "Mpox vaccine hesitancy among Brazilian men who have sex with men",
+   "tema": "Por que parte dos homens hesita em tomar a vacina contra a mpox",
+   "revista": "Vaccines, 2024",
+   "de": "Nilo e Anderson",
+   "url": "https://doi.org/10.3390/vaccines12111229"
+  },
+  {
+   "titulo": "Exploring self-care practices and health beliefs among men: lessons from the mpox pandemic in Brazil",
+   "tema": "Como homens brasileiros se cuidaram e no que acreditavam durante a mpox",
+   "revista": "Nursing Inquiry, 2024",
+   "de": "Anderson",
+   "url": "https://doi.org/10.1111/nin.12635"
+  },
+  {
+   "titulo": "Chemsex among men who have sex with men during the mpox health crisis in Brazil",
+   "tema": "Uso de substâncias no sexo durante a crise da mpox, em pesquisa nacional",
+   "revista": "Public Health Nursing, 2024",
+   "de": "Anderson",
+   "url": "https://doi.org/10.1111/phn.13308"
+  }
+ ]
+}
