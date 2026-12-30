@@ -54,3 +54,7 @@ Tudo aqui é público, inclusive fichas em revisão e o histórico. Nada de dado
 ## Vacinômetro
 
 `dados/vacinometro.json`, lido nos dois painéis do Ministério indicados em `informacoes.json` (id `vacinometro`). Rever a cada 7 dias.
+
+## Relatos de visitantes ("Fui neste local")
+
+`relato.js` e `functions/api/relato.js`. Guardam só local, opção e dia, na tabela `relato` do mesmo banco D1. Aparecem no cartão a partir de 2 relatos iguais, valem 7 dias e depois são apagados. Não mudam a etiqueta do local: isso é trabalho da equipe, na ficha. Preencher **Relatos conferidos em** na ficha tira os relatos até aquela data.

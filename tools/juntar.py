@@ -59,14 +59,14 @@ def fichas(pasta,secao,titulo,faz):
     for d,_,fs in sorted(os.walk(f'{C}/{pasta}')):
         for f in sorted(fs):
             if not f.endswith('.json'): continue
-            nome=f[:-5]
+            nome=nome_arq=f[:-5]
             try:
                 try: o=json.load(open(f'{d}/{f}',encoding='utf-8'))
                 except ValueError: raise Erro('o arquivo está corrompido')
                 if not isinstance(o,dict): raise Erro('o arquivo está corrompido')
                 nome=t(o,titulo) or nome
                 if pasta!='estados' and o.get('situacao')!='publicado': REV.append((secao,nome)); continue
-                L.append((o,faz(o)))
+                o['_id']=os.path.relpath(f'{d}/{nome_arq}',f'{C}/{pasta}').replace(os.sep,'/'); L.append((o,faz(o)))
             except Erro as e: PROB.append((secao,nome,str(e)))
     return L
 def ordena(L): return [x for o,x in sorted(L,key=lambda p:(num(p[0],'ordem') if num(p[0],'ordem') is not None else 999,norm(json.dumps(p[1],ensure_ascii=False))[:60]))]
@@ -113,7 +113,7 @@ def local(o):
     if a is None or b is None or not(-34<a<6 and -74<b<-32):
         if not c: raise Erro('falta a posição no mapa')
         a,b,ex=c[1],c[2],False
-    return dict(uf=uf,cidade=c[0] if c else t(o,'cidade'),nome=t(o,'nome'),endereco=t(o,'endereco'),bairro=t(o,'bairro'),telefone=tel,lat=a,lon=b,exato=ex,fonte=t(o,'fonte'),url=link(o,'url','Link da fonte',not o.get('base')),conferido=t(o,'conferido'),cnes=t(o,'cnes'),selo=opcao(o,'selo','O que o local oferece',['vacina','doses','referencia','exame']),nota=t(o,'nota'))
+    return dict(uf=uf,cidade=c[0] if c else t(o,'cidade'),nome=t(o,'nome'),endereco=t(o,'endereco'),bairro=t(o,'bairro'),telefone=tel,lat=a,lon=b,exato=ex,fonte=t(o,'fonte'),url=link(o,'url','Link da fonte',not o.get('base')),conferido=t(o,'conferido'),cnes=t(o,'cnes'),selo=opcao(o,'selo','O que o local oferece',['vacina','doses','referencia','exame']),nota=t(o,'nota'),id=o['_id'],visto=dia(o,'visto','Relatos conferidos em',False))
 def estado(o):
     nome=t(o,'nome'); x={k:o[k] for k in ('uf','nome','em','populacao','ministerio')}
     def bloco(k,titulo,chave,faz):

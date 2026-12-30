@@ -101,3 +101,12 @@ document.getElementById('ac-st').textContent=x.desde?'Contando desde '+D(x.desde
 A.innerHTML='<ul class="nums"><li><b>'+F(x.visitas.hoje)+'</b>visitas hoje</li><li><b>'+F(x.visitas.mes)+'</b>nos últimos 30 dias</li><li><b>'+F(x.visitas.total)+'</b>no total</li></ul><div class="duas" style="margin-top:2rem">'+tab('Cliques',x.cliques,C)+tab('Páginas mais vistas',x.paginas.slice(0,15),N)+'</div>'
 }).catch(function(){var s=document.getElementById('ac-st');if(s)s.textContent='Os números não carregaram agora. Tente de novo mais tarde.'})
 })();
+
+/* relatos na Área da equipe */
+(function(){var A=document.getElementById('rl-eq'),S=document.getElementById('rl-st');if(!A||!window.fetch)return;
+var T={tinha:'Tinha',nao:'Não tinha',agenda:'Só agendado',telefone:'Não atende',endereco:'Endereço errado'},K=Object.keys(T);function h(x){return String(x).replace(/[&<>"]/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
+Promise.all([fetch('/api/relato?equipe=1').then(function(r){return r.json()}),fetch('dados/locais.json').then(function(r){return r.json()})]).then(function(a){if(!a[0].ligado)throw 0;var D={},L=[];a[1].forEach(function(o){D[o.id]=o});
+Object.keys(a[0].locais).forEach(function(i){var r=a[0].locais[i],n=0,m=0;K.forEach(function(k){if(r[k]){n+=r[k].n;if(k==='nao'||k==='telefone'||k==='endereco')m+=r[k].n}});if(D[i])L.push([D[i],r,n,m])});
+L.sort(function(x,y){return y[3]-x[3]||y[2]-x[2]});S.textContent=L.length?L.length+(L.length===1?' local com relato.':' locais com relatos.')+' Os que têm mais problemas vêm primeiro.':'Nenhum relato nos últimos 7 dias.';
+if(L.length)A.innerHTML='<div class="rola"><table><thead><tr><th>Local</th><th>Telefone</th>'+K.map(function(k){return'<th class="n">'+T[k]+'</th>'}).join('')+'</tr></thead><tbody>'+L.slice(0,60).map(function(l){var o=l[0];return'<tr><td><b>'+h(o.nome)+'</b><br>'+h(o.cidade)+', '+h(o.uf)+'</td><td>'+(o.telefone?h(o.telefone):'Sem telefone')+'</td>'+K.map(function(k){return'<td class="n">'+(l[1][k]?l[1][k].n:'')+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>'
+}).catch(function(){S.textContent='Os relatos não carregaram agora. Tente de novo mais tarde.'})})();

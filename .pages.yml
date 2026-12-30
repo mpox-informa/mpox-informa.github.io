@@ -243,6 +243,7 @@ content:
           - { name: fonte, label: Fonte, type: string, required: true, description: 'Como Secretaria da Saúde da Bahia. Se você ligou, escreva Contato com o serviço.' }
           - { name: url, component: link_fonte }
           - { name: conferido, label: Conferido em, type: string, required: true, description: 'Mês e ano, como 01/2027. Atualize sempre que conferir.', pattern: { regex: '^(0[1-9]|1[0-2])/20[0-9]{2}$', message: 'Use mês e ano, como 01/2027' } }
+          - { name: visto, label: Relatos conferidos em, type: date, default: '', description: 'Preencha depois de ligar e conferir. Os relatos de visitantes até essa data saem do site.', options: { format: yyyy-MM-dd } }
           - { name: cnes, label: Código CNES, type: string }
           - { name: lat, label: Latitude, type: number, description: Pode deixar vazio. O site usa o centro da cidade. }
           - { name: lon, label: Longitude, type: number }
