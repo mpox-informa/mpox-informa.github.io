@@ -20,9 +20,9 @@ ck.addEventListener('change',function(){var v=function(n){return ck.elements[n].
 if(v('grave')){u=true;h='<h3>Procure atendimento agora</h3><p>Esses sinais precisam de avaliação sem esperar. Em emergência, ligue 192.</p>'}
 else if(v('pele'))h='<h3>Procure uma unidade de saúde</h3><p>Lesões novas precisam ser avaliadas'+(v('risco')?', ainda mais no seu caso, que tem maior risco de complicação':'')+'. Até lá, evite contato próximo, cubra as lesões e não divida objetos.</p>'+uni;
 else if(v('febre')&&(v('contato')||v('risco')))h='<h3>Procure uma unidade de saúde</h3><p>Conte sobre '+(v('contato')?'o contato que teve':'a sua condição de saúde')+' e evite contato próximo com outras pessoas até a avaliação.</p>'+uni;
-else if(v('contato'))h='<h3>Observe por 21 dias</h3><p>Evite relações sexuais nesse período e procure atendimento se surgir qualquer sintoma. Fale logo com a unidade de saúde: a vacina pode ser indicada depois de avaliação.</p><p>Use a calculadora de datas nesta página.</p>';
+else if(v('contato'))h='<h3>Observe por 21 dias</h3><p>Evite relações sexuais nesse período e procure atendimento se surgir qualquer sintoma. Fale logo com a unidade de saúde: a vacina pode ser indicada depois de avaliação. <a href="vacina.html">Veja se a regra inclui você</a>.</p><p>Use a calculadora de datas nesta página.</p>';
 else if(v('febre'))h='<h3>Fique de olho</h3><p>Febre e ínguas têm muitas causas. Procure uma unidade de saúde se não melhorar ou se aparecerem lesões na pele.</p>';
-else if(v('risco'))h='<h3>Capriche na prevenção</h3><p>Se surgirem lesões ou se tiver contato com alguém doente, procure atendimento cedo. <a href="sobre.html#vacina">Veja se a vacina é indicada para você</a>.</p>';
+else if(v('risco'))h='<h3>Capriche na prevenção</h3><p>Se surgirem lesões ou se tiver contato com alguém doente, procure atendimento cedo. <a href="vacina.html">Veja se a vacina é para você</a>.</p>';
 rs.innerHTML=h;rs.classList.toggle('urg',u)})}
 var dt=document.querySelector('form.dat');if(dt){var rd=dt.querySelector('.resp'),dv=rd.innerHTML,i2=dt.elements.d,hj=new Date();i2.max=hj.getFullYear()+'-'+('0'+(hj.getMonth()+1)).slice(-2)+'-'+('0'+hj.getDate()).slice(-2);
 dt.addEventListener('submit',function(e){e.preventDefault()});
@@ -36,6 +36,21 @@ mon=function(){var g=function(k){return Array.from(rc.querySelectorAll('[data-g=
 if(d)t+=' Os sintomas começaram em '+d.split('-').reverse().slice(0,2).join('/')+'.';if(s.length)t+=' Sinto '+junta(s)+'.';if(l.length)t+=' Tenho lesões em: '+junta(l)+'.';if(c.length)t+=' É importante saber que '+junta(c)+'.';t+=' Preciso de máscara e de orientação sobre o exame.';tx.textContent=t};
 rc.addEventListener('change',mon);rc.addEventListener('submit',function(e){e.preventDefault()});mon();
 document.getElementById('cop').addEventListener('click',function(){var o=document.getElementById('copok'),sel=function(){var r=document.createRange();r.selectNodeContents(tx);var w=getSelection();w.removeAllRanges();w.addRange(r);o.textContent='Texto selecionado. Agora copie.'};try{navigator.clipboard.writeText(tx.textContent).then(function(){o.textContent='Copiado.'},sel)}catch(e){sel()}})}
+// profissional exposto: Anvisa NT 08/2026, NT Conjunta 493/2026 e protocolo de PEP
+var ex=document.querySelector('form.exp');if(ex){var rx=ex.querySelector('.resp'),ix=rx.innerHTML,dx=ex.elements.d,hx=new Date();dx.max=hx.getFullYear()+'-'+('0'+(hx.getMonth()+1)).slice(-2)+'-'+('0'+hx.getDate()).slice(-2);
+ex.addEventListener('submit',function(e){e.preventDefault()});ex.addEventListener('change',function(){var c=ex.querySelector('input[name=como]:checked'),h='',u=false;c=c&&c.value;
+if(ex.elements.s.checked){u=true;h='<h3>Afaste-se da assistência e procure avaliação agora</h3><p>Vale para qualquer sintoma compatível, mesmo sem lesão na pele. Avise a chefia e o controle de infecção. Com sintomas, a vacina não é aplicada.</p>'+(c==='perf'||c==='resp'?'<p>Siga também, hoje, o fluxo de acidente com material biológico.</p>':'')}
+else if(!c||!dx.value)h=ix;else{var p=dx.value.split('-'),q=function(n){return new Date(+p[0],p[1]-1,+p[2]+n)},z=new Date(hx.getFullYear(),hx.getMonth(),hx.getDate()),w=function(n){return q(n).toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})};
+if(q(0)>z)h='<p>Escolha uma data que já passou.</p>';
+else if(c==='epi')h='<h3>Risco baixo</h3><p>Com a proteção completa e sem falhas, a vacina não é indicada por esse contato. Siga a rotina e avise o serviço se surgir algum sintoma até '+w(21)+'.</p>';
+else{h='<h3>Comunique hoje e observe até '+w(21)+'</h3><ul>';
+if(c==='perf')h+='<li>Lave o local com água e sabão, sem espremer.</li>';if(c==='resp')h+='<li>Lave o local com bastante água ou soro fisiológico.</li>';
+if(c==='perf'||c==='resp')h+='<li>Abra também o fluxo de acidente com material biológico. A PEP contra o HIV, se indicada, começa o quanto antes, em até 72 horas.</li>';
+h+='<li>Registre a exposição na chefia, no controle de infecção ou na saúde do trabalhador.</li>';
+h+=z>q(14)?'<li>O prazo da vacina, de 14 dias, terminou em '+w(14)+'.</li>':'<li>Peça avaliação para a vacina se você tem de 18 a 49 anos. '+(z>q(4)?'O melhor prazo já passou, mas ainda dá até '+w(14)+'.':'O melhor prazo é até '+w(4)+', com limite em '+w(14)+'.')+'</li>';
+h+='<li>Sem sintomas, você pode continuar trabalhando, com verificação diária e antes de cada turno.</li></ul>'}}
+rx.innerHTML=h;rx.classList.toggle('urg',u)})}
+var im=document.getElementById('imp');if(im)im.addEventListener('click',function(){document.body.classList.add('so-folha');print();setTimeout(function(){document.body.classList.remove('so-folha')},500)});
 // busca nas dúvidas
 var qb=document.getElementById('q');if(qb){var lim=function(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};qb.addEventListener('input',function(){var v=lim(qb.value.trim()),n=0;document.querySelectorAll('.gr').forEach(function(g){var k=0;g.querySelectorAll('details').forEach(function(d){var ok=!v||lim(d.textContent).indexOf(v)>-1;d.hidden=!ok;d.open=!!v&&ok;if(ok)k++});g.hidden=!k;n+=k});document.getElementById('nada').hidden=n>0})}
 // tabela que ordena

@@ -22,3 +22,7 @@ Site com informações sobre mpox no Brasil, com fonte e data em cada informaç�
 - `rascunho: true` em `dados/config.json` mostra o aviso de teste e esconde o site dos buscadores.
 
 Mapa: @svg-maps/brazil (CC BY 4.0). Fontes: Fira Sans (OFL).
+
+## Classificador da vacina
+
+A regra fica em `vacina.js`. Se a norma mudar, altere a regra e a tabela de conferência em `tools/testar_vacina.js` e rode `node tools/testar_vacina.js`. O teste passa por todas as combinações de respostas.

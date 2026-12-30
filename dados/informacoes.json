@@ -128,13 +128,13 @@
   "validade_dias": 30
  },
  {
-  "id": "profissionais",
-  "tema": "Para profissionais",
+  "id": "atender",
+  "tema": "Como atender",
   "pagina": "profissionais.html",
   "fontes": [
    {
-    "nome": "Ministério da Saúde, página Mpox",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+    "nome": "Sociedade Brasileira de Infectologia, mpox na atenção primária",
+    "url": "https://infectologia.org.br/wp-content/uploads/2026/12/Nota-Tecnica-SBI-Mpox-na-APS.pdf"
    },
    {
     "nome": "Ministério da Saúde, definição de caso",
@@ -145,16 +145,71 @@
     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/mpox-orientacoes-tecnicas-para-a-assistencia-a-saude/@@download/file"
    },
    {
-    "nome": "Ministério da Saúde, Nota Técnica Conjunta 493/2026",
-    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf"
-   },
-   {
-    "nome": "Organização Mundial da Saúde, folha informativa",
-    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+    "nome": "Ministério da Saúde, Nota Técnica 202/2025",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-no-202-2025-cgha-dathi-svsa-ms.pdf"
    }
   ],
   "revisado_em": "2026-12-30",
   "validade_dias": 30
+ },
+ {
+  "id": "conversa",
+  "tema": "Conversa sobre saúde sexual",
+  "pagina": "profissionais.html",
+  "fontes": [
+   {
+    "nome": "Protocolo Brasileiro para IST, abordagem às pessoas com vida sexual ativa",
+    "url": "https://scielosp.org/pdf/ress/2021.v30nspe1/e2020628/pt"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 180
+ },
+ {
+  "id": "equipe-saude",
+  "tema": "Proteção de quem atende",
+  "pagina": "profissionais.html",
+  "fontes": [
+   {
+    "nome": "Anvisa, Nota Técnica 08/2026",
+    "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota_tecnica_08_2026_mpox.pdf/@@display-file/file"
+   },
+   {
+    "nome": "Ministério da Saúde, Nota Técnica Conjunta 493/2026",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf"
+   },
+   {
+    "nome": "Ministério da Saúde, protocolo de PEP",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/PCDTPEP.pdf"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 30
+ },
+ {
+  "id": "elegibilidade",
+  "tema": "Classificador da vacina",
+  "pagina": "vacina.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, Nota Técnica Conjunta 493/2026",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf"
+   },
+   {
+    "nome": "Ministério da Saúde, informe técnico de vacinação",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/publicacoes/informe-tecnico-operacional-de-vacinacao-contra-a-mpox/@@download/file"
+   },
+   {
+    "nome": "Ministério da Saúde, página Mpox",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+   },
+   {
+    "nome": "Sociedade Brasileira de Infectologia, mpox na atenção primária",
+    "url": "https://infectologia.org.br/wp-content/uploads/2026/12/Nota-Tecnica-SBI-Mpox-na-APS.pdf"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 15
  },
  {
   "id": "vacina",
