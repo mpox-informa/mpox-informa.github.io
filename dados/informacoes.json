@@ -137,12 +137,16 @@
     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
    },
    {
-    "nome": "Ministério da Saúde, 22/12/2026",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+    "nome": "Ministério da Saúde, definição de caso",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/definicao-de-caso"
    },
    {
-    "nome": "Ministério da Saúde, protocolo de isolamento domiciliar",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf"
+    "nome": "Ministério da Saúde, orientações técnicas para a assistência",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/mpox-orientacoes-tecnicas-para-a-assistencia-a-saude/@@download/file"
+   },
+   {
+    "nome": "Ministério da Saúde, Nota Técnica Conjunta 493/2026",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf"
    },
    {
     "nome": "Organização Mundial da Saúde, folha informativa",
@@ -158,12 +162,12 @@
   "pagina": "sobre.html",
   "fontes": [
    {
-    "nome": "Ministério da Saúde, 22/12/2026",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+    "nome": "Ministério da Saúde, Nota Técnica Conjunta 493/2026",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf"
    },
    {
-    "nome": "Ministério da Saúde, página Mpox",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+    "nome": "Ministério da Saúde, 22/12/2026",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
    },
    {
     "nome": "Ministério da Saúde, perguntas frequentes",
@@ -175,16 +179,74 @@
  },
  {
   "id": "mitos",
-  "tema": "Mitos e dúvidas",
-  "pagina": "sobre.html",
+  "tema": "Dúvidas e mitos",
+  "pagina": "duvidas.html",
   "fontes": [
    {
     "nome": "Ministério da Saúde, perguntas frequentes",
     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/faq"
    },
    {
+    "nome": "OMS, perguntas e respostas sobre mpox",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/mpox"
+   },
+   {
+    "nome": "OMS, perguntas e respostas sobre vacinas",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/mpox-vaccines"
+   },
+   {
+    "nome": "Ministério da Saúde, Nota Técnica Conjunta 493/2026",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf"
+   },
+   {
     "nome": "Ministério da Saúde, 22/12/2026",
     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 60
+ },
+ {
+  "id": "cuidar",
+  "tema": "Cuidados em casa e alívio",
+  "pagina": "cuidar.html",
+  "fontes": [
+   {
+    "nome": "OMS, perguntas e respostas sobre mpox",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/mpox"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
+   },
+   {
+    "nome": "Ministério da Saúde, protocolo de isolamento domiciliar",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf"
+   },
+   {
+    "nome": "Ministério da Saúde, orientações técnicas para a assistência",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/mpox-orientacoes-tecnicas-para-a-assistencia-a-saude/@@download/file"
+   }
+  ],
+  "revisado_em": "2026-12-30",
+  "validade_dias": 90
+ },
+ {
+  "id": "homens",
+  "tema": "Sinais no corpo",
+  "pagina": "cuidar.html",
+  "fontes": [
+   {
+    "nome": "Ministério da Saúde, definição de caso",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/definicao-de-caso"
+   },
+   {
+    "nome": "OMS, perguntas e respostas sobre mpox",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/mpox"
+   },
+   {
+    "nome": "Ministério da Saúde, protocolo de isolamento domiciliar",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf"
    }
   ],
   "revisado_em": "2026-12-30",
@@ -219,6 +281,14 @@
    {
     "nome": "Ministério da Saúde, protocolo de isolamento domiciliar",
     "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/protocolo_isolamento_domiciliar_08_setembro.pdf"
+   },
+   {
+    "nome": "Ministério da Saúde, orientações técnicas para a assistência",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox/protocolos/mpox-orientacoes-tecnicas-para-a-assistencia-a-saude/@@download/file"
+   },
+   {
+    "nome": "Organização Mundial da Saúde, folha informativa",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox"
    }
   ],
   "revisado_em": "2026-12-30",
