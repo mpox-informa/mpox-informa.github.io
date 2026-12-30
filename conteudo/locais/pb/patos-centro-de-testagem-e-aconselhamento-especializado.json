@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "Patos",
+  "nome": "Centro de Testagem e Aconselhamento Especializado",
+  "selo": "vacina",
+  "endereco": "Rua Alto Casteliano, 1352",
+  "bairro": "Jd Guanabara",
+  "telefone": "(83) 3423-3645",
+  "nota": "Serviço de referência do estado para a vacina. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "3456277",
+  "lat": -7.034,
+  "lon": -37.2777,
+  "exato": true,
+  "base": true
+}

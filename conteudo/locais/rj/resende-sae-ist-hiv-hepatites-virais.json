@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Resende",
+  "nome": "SAE IST HIV Hepatites Virais",
+  "selo": "referencia",
+  "endereco": "Rua Doutor João Maia, 42",
+  "bairro": "Centro",
+  "telefone": "(24) 3354-6752",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2020",
+  "cnes": "7278136",
+  "lat": -22.4691,
+  "lon": -44.4464,
+  "exato": true,
+  "base": true
+}

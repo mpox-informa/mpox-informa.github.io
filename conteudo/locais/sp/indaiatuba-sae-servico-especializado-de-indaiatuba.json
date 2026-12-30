@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Indaiatuba",
+  "nome": "SAE Serviço Especializado de Indaiatuba",
+  "selo": "referencia",
+  "endereco": "Avenida Visconde de Indaiatuba, 199",
+  "bairro": "Vila Vitória",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7597738",
+  "lat": -23.0872,
+  "lon": -47.2047,
+  "exato": true,
+  "base": true
+}

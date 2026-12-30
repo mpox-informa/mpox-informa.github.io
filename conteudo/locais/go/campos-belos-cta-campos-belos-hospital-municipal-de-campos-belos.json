@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Campos Belos",
+  "nome": "CTA - Campos Belos / Hospital Municipal de Campos Belos",
+  "selo": "referencia",
+  "endereco": "Av. Desembargador Rivadavia Licinio de Miranda, s/nº, Setor Cruzeiro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -13.035,
+  "lon": -46.7681,
+  "exato": false,
+  "base": true
+}

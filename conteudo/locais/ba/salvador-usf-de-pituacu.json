@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF de Pituacu",
+  "selo": "exame",
+  "endereco": "Rua Gonçalves Cesimbra, 88",
+  "bairro": "Pituacu",
+  "telefone": "(71) 3202-0600",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "3909611",
+  "lat": -13.015,
+  "lon": -38.488,
+  "exato": true,
+  "base": true
+}

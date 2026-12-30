@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Remanso",
+  "nome": "SAE/CTA Remanso",
+  "selo": "doses",
+  "endereco": "Rua Cidade de Ipiaú, 201",
+  "bairro": "Centro",
+  "telefone": "(74) 3535-0649",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "6043445",
+  "lat": -9.6186,
+  "lon": -42.0798,
+  "exato": true,
+  "base": true
+}

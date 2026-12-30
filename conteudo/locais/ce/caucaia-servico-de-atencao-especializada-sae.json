@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Caucaia",
+  "nome": "Serviço de Atenção Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua José da Rocha Sales, 155",
+  "bairro": "Açude",
+  "telefone": "(85) 3342-4174",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "6231721",
+  "lat": -3.7361,
+  "lon": -38.6555,
+  "exato": true,
+  "base": true
+}

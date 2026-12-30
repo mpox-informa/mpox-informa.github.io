@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Ponta Porã",
+  "nome": "Serviço Ambulatorial Especializado SAE",
+  "selo": "doses",
+  "endereco": "Soilo de Freitas",
+  "bairro": "São Domingos",
+  "telefone": "(67) 3010-0960",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar. Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "5337232",
+  "lat": -22.5361,
+  "lon": -55.726,
+  "exato": true,
+  "base": true
+}

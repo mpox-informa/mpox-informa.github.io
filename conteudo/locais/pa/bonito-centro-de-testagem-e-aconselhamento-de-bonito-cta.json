@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Bonito",
+  "nome": "Centro de Testagem e Aconselhamento de Bonito CTA",
+  "selo": "referencia",
+  "endereco": "Avenida Ruth Passarinho",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "7512910",
+  "lat": -1.3661,
+  "lon": -47.308,
+  "exato": true,
+  "base": true
+}

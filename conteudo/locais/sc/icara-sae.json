@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Içara",
+  "nome": "SAE",
+  "selo": "referencia",
+  "endereco": "Rua João Menegaro Esquina com Avenida Costa e Sil",
+  "bairro": "Centro",
+  "telefone": "(48) 3432-8890",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "5364590",
+  "lat": -28.7189,
+  "lon": -49.3021,
+  "exato": true,
+  "base": true
+}

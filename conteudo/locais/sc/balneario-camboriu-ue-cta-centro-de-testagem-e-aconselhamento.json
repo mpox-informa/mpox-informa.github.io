@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Balneário Camboriú",
+  "nome": "Ue CTA Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua 2350, 560",
+  "bairro": "Centro",
+  "telefone": "(47) 3363-6741",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "3389626",
+  "lat": -26.9986,
+  "lon": -48.6377,
+  "exato": true,
+  "base": true
+}

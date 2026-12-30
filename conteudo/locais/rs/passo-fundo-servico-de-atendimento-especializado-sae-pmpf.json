@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Passo Fundo",
+  "nome": "Serviço de Atendimento Especializado SAE Pmpf",
+  "selo": "referencia",
+  "endereco": "Rua Silva Jardim, 714",
+  "bairro": "Centro",
+  "telefone": "(54) 3311-7236",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "2246716",
+  "lat": -28.258,
+  "lon": -52.4003,
+  "exato": true,
+  "base": true
+}

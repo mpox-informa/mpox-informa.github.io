@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h Pirajá Santo Inácio",
+  "selo": "exame",
+  "endereco": "Rua Direta de Santo Inácio",
+  "bairro": "Santo Inácio",
+  "telefone": "(71) 3273-4673",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "9030158",
+  "lat": -12.9317,
+  "lon": -38.4638,
+  "exato": true,
+  "base": true
+}

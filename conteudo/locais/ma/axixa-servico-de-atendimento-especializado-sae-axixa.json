@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Axixá",
+  "nome": "Serviço de Atendimento Especializado SAE Axixá",
+  "selo": "referencia",
+  "endereco": "Rua Senador José Sarney",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4225996",
+  "lat": -2.8378,
+  "lon": -44.4547,
+  "exato": true,
+  "base": true
+}

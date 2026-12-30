@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Codó",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Codó",
+  "selo": "referencia",
+  "endereco": "Av Miguel Bauri",
+  "bairro": "Centro",
+  "telefone": "(99) 3661-1399",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "2531127",
+  "lat": -4.4522,
+  "lon": -43.8893,
+  "exato": true,
+  "base": true
+}

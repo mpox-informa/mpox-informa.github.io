@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UBS Nelson Piauhy Dourado",
+  "selo": "exame",
+  "endereco": "Rua Endeo Nascimento",
+  "bairro": "Águas Claras",
+  "telefone": "(71) 3202-1289",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "0007021",
+  "lat": -12.8863,
+  "lon": -38.4311,
+  "exato": true,
+  "base": true
+}

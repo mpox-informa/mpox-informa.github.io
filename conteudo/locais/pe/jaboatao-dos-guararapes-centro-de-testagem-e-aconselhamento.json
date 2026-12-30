@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Jaboatão dos Guararapes",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Arão Lins de Andrade, 528",
+  "bairro": "Prazeres",
+  "telefone": "(81) 3375-1474",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2346702",
+  "lat": -8.1633,
+  "lon": -34.9239,
+  "exato": true,
+  "base": true
+}

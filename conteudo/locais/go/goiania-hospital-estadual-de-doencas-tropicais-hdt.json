@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Goiânia",
+  "nome": "Hospital Estadual de Doenças Tropicais (HDT)",
+  "selo": "vacina",
+  "endereco": "Avenida Contorno, 3556",
+  "bairro": "Bela Vista",
+  "telefone": "(62) 3801-3658",
+  "nota": "Ligue antes de ir.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2506661",
+  "lat": -16.7307,
+  "lon": -49.2359,
+  "exato": true,
+  "base": true
+}

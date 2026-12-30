@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Balneário Rincão",
+  "nome": "SAE Serviço de Assistência Especializada Balneário Rincão",
+  "selo": "referencia",
+  "endereco": "Luiz Maria Júlia, 970",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "0942413",
+  "lat": -28.8202,
+  "lon": -49.2299,
+  "exato": true,
+  "base": true
+}

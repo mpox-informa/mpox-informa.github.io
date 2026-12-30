@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Almirante Tamandaré",
+  "nome": "SAE/CTA Almirante Tamandaré",
+  "selo": "doses",
+  "endereco": "Rua José Real Prado, 15",
+  "bairro": "São Francisco",
+  "telefone": "(41) 3698-4797",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7845618",
+  "lat": -25.318,
+  "lon": -49.2606,
+  "exato": true,
+  "base": true
+}

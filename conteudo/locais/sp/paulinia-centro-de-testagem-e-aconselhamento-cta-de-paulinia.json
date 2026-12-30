@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Paulínia",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Paulínia",
+  "selo": "referencia",
+  "endereco": "Rua Maria das Does Leal Queiroz, 777",
+  "bairro": "Jardim Calegaris",
+  "telefone": "(19) 3874-2056",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "9151494",
+  "lat": -22.7621,
+  "lon": -47.1515,
+  "exato": true,
+  "base": true
+}

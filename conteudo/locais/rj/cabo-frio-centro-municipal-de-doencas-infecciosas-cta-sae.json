@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Cabo Frio",
+  "nome": "Centro Municipal de Doenças Infecciosas CTA SAE",
+  "selo": "referencia",
+  "endereco": "Rua Expedicionários da Pátria, 200",
+  "bairro": "São Cristóvão",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "8674086",
+  "lat": -22.8916,
+  "lon": -42.0396,
+  "exato": true,
+  "base": true
+}

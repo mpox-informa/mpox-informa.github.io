@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Recife",
+  "nome": "Hospital Correia Picanço",
+  "selo": "referencia",
+  "endereco": "Rua Padre Roma, 149",
+  "bairro": "Tamarineira",
+  "telefone": "(81) 3184-3980",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0000981",
+  "lat": -8.0338,
+  "lon": -34.9047,
+  "exato": true,
+  "base": true
+}

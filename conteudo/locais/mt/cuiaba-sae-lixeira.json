@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Cuiabá",
+  "nome": "SAE Lixeira",
+  "selo": "referencia",
+  "endereco": "Avenida João Gomes Monteiro Sobrinho, 575",
+  "bairro": "Lixeira",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2534266",
+  "lat": -15.5789,
+  "lon": -56.0342,
+  "exato": true,
+  "base": true
+}

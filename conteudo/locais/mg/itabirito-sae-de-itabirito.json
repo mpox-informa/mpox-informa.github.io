@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Itabirito",
+  "nome": "SAE de Itabirito",
+  "selo": "referencia",
+  "endereco": "Rodovia dos Inconfidentes, BR 356- Km 55",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.2501,
+  "lon": -43.8038,
+  "exato": false,
+  "base": true
+}

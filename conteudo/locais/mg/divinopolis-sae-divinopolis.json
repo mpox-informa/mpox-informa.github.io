@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Divinópolis",
+  "nome": "SAE Divinópolis",
+  "selo": "referencia",
+  "endereco": "Avenida Getulio Vargas, 550 - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.1446,
+  "lon": -44.8912,
+  "exato": false,
+  "base": true
+}

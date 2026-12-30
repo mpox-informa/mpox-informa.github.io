@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Mirandópolis",
+  "nome": "Centro de Saúde Municipal",
+  "selo": "referencia",
+  "endereco": "Av. Raul da Cunha Bueno, 585",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.1313,
+  "lon": -51.1035,
+  "exato": false,
+  "base": true
+}

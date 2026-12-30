@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Coelho Neto",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Dr Luís Raimundo",
+  "bairro": "Centro",
+  "telefone": "(98) 93473-1132",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "4118499",
+  "lat": -4.2563,
+  "lon": -43.013,
+  "exato": true,
+  "base": true
+}

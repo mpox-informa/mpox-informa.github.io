@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Americana",
+  "nome": "SAE",
+  "selo": "referencia",
+  "endereco": "Av Ana Almeida Pioli",
+  "bairro": "Jd Nossa Senhora de",
+  "telefone": "(19) 3478-3039",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "6928544",
+  "lat": -22.7408,
+  "lon": -47.309,
+  "exato": true,
+  "base": true
+}

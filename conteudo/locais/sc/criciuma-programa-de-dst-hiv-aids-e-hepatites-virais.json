@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Criciúma",
+  "nome": "Programa de DST HIV AIDS e Hepatites Virais",
+  "selo": "referencia",
+  "endereco": "Rua Rio dos Cedros, 155",
+  "bairro": "Santa Augusta",
+  "telefone": "(48) 3445-8730",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "5034663",
+  "lat": -28.6782,
+  "lon": -49.3699,
+  "exato": true,
+  "base": true
+}

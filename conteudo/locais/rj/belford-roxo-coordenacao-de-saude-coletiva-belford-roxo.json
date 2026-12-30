@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Belford Roxo",
+  "nome": "Coordenação de Saúde Coletiva Belford Roxo",
+  "selo": "referencia",
+  "endereco": "RUA CAMARATUBA 186, Amélia",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.764,
+  "lon": -43.3992,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "São Mateus",
+  "nome": "SAE/CTA Centro de Testagem e Aconselhamento e DST HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Manoel Pessanha, 240",
+  "bairro": "Boa Vista",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "2532158",
+  "lat": -18.7168,
+  "lon": -39.8615,
+  "exato": true,
+  "base": true
+}

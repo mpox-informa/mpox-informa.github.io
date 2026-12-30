@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Ituiutaba",
+  "nome": "Ambulatório de Doenças Infectocontagiosa - Ituiutaba",
+  "selo": "referencia",
+  "endereco": "AVENIDA 45 164, Elândia",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -18.9772,
+  "lon": -49.4639,
+  "exato": false,
+  "base": true
+}

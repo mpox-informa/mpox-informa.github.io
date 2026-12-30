@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Belém",
+  "nome": "UMS do Satélite",
+  "selo": "exame",
+  "endereco": "Travessa We 8 Cj Satelite",
+  "bairro": "Coqueiro",
+  "telefone": "(91) 3248-3122",
+  "nota": "Coleta o exame depois do encaminhamento de uma unidade municipal. Atende das 8h às 17h.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "2695235",
+  "lat": -1.3408,
+  "lon": -48.4424,
+  "exato": true,
+  "base": true
+}

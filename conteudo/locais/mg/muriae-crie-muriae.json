@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Muriaé",
+  "nome": "CRIE Muriaé",
+  "selo": "referencia",
+  "endereco": "BR 356 KM 269, 455",
+  "bairro": "Leblon",
+  "telefone": "(32) 2020-8058",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "5614961",
+  "lat": -21.126,
+  "lon": -42.3417,
+  "exato": true,
+  "base": true
+}

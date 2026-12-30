@@ -1,0 +1,25 @@
+{
+  "uf": "SC",
+  "nome": "Santa Catarina",
+  "em": "em",
+  "populacao": 8312759,
+  "ministerio": 84,
+  "secretaria": {
+    "casos": 56,
+    "data": "2026-12-21",
+    "fonte": "SCC10, citando a SES-SC",
+    "url": "https://scc10.com.br/cotidiano/saude/mpox-santa-catarina-56-casos-isolamento-preconceito/",
+    "oficial": false
+  },
+  "vacina": {
+    "texto": "O estado entrou na remessa de dezembro, mas não achamos a lista de locais por cidade. Fale com o serviço de referência onde você é acompanhado ou com o mais perto de você.",
+    "locais": [],
+    "data": "2026-12-24",
+    "fonte": "SCC10",
+    "url": "https://scc10.com.br/cotidiano/saude/mpox-santa-catarina-56-casos-isolamento-preconceito/",
+    "nivel": "geral"
+  },
+  "teste": null,
+  "site": "https://www.saude.sc.gov.br/",
+  "link": null
+}

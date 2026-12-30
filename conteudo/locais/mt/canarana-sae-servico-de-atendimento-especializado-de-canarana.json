@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Canarana",
+  "nome": "SAE Serviço de Atendimento Especializado de Canarana",
+  "selo": "referencia",
+  "endereco": "Av Santa Catarina",
+  "bairro": "Centro",
+  "telefone": "(66) 3478-1666",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6781063",
+  "lat": -13.5528,
+  "lon": -52.2702,
+  "exato": true,
+  "base": true
+}

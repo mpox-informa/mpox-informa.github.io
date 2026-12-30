@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Nova Andradina",
+  "nome": "SAE Serviço Ambulatorial Especializado",
+  "selo": "doses",
+  "endereco": "Rua Artur da Costa e Silva, 871",
+  "bairro": "Capile",
+  "telefone": "(67) 3441-1250",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "9055320",
+  "lat": -22.2478,
+  "lon": -53.3419,
+  "exato": true,
+  "base": true
+}

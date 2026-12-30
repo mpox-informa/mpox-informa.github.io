@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Casa Branca",
+  "nome": "C.s. II",
+  "selo": "referencia",
+  "endereco": "Rua Lucio Leonel, 357, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.7708,
+  "lon": -47.0852,
+  "exato": false,
+  "base": true
+}

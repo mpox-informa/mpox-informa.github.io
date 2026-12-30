@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Aparecida",
+  "nome": "Programa Municipal IST Aparecida",
+  "selo": "referencia",
+  "endereco": "Rua Padre Claro Monteiro, 179",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "4264355",
+  "lat": -22.8445,
+  "lon": -45.2288,
+  "exato": true,
+  "base": true
+}

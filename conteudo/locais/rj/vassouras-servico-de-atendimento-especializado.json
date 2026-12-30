@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Vassouras",
+  "nome": "Serviço de Atendimento Especializado",
+  "selo": "referencia",
+  "endereco": "Rua General Ozorio, 154",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4086082",
+  "lat": -22.4105,
+  "lon": -43.6636,
+  "exato": true,
+  "base": true
+}

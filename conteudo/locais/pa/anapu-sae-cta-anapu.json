@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Anapu",
+  "nome": "SAE/CTA Anapu",
+  "selo": "referencia",
+  "endereco": "Rua Santo Agostinho",
+  "bairro": "Imperatriz",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "9787429",
+  "lat": -3.4615,
+  "lon": -51.2032,
+  "exato": true,
+  "base": true
+}

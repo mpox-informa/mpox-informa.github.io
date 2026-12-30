@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "UBS 3 Ceilândia",
+  "selo": "vacina",
+  "endereco": "QNM 15, Lote D",
+  "bairro": "Ceilândia Sul",
+  "telefone": "(61) 2017-2074",
+  "nota": "A secretaria chama quem tem direito. Você também pode ir para saber como agendar. Quarta, 9h às 15h.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0010995",
+  "lat": -15.831,
+  "lon": -48.0965,
+  "exato": true,
+  "base": true
+}

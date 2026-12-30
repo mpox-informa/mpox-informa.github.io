@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Registro",
+  "nome": "UBS IV",
+  "selo": "referencia",
+  "endereco": "Av. Clara Gianotti de Souza, 345, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -24.4979,
+  "lon": -47.8449,
+  "exato": false,
+  "base": true
+}

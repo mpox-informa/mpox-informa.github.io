@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Barretos",
+  "nome": "Serviço de Assistência Especializado SAE CTA",
+  "selo": "referencia",
+  "endereco": "Avenida Jerônimo Alves Pereira, 490",
+  "bairro": "Jardim Universitário",
+  "telefone": "(17) 3612-2470",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "6655025",
+  "lat": -20.5824,
+  "lon": -48.5651,
+  "exato": true,
+  "base": true
+}

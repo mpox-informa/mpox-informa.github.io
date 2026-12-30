@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Viçosa",
+  "nome": "Serviço de Atendimento Especializado CTA CRIE",
+  "selo": "referencia",
+  "endereco": "Santa Luzia, 245",
+  "bairro": "Centro",
+  "telefone": "(31) 3892-5675",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2099403",
+  "lat": -20.7628,
+  "lon": -42.8815,
+  "exato": true,
+  "base": true
+}

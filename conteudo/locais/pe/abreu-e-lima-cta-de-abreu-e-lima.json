@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Abreu e Lima",
+  "nome": "CTA de Abreu e Lima",
+  "selo": "referencia",
+  "endereco": "Praça da Bandeira",
+  "bairro": "Centro",
+  "telefone": "(81) 3542-7839",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "6118011",
+  "lat": -7.9079,
+  "lon": -34.8998,
+  "exato": true,
+  "base": true
+}

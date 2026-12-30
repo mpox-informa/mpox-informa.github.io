@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Russas",
+  "nome": "Serviço de Atenção Especializada em HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Monsenhor João Luiz, 41",
+  "bairro": "Centro",
+  "telefone": "(88) 3411-8423",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6408850",
+  "lat": -4.9399,
+  "lon": -37.9742,
+  "exato": true,
+  "base": true
+}

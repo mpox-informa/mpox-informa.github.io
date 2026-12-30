@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Campo Verde",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Avenida Presidente João Goulart",
+  "bairro": "Jardim Campo Verde",
+  "telefone": "(66) 3419-2288",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "5364116",
+  "lat": -15.5542,
+  "lon": -55.1562,
+  "exato": true,
+  "base": true
+}

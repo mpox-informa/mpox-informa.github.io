@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Peixoto de Azevedo",
+  "nome": "SAE Unidade de Atendimento Especializado em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Afonso Bonilha, 300",
+  "bairro": "Centro Antigo",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "9367500",
+  "lat": -10.2458,
+  "lon": -54.9937,
+  "exato": true,
+  "base": true
+}

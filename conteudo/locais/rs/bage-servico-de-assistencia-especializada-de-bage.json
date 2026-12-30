@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Bagé",
+  "nome": "Serviço de Assistência Especializada de Bagé",
+  "selo": "referencia",
+  "endereco": "R. Carlos Mangabeira, 519, Menino Deus",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -31.3297,
+  "lon": -54.0999,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Juara",
+  "nome": "SAE/CTA Centro de Testagem e Aconselhamento Juará",
+  "selo": "referencia",
+  "endereco": "José Pedro Dias",
+  "bairro": "Centro",
+  "telefone": "(66) 99658-5989",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "5481139",
+  "lat": -11.2541,
+  "lon": -57.5056,
+  "exato": true,
+  "base": true
+}

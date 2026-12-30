@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Ponta Grossa",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "doses",
+  "endereco": "Comendador Miro, 1420",
+  "bairro": "Centro",
+  "telefone": "(42) 3220-1000",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "5881005",
+  "lat": -25.0931,
+  "lon": -50.1674,
+  "exato": true,
+  "base": true
+}

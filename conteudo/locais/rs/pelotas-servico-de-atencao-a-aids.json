@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Pelotas",
+  "nome": "Serviço de Atenção a AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Lobo da Costa, 1764",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "3010260",
+  "lat": -31.7677,
+  "lon": -52.3501,
+  "exato": true,
+  "base": true
+}

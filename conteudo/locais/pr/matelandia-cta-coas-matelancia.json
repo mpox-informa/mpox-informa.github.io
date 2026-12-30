@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Matelândia",
+  "nome": "CTA/COAS - Matelância",
+  "selo": "referencia",
+  "endereco": "Rua Onze de Junho, 930, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -25.2496,
+  "lon": -53.9935,
+  "exato": false,
+  "base": true
+}

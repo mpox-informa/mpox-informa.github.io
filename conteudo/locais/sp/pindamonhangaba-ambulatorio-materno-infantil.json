@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Pindamonhangaba",
+  "nome": "Ambulatório Materno Infantil",
+  "selo": "referencia",
+  "endereco": "Rua Frederico machado, 179, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.9246,
+  "lon": -45.4613,
+  "exato": false,
+  "base": true
+}

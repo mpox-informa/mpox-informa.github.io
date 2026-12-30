@@ -1,0 +1,33 @@
+{
+  "uf": "BA",
+  "nome": "Bahia",
+  "em": "na",
+  "populacao": 14889472,
+  "ministerio": 82,
+  "secretaria": {
+    "casos": 79,
+    "data": "2026-12-16",
+    "fonte": "Governo da Bahia, com dados da Sesab",
+    "url": "https://www.ba.gov.br/noticias/386634/bahia-ocupa-a-8-posicao-no-pais-em-casos-de-mpox-em-2026",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "As primeiras doses vão para 36 municípios, na capital e no interior. Não há vacinação aberta: o serviço de referência identifica, chama e agenda quem tem indicação, começando por pessoas vivendo com HIV e imunidade muito baixa. Se você acha que se encaixa, ligue para o serviço onde já é acompanhado ou para o mais perto de você. Em Salvador, a prefeitura também faz busca ativa.",
+    "locais": [],
+    "data": "2026-12-18",
+    "fonte": "Governo da Bahia",
+    "url": "https://www.ba.gov.br/noticias/386634/bahia-ocupa-a-8-posicao-no-pais-em-casos-de-mpox-em-2026",
+    "nivel": "oficial"
+  },
+  "teste": {
+    "texto": "Em Salvador, 26 unidades básicas e 18 de urgência coletam o exame de mpox, e a lista está logo abaixo. No interior, procure a unidade de saúde mais perto.",
+    "fonte": "Secretaria Municipal da Saúde de Salvador",
+    "url": "https://saude.salvador.ba.gov.br/wp-content/uploads/2026/12/unidades_testagem_mpox_salvador.pdf",
+    "data": "2026-12-28"
+  },
+  "site": "https://www.ba.gov.br/saude/",
+  "link": {
+    "texto": "Página da secretaria municipal de Salvador",
+    "url": "https://saude.salvador.ba.gov.br/sms-reforca-acoes-de-vigilancia-e-testagem-contra-mpox-municipio-recebeu-13-frascos-do-imunizante-encaminhados-pelo-ministerio-da-saude/"
+  }
+}

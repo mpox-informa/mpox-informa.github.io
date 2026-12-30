@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Guarujá",
+  "nome": "CTAPT do Guarujá - Unidade de Infectologia Hospital Dia William Rocha",
+  "selo": "referencia",
+  "endereco": "Avenida São João 145, Paecará",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.9888,
+  "lon": -46.258,
+  "exato": false,
+  "base": true
+}

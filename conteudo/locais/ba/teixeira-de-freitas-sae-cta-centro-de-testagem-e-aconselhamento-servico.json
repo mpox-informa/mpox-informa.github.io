@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Teixeira de Freitas",
+  "nome": "SAE/CTA Centro de Testagem e Aconselhamento Serviço",
+  "selo": "doses",
+  "endereco": "Rua Segrada Família, 658",
+  "bairro": "Bela Vista",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "2300826",
+  "lat": -17.5399,
+  "lon": -39.7354,
+  "exato": true,
+  "base": true
+}

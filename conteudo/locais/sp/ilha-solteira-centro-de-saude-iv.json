@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Ilha Solteira",
+  "nome": "Centro de Saúde IV",
+  "selo": "referencia",
+  "endereco": "Al. Bahia, 725, Zona Norte",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.4326,
+  "lon": -51.3426,
+  "exato": false,
+  "base": true
+}

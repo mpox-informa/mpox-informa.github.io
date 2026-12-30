@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Cachoeirinha",
+  "nome": "SAE Cachoeirinha",
+  "selo": "referencia",
+  "endereco": "Rua Osvaldo Cruz, 616",
+  "bairro": "Parque Brasília",
+  "telefone": "(51) 3074-5511",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7420129",
+  "lat": -29.9553,
+  "lon": -51.0946,
+  "exato": true,
+  "base": true
+}

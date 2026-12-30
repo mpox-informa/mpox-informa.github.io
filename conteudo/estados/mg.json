@@ -1,0 +1,28 @@
+{
+  "uf": "MG",
+  "nome": "Minas Gerais",
+  "em": "em",
+  "populacao": 21460311,
+  "ministerio": 157,
+  "secretaria": {
+    "casos": 77,
+    "data": "2026-12-01",
+    "fonte": "SES-MG",
+    "url": "https://www.saude.mg.gov.br/mpox/",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "Em Belo Horizonte, a vacinação é de segunda a sexta, das 8h às 16h, conforme o serviço onde a pessoa é acompanhada e enquanto houver estoque. Desde 28/12, a primeira dose é só para pessoas vivendo com HIV ou aids e CD4 abaixo de 200. A partir de 7/1/2027, a prefeitura prevê incluir as demais pessoas vivendo com HIV ou aids, usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox. No interior, Uberlândia e Uberaba já tinham usado as doses que receberam em 22/12 e pediram mais.",
+    "locais": [],
+    "data": "2026-12-28",
+    "fonte": "Prefeitura de Belo Horizonte",
+    "url": "https://prefeitura.pbh.gov.br/saude/monkeypox",
+    "nivel": "oficial"
+  },
+  "teste": null,
+  "site": "https://www.saude.mg.gov.br/",
+  "link": {
+    "texto": "Página de mpox da secretaria",
+    "url": "https://www.saude.mg.gov.br/mpox/"
+  }
+}

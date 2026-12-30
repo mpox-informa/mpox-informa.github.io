@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Iporá",
+  "nome": "SAE/CTA Cent de Testagem e Acomp Serv At Especializa",
+  "selo": "referencia",
+  "endereco": "Av Dr Neto, 61",
+  "bairro": "Setor Central",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "9200487",
+  "lat": -16.4468,
+  "lon": -51.1265,
+  "exato": true,
+  "base": true
+}

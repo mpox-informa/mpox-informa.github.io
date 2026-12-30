@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Leme",
+  "nome": "Serviço de Atendimento Especializado IST Leme",
+  "selo": "referencia",
+  "endereco": "Rua José Manoel de Arruda Oliveira, 150",
+  "bairro": "Bela Vista",
+  "telefone": "(19) 3573-6355",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "7178093",
+  "lat": -22.1873,
+  "lon": -47.3812,
+  "exato": true,
+  "base": true
+}

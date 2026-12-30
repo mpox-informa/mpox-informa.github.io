@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Cidade Líder II",
+  "selo": "vacina",
+  "endereco": "Rua Médio Iguaçu, 86",
+  "bairro": "Cidade Líder",
+  "telefone": "(11) 5237-8898",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2752115",
+  "lat": -23.5541,
+  "lon": -46.4738,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "Cabedelo",
+  "nome": "Serviço de Assistência Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Arthur Santos Viana",
+  "bairro": "Centro",
+  "telefone": "(83) 3206-0493",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "5303648",
+  "lat": -6.971,
+  "lon": -34.8359,
+  "exato": true,
+  "base": true
+}

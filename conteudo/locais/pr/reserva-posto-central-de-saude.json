@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Reserva",
+  "nome": "Posto Central de Saúde",
+  "selo": "referencia",
+  "endereco": "Rua Benjamin Branco 762, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -24.6492,
+  "lon": -50.8466,
+  "exato": false,
+  "base": true
+}

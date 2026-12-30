@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Luziânia",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Alameda Santa Maria",
+  "bairro": "Setor Fumal",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "3058999",
+  "lat": -16.2605,
+  "lon": -47.9577,
+  "exato": true,
+  "base": true
+}

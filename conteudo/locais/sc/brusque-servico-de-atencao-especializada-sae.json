@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Brusque",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Prefeito Germano Schaeffer, 66",
+  "bairro": "Centro I",
+  "telefone": "(47) 2017-0452",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "3628337",
+  "lat": -27.099,
+  "lon": -48.914,
+  "exato": true,
+  "base": true
+}

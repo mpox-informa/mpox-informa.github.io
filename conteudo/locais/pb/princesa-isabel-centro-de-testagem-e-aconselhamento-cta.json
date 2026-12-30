@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "Princesa Isabel",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua São Vicente de Paula",
+  "bairro": "Centro",
+  "telefone": "(83) 3457-2481",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2022",
+  "cnes": "9910409",
+  "lat": -7.7408,
+  "lon": -37.9925,
+  "exato": true,
+  "base": true
+}

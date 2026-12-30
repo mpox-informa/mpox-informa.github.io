@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Marília",
+  "nome": "CTA de Marília - Núcleo de Vigilância à Saúde de Marília",
+  "selo": "referencia",
+  "endereco": "Rua Francisco Busto Martins, 206Núcleo habitacional",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.2171,
+  "lon": -49.9501,
+  "exato": false,
+  "base": true
+}

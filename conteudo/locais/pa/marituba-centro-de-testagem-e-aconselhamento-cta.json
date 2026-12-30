@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Marituba",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua do Fio, 290",
+  "bairro": "Bairro Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "5816327",
+  "lat": -1.3625,
+  "lon": -48.3458,
+  "exato": true,
+  "base": true
+}

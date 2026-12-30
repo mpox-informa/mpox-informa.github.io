@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Itajubá",
+  "nome": "Cap Centro de Assist a DST AIDS Itajubá",
+  "selo": "referencia",
+  "endereco": "Rua Alcides Faria, 195",
+  "bairro": "Centro",
+  "telefone": "(35) 3692-1741",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "2214970",
+  "lat": -22.2526,
+  "lon": -45.2723,
+  "exato": true,
+  "base": true
+}

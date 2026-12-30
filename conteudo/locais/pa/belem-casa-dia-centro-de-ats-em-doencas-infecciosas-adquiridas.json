@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Belém",
+  "nome": "Casa Dia Centro de Ats em Doenças Infecciosas Adquiridas",
+  "selo": "referencia",
+  "endereco": "Avenida Pedro Álvares Cabral",
+  "bairro": "Sacramenta",
+  "telefone": "(91) 3236-3155",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2024",
+  "cnes": "2695170",
+  "lat": -1.4181,
+  "lon": -48.483,
+  "exato": true,
+  "base": true
+}

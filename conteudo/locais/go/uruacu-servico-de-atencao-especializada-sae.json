@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Uruaçu",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Porto Nacional",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "2892707",
+  "lat": -14.5231,
+  "lon": -49.1355,
+  "exato": true,
+  "base": true
+}

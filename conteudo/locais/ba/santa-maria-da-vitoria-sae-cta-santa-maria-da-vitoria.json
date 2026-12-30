@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Santa Maria da Vitória",
+  "nome": "SAE/CTA Santa Maria da Vitória",
+  "selo": "referencia",
+  "endereco": "Avenida Colômbia, 56",
+  "bairro": "Jardim América",
+  "telefone": "(77) 3483-3623",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2021",
+  "cnes": "7990553",
+  "lat": -13.3861,
+  "lon": -44.1924,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Castanhal",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Alameda Manoel Porpino",
+  "bairro": "Cristo",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2021",
+  "cnes": "5493471",
+  "lat": -1.2949,
+  "lon": -47.9466,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "Parnamirim",
+  "nome": "SAE Serviço de Assistência Especializada em HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Av Prof Clementino Câmara, 471",
+  "bairro": "Cohabinal",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2023",
+  "cnes": "7378890",
+  "lat": -5.9201,
+  "lon": -35.2689,
+  "exato": true,
+  "base": true
+}

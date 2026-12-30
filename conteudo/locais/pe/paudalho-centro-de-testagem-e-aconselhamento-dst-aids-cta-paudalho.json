@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Paudalho",
+  "nome": "Centro de Testagem e Aconselhamento DST AIDS CTA Paudalho",
+  "selo": "referencia",
+  "endereco": "Rua Henrique Dias, 1",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "5635624",
+  "lat": -7.8987,
+  "lon": -35.1755,
+  "exato": true,
+  "base": true
+}

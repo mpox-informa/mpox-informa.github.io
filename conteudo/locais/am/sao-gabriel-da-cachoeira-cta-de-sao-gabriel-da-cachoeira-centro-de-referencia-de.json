@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "São Gabriel da Cachoeira",
+  "nome": "CTA de São Gabriel da Cachoeira - Centro de Referência de Especialidade Médica",
+  "selo": "referencia",
+  "endereco": "Av. Castelo Branco, s/n, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -0.1191,
+  "lon": -67.084,
+  "exato": false,
+  "base": true
+}

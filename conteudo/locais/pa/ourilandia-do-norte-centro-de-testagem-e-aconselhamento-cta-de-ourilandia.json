@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Ourilândia do Norte",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Ourilândia",
+  "selo": "referencia",
+  "endereco": "Avenida das Nações",
+  "bairro": "Cooperlandia",
+  "telefone": "(94) 3434-1148",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "2949180",
+  "lat": -6.7532,
+  "lon": -51.0727,
+  "exato": true,
+  "base": true
+}

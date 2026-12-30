@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Carangola",
+  "nome": "SAE Carangola",
+  "selo": "referencia",
+  "endereco": "Rua Olimpio Machado, 148- Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.7343,
+  "lon": -42.0313,
+  "exato": false,
+  "base": true
+}

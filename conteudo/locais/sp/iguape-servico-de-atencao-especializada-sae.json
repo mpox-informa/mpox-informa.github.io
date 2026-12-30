@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Iguape",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Dom Idilio José Soares, 387",
+  "bairro": "Guaricana",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "5953669",
+  "lat": -24.7013,
+  "lon": -47.5597,
+  "exato": true,
+  "base": true
+}

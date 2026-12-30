@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Ponte Nova",
+  "nome": "SAE/CTA Udm Ponte Nova",
+  "selo": "referencia",
+  "endereco": "Rua Padre Nicolau Caríssimo, 113",
+  "bairro": "Palmeiras",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "5439612",
+  "lat": -20.4118,
+  "lon": -42.898,
+  "exato": true,
+  "base": true
+}

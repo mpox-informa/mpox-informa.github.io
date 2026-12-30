@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "São Gonçalo do Amarante",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Aurora",
+  "bairro": "Jardim Lola",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2956217",
+  "lat": -5.7763,
+  "lon": -35.2586,
+  "exato": true,
+  "base": true
+}

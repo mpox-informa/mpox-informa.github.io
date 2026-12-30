@@ -1,0 +1,18 @@
+{
+  "uf": "AP",
+  "nome": "Amapá",
+  "em": "no",
+  "populacao": 809953,
+  "ministerio": 0,
+  "secretaria": {
+    "casos": 3,
+    "data": "2026-12-29",
+    "fonte": "SelesNafes, citando a saúde do Amapá",
+    "url": "https://selesnafes.com/2026/12/crianca-vinda-do-para-com-mpox-esta-entre-os-novos-casos-em-macapa/",
+    "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "site": "https://saude.portal.ap.gov.br/",
+  "link": null
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itaquaquecetuba",
+  "nome": "SAE/CTA de Itaquaquecetuba",
+  "selo": "referencia",
+  "endereco": "Rua Duque de Caxias, 187",
+  "bairro": "Centro",
+  "telefone": "(11) 4640-3240",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "5881358",
+  "lat": -23.4768,
+  "lon": -46.354,
+  "exato": true,
+  "base": true
+}

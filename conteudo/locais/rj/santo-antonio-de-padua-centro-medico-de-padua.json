@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Santo Antônio de Pádua",
+  "nome": "Centro Médico de Pádua",
+  "selo": "referencia",
+  "endereco": "AVENIDA JOÃO JASBICK 520, Aeroporto",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.541,
+  "lon": -42.1832,
+  "exato": false,
+  "base": true
+}

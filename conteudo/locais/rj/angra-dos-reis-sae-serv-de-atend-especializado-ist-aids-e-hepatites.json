@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Angra dos Reis",
+  "nome": "SAE Serv de Atend Especializado IST AIDS e Hepatites",
+  "selo": "referencia",
+  "endereco": "Praça General Osório, 36",
+  "bairro": "Centro",
+  "telefone": "(24) 3367-8069",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "9860142",
+  "lat": -23.0072,
+  "lon": -44.3162,
+  "exato": true,
+  "base": true
+}

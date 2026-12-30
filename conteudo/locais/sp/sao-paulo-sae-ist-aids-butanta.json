@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Butantã",
+  "selo": "vacina",
+  "endereco": "Rua Dr Bernardo Guertzenstein, 45",
+  "bairro": "Rio Pequeno",
+  "telefone": "(11) 5239-0228",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2786699",
+  "lat": -23.5721,
+  "lon": -46.7616,
+  "exato": true,
+  "base": true
+}

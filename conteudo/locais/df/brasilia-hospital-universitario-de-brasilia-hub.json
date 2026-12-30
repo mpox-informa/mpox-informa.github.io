@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "Hospital Universitário de Brasília (HUB)",
+  "selo": "vacina",
+  "endereco": "SGAN 605, Av. L2 Norte",
+  "bairro": "Asa Norte",
+  "telefone": "(61) 2028-5376",
+  "nota": "A secretaria chama quem tem direito. Você também pode ir para saber como agendar. Segunda a sexta, 8h às 12h e 13h30 às 17h.",
+  "fonte": "Secretaria de saúde",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "",
+  "lat": -15.772,
+  "lon": -47.874,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Escada",
+  "nome": "SAE Serviço Especializado HIV AIDS Escada",
+  "selo": "referencia",
+  "endereco": "Avenida Pirapama",
+  "bairro": "Vila Operária",
+  "telefone": "(81) 3534-4613",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7997485",
+  "lat": -8.3648,
+  "lon": -35.2269,
+  "exato": true,
+  "base": true
+}

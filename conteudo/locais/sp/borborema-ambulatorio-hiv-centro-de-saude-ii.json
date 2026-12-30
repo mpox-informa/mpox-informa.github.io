@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Borborema",
+  "nome": "Ambulatório HIV -centro de Saúde II",
+  "selo": "referencia",
+  "endereco": "Rua Benjamin Constant, s/n",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.6214,
+  "lon": -49.0741,
+  "exato": false,
+  "base": true
+}

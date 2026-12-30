@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Capivari",
+  "nome": "SAE Capivari",
+  "selo": "referencia",
+  "endereco": "Rua Bento Dias, 265",
+  "bairro": "Centro",
+  "telefone": "(19) 3492-7442",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "7763174",
+  "lat": -22.9993,
+  "lon": -47.5016,
+  "exato": true,
+  "base": true
+}

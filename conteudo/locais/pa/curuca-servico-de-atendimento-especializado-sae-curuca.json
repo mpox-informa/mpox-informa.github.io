@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Curuçá",
+  "nome": "Serviço de Atendimento Especializado SAE Curuçá",
+  "selo": "referencia",
+  "endereco": "Travessa Justo Chermont",
+  "bairro": "Centro",
+  "telefone": "(91) 3722-1456",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "9377158",
+  "lat": -0.7287,
+  "lon": -47.8531,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Formosa",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Brasília, 100",
+  "bairro": "Vila Carolina",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "5135095",
+  "lat": -15.5505,
+  "lon": -47.35,
+  "exato": true,
+  "base": true
+}

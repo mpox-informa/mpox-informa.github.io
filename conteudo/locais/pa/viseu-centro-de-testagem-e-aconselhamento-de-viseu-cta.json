@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Viseu",
+  "nome": "Centro de Testagem e Aconselhamento de Viseu CTA",
+  "selo": "referencia",
+  "endereco": "Rua Lauro Sodre",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7448201",
+  "lat": -1.2075,
+  "lon": -46.1392,
+  "exato": true,
+  "base": true
+}

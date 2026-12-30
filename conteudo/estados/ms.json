@@ -1,0 +1,25 @@
+{
+  "uf": "MS",
+  "nome": "Mato Grosso do Sul",
+  "em": "em",
+  "populacao": 2946317,
+  "ministerio": 57,
+  "secretaria": {
+    "casos": 35,
+    "data": "2026-12-10",
+    "fonte": "Nova Lima News, citando a SES-MS",
+    "url": "https://novalima.news/brasil-ultrapassa-3-mil-casos-de-mpox-em-2026-mato-grosso-do-sul-soma-35-registros/",
+    "oficial": false
+  },
+  "vacina": {
+    "texto": "A vacina é aplicada nos Serviços de Assistência Especializada (SAE) de 11 cidades: Campo Grande, Três Lagoas, Corumbá, Nova Andradina, Dourados, Naviraí, Paranaíba, Coxim, Jardim, Ponta Porã e Anastácio.",
+    "locais": [],
+    "data": "2026-12-21",
+    "fonte": "A Crítica, citando a SES-MS",
+    "url": "https://acritica.net/saude/ms-recebe-350-doses-vacina-mpox-aplicacao-11-municipios/",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://www.saude.ms.gov.br/",
+  "link": null
+}

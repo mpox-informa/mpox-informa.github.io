@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "CRIE do Distrito Federal",
+  "selo": "referencia",
+  "endereco": "L2 Sul Quadra, 608",
+  "bairro": "Asa Sul",
+  "telefone": "(61) 3449-7755",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4621530",
+  "lat": -15.8125,
+  "lon": -47.8852,
+  "exato": true,
+  "base": true
+}

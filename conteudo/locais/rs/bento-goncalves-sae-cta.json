@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Bento Gonçalves",
+  "nome": "SAE/CTA",
+  "selo": "referencia",
+  "endereco": "Rua Goiânia, 590",
+  "bairro": "Botafogo",
+  "telefone": "(54) 3055-8484",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2257637",
+  "lat": -29.1797,
+  "lon": -51.5186,
+  "exato": true,
+  "base": true
+}

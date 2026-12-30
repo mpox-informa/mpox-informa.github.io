@@ -1,0 +1,25 @@
+{
+  "uf": "GO",
+  "nome": "Goiás",
+  "em": "em",
+  "populacao": 7495033,
+  "ministerio": 58,
+  "secretaria": {
+    "casos": 41,
+    "data": "2026-12-22",
+    "fonte": "Semana7, citando a SES-GO",
+    "url": "https://www.semana7.com.br/saude/goias-confirma-primeira-morte-por-mpox-e-investiga-outros-26-casos-da-doenca/85404",
+    "oficial": false
+  },
+  "vacina": {
+    "texto": "Há referências em Goiânia e no Entorno do DF. Ligue antes de ir.",
+    "locais": [],
+    "data": "2026-12-22",
+    "fonte": "Mais Goiás",
+    "url": "https://www.maisgoias.com.br/cidades/goiania/goias-registra-primeira-morte-por-mpox-desde-o-inicio-do-monitoramento-da-doenca/",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://goias.gov.br/saude/",
+  "link": null
+}

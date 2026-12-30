@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Crato",
+  "nome": "Centro Municipal de Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua André Cartaxo, 259",
+  "bairro": "Palmeiral",
+  "telefone": "(88) 3523-3823",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "7501846",
+  "lat": -7.2295,
+  "lon": -39.4056,
+  "exato": true,
+  "base": true
+}

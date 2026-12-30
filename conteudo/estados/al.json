@@ -1,0 +1,28 @@
+{
+  "uf": "AL",
+  "nome": "Alagoas",
+  "em": "em",
+  "populacao": 3221128,
+  "ministerio": 6,
+  "secretaria": {
+    "casos": 12,
+    "data": "2026-12-25",
+    "fonte": "Secretaria da Saúde de Alagoas",
+    "url": "https://www.saude.al.gov.br/boletim-epidemiologico-monkeypox/",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "Nos casos de prevenção, a vacina é aplicada nos Serviços de Assistência Especializada (SAE), que entram em contato com seus pacientes para agendar: não é preciso ir por conta própria. Depois de uma exposição de alto risco, a aplicação é no CRIE de Alagoas, após avaliação.",
+    "locais": [],
+    "data": "2026-12-23",
+    "fonte": "Secretaria da Saúde de Alagoas",
+    "url": "https://www.saude.al.gov.br/alagoas-recebe-lote-da-vacina-contra-a-mpox-para-imunizacao-de-grupos-prioritarios/",
+    "nivel": "oficial"
+  },
+  "teste": null,
+  "site": "https://www.saude.al.gov.br/",
+  "link": {
+    "texto": "Boletins da secretaria",
+    "url": "https://www.saude.al.gov.br/boletim-epidemiologico-monkeypox/"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Alenquer",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Alenquer",
+  "selo": "referencia",
+  "endereco": "Rua Icoaracy Nunes, 703",
+  "bairro": "Centro",
+  "telefone": "(93) 3526-1235",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "6663281",
+  "lat": -1.9548,
+  "lon": -54.7389,
+  "exato": true,
+  "base": true
+}

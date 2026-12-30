@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Teodoro Sampaio",
+  "nome": "Centro de Saúde II",
+  "selo": "referencia",
+  "endereco": "Rua José Miguel de Castro Andrade, 1186",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.5299,
+  "lon": -52.1682,
+  "exato": false,
+  "base": true
+}

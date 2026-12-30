@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "Santa Rita",
+  "nome": "Serviço de Assistência Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Juarez Távora, 225",
+  "bairro": "Centro",
+  "telefone": "(83) 3049-9500",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2757915",
+  "lat": -7.1213,
+  "lon": -34.978,
+  "exato": true,
+  "base": true
+}

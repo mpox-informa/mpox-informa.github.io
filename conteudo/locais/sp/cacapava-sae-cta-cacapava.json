@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Caçapava",
+  "nome": "SAE/CTA Caçapava",
+  "selo": "referencia",
+  "endereco": "Rua Professor João Batista Ortiz Monteiro, 345",
+  "bairro": "Vila Antônio Augusto",
+  "telefone": "(12) 3652-6035",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "9287116",
+  "lat": -23.1112,
+  "lon": -45.7109,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Piraquara",
+  "nome": "SAE/CTA Piraquara",
+  "selo": "doses",
+  "endereco": "Rua Tenente Celso Soares, 98",
+  "bairro": "Vila Juliana",
+  "telefone": "(41) 3590-3737",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7255543",
+  "lat": -25.4527,
+  "lon": -49.0699,
+  "exato": true,
+  "base": true
+}

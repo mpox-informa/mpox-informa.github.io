@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Pedreiras",
+  "nome": "Serviço de Atendimento Especializado HIV AIDS SAE",
+  "selo": "referencia",
+  "endereco": "Rua Ciro Rego",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "5853508",
+  "lat": -4.5753,
+  "lon": -44.527,
+  "exato": true,
+  "base": true
+}

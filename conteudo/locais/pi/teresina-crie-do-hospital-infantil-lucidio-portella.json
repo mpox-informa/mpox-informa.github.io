@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "nome": "CRIE do Hospital Infantil Lucídio Portella",
+  "selo": "vacina",
+  "endereco": "Rua Gov Artur de Vasconcelos, 220",
+  "bairro": "Centro",
+  "telefone": "(86) 3226-1811",
+  "nota": "Para grupos prioritários. A partir de 4/1/2027, também nos CTA de Teresina.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "2323249",
+  "lat": -5.0891,
+  "lon": -42.8034,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Castelo",
+  "nome": "SAE Serviço de Atenção Especializada em DST CTA Udm",
+  "selo": "referencia",
+  "endereco": "Av Nossa Senhora da Penha, 574",
+  "bairro": "Centro",
+  "telefone": "(28) 3542-8559",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "0856509",
+  "lat": -20.6089,
+  "lon": -41.2042,
+  "exato": true,
+  "base": true
+}

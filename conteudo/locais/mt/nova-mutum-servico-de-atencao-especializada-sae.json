@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Nova Mutum",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Avenida das Araras",
+  "bairro": "Centro",
+  "telefone": "(65) 99222-1955",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "2969092",
+  "lat": -13.8244,
+  "lon": -56.0866,
+  "exato": true,
+  "base": true
+}

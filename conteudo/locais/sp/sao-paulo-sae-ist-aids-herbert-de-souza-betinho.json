@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Herbert de Souza Betinho",
+  "selo": "vacina",
+  "endereco": "Av Arquiteto Vila Nova Artigas, 515",
+  "bairro": "Sapopemba",
+  "telefone": "(11) 5237-5990",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "2774755",
+  "lat": -23.6096,
+  "lon": -46.5019,
+  "exato": true,
+  "base": true
+}

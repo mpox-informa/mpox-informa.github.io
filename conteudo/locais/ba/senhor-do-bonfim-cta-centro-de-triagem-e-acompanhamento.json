@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Senhor do Bonfim",
+  "nome": "CTA Centro de Triagem e Acompanhamento",
+  "selo": "doses",
+  "endereco": "Juvencio Fialho, 198",
+  "bairro": "Derba",
+  "telefone": "(74) 3541-3312",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "5841968",
+  "lat": -10.4568,
+  "lon": -40.19,
+  "exato": true,
+  "base": true
+}

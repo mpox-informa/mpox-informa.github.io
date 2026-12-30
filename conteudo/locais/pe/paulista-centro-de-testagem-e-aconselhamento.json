@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Paulista",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Vinte, 286",
+  "bairro": "Maranguape I",
+  "telefone": "(81) 3433-0936",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2679884",
+  "lat": -7.9546,
+  "lon": -34.8791,
+  "exato": true,
+  "base": true
+}

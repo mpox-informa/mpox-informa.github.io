@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Gavião Peixoto",
+  "nome": "Centro de Saúde",
+  "selo": "referencia",
+  "endereco": "Al. Estevão, 377, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.8367,
+  "lon": -48.4957,
+  "exato": false,
+  "base": true
+}

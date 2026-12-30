@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Irecê",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "doses",
+  "endereco": "Rua Cruzeiro do Sul",
+  "bairro": "São José",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "3773922",
+  "lat": -11.3044,
+  "lon": -41.8469,
+  "exato": true,
+  "base": true
+}

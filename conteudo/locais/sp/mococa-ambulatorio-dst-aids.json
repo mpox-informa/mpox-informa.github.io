@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Mococa",
+  "nome": "Ambulatório Dst/aids",
+  "selo": "referencia",
+  "endereco": "Rua Marechal Deodoro, 93, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.4647,
+  "lon": -47.0024,
+  "exato": false,
+  "base": true
+}

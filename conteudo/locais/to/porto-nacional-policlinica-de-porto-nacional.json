@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "TO",
+  "cidade": "Porto Nacional",
+  "nome": "Policlinica de Porto Nacional",
+  "selo": "doses",
+  "endereco": "Av. Luis Leite Ribeiro, Quadra -1, Lote -05",
+  "bairro": "",
+  "telefone": "",
+  "nota": "O estado aplica a vacina no SAE desta cidade. Ligue antes. Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -10.7027,
+  "lon": -48.408,
+  "exato": false,
+  "base": true
+}

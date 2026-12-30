@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Coari",
+  "nome": "CTA Coari - Unidade Básica Maria Fernandes",
+  "selo": "referencia",
+  "endereco": "Rua da Independência, s/nº - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -4.0941,
+  "lon": -63.1441,
+  "exato": false,
+  "base": true
+}

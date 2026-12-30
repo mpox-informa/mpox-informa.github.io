@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Itapemirim",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Itapemirim",
+  "selo": "referencia",
+  "endereco": "Rua Itu",
+  "bairro": "Jardim Paulista",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "7301359",
+  "lat": -21.0117,
+  "lon": -40.8361,
+  "exato": true,
+  "base": true
+}

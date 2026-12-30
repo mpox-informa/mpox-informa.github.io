@@ -1,0 +1,205 @@
+[
+ {
+  "pergunta": "Só homens pegam mpox?",
+  "resposta": "Não. Qualquer pessoa pode pegar por contato próximo. Em 2026, os homens são 94,3% dos casos no Brasil, por isso são um público importante para a prevenção. O vírus não escolhe orientação sexual, e o estigma afasta as pessoas do atendimento.",
+  "grupo": "A doença",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Mulher pega mpox? Os sintomas são diferentes?",
+  "resposta": "Pega, no mesmo tipo de contato, e os sintomas são os mesmos. As lesões também podem aparecer na vagina e nos genitais. Hoje há menos casos em mulheres, mas uma ferida nova merece avaliação. Na gravidez, procure atendimento logo.",
+  "grupo": "A doença",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Mpox é uma infecção sexualmente transmissível?",
+  "resposta": "Não, segundo o Ministério da Saúde. Ela pode passar durante o sexo, por causa do contato de pele com pele, mas também em outros contatos próximos.",
+  "grupo": "A doença",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Macacos transmitem a doença?",
+  "resposta": "Eles não são responsáveis pela transmissão. O nome antigo veio de macacos de laboratório, em que o vírus foi identificado em 1958. Nunca maltrate esses animais.",
+  "grupo": "A doença",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "É a mesma coisa que catapora?",
+  "resposta": "Não. São vírus diferentes, embora as duas causem lesões na pele. A mpox costuma dar ínguas e pode atingir genitais e ânus. Só a avaliação e o exame confirmam.",
+  "grupo": "A doença",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Quem já teve pode pegar de novo?",
+  "resposta": "Pode. Já houve casos de segunda infecção, e ainda se estuda quanto tempo dura a proteção.",
+  "grupo": "A doença",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Camisinha protege da mpox?",
+  "resposta": "Não por completo, porque há contato com áreas da pele que ela não cobre. Continue usando: ela previne outras infecções. Depois da recuperação, a OMS recomenda usar por 12 semanas.",
+  "grupo": "Como se pega",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Passa pelo sêmen?",
+  "resposta": "Já se encontrou vírus vivo no sêmen, mas ainda não se sabe o quanto ele transmite dessa forma. É por isso que a OMS recomenda a camisinha nas 12 semanas depois da recuperação.",
+  "grupo": "Como se pega",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Posso pegar de alguém sem sintomas?",
+  "resposta": "Há relatos, mas ainda se sabe pouco sobre a frequência com que isso acontece. O maior risco vem do contato com as lesões.",
+  "grupo": "Como se pega",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Toalha, lençol e celular podem transmitir?",
+  "resposta": "Podem. O vírus resiste em tecidos, objetos e aparelhos eletrônicos. Não divida, limpe com frequência e lave as mãos depois de tocar.",
+  "grupo": "Como se pega",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Meu cachorro ou gato pode pegar?",
+  "resposta": "Não há confirmação em cães, mas a OMS orienta quem está doente a evitar contato próximo com animais. Se der, peça que outra pessoa cuide deles.",
+  "grupo": "Como se pega",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Preciso ter febre para ser mpox?",
+  "resposta": "Não. Algumas pessoas têm poucas lesões, inclusive na boca, nos genitais ou no ânus, e nenhuma febre.",
+  "grupo": "Sintomas e exame",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Uma ferida só pode ser mpox?",
+  "resposta": "Pode. Há quem tenha uma ou poucas lesões e há quem tenha centenas. Ferida nova que você não sabe explicar merece avaliação.",
+  "grupo": "Sintomas e exame",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Dor no ânus pode ser mpox?",
+  "resposta": "Pode. A inflamação do reto, chamada proctite, faz parte da definição de caso suspeito e pode doer muito. Procure atendimento mesmo que não veja ferida.",
+  "grupo": "Sintomas e exame",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Como é o exame?",
+  "resposta": "O profissional passa um cotonete próprio nas lesões ou recolhe crostas. O laboratório procura o material genético do vírus.",
+  "grupo": "Sintomas e exame",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "O serviço avisa alguém?",
+  "resposta": "Sim. Todo caso suspeito é notificado à vigilância em saúde em até 24 horas. A notificação serve para proteger a comunidade, não para expor você.",
+  "grupo": "Sintomas e exame",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Existe remédio?",
+  "resposta": "Não há remédio específico aprovado, segundo o Ministério da Saúde. O tratamento alivia a dor, previne complicações e ajuda na recuperação. Não se automedique.",
+  "grupo": "Tratamento e rotina",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Quanto tempo fico isolado?",
+  "resposta": "Quem aguarda o resultado fica isolado até ele sair. Se der positivo, até todas as crostas caírem e nascer pele nova, o que costuma levar de 2 a 4 semanas.",
+  "grupo": "Tratamento e rotina",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Vou precisar ficar internado?",
+  "resposta": "A maioria se cuida em casa. A internação é avaliada quando há sinais de gravidade, como falta de ar, confusão, desidratação, infecção nas feridas ou muitas lesões.",
+  "grupo": "Tratamento e rotina",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Posso ter relação se cobrir as lesões?",
+  "resposta": "Não. Evite qualquer contato sexual até a liberação do isolamento.",
+  "grupo": "Tratamento e rotina",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Vivo com HIV. Corro mais risco?",
+  "resposta": "O risco de complicação é maior quando a imunidade está baixa. Mantenha o antirretroviral, avise a equipe e pergunte sobre a vacina.",
+  "grupo": "HIV, PrEP, gravidez e crianças",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "A PrEP protege contra a mpox?",
+  "resposta": "Não. Ela previne o HIV. Continue tomando e pergunte sobre a vacina, porque usuários de PrEP estão entre os grupos indicados.",
+  "grupo": "HIV, PrEP, gravidez e crianças",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Estou grávida e tive contato. E agora?",
+  "resposta": "Procure atendimento sem esperar. A mpox na gravidez pode causar complicações para você e para o bebê.",
+  "grupo": "HIV, PrEP, gravidez e crianças",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Posso amamentar?",
+  "resposta": "Só depois de falar com a equipe de saúde. A orientação depende de onde estão as lesões e da situação do bebê, e às vezes é preciso suspender por um tempo.",
+  "grupo": "HIV, PrEP, gravidez e crianças",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Criança pode ter?",
+  "resposta": "Pode, em geral pelo contato próximo em casa, e com mais risco de gravidade. No começo pode parecer catapora. Leve para avaliação.",
+  "grupo": "HIV, PrEP, gravidez e crianças",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "A vacina protege totalmente?",
+  "resposta": "Não. Segundo a OMS, duas doses reduzem em cerca de 82% a chance de ter mpox, e uma dose, em cerca de 76%. A proteção máxima vem duas semanas depois da segunda dose.",
+  "grupo": "Vacina",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Quais são as reações?",
+  "resposta": "As mais comuns são dor, vermelhidão, inchaço ou coceira no local, dor muscular, dor de cabeça e febre, que passam em poucos dias. Dor no peito é muito rara e pede atendimento imediato.",
+  "grupo": "Vacina",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "Tomei a vacina da varíola quando criança. Ainda preciso?",
+  "resposta": "Se você faz parte dos grupos indicados, sim. A OMS orienta vacinar mesmo quem tem a cicatriz da vacina antiga.",
+  "grupo": "Vacina",
+  "fonte": "",
+  "url": ""
+ },
+ {
+  "pergunta": "A segunda dose atrasou. Recomeço?",
+  "resposta": "Não. Complete o esquema com a dose que falta.",
+  "grupo": "Vacina",
+  "fonte": "",
+  "url": ""
+ }
+]

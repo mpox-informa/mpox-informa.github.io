@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Embu-Guaçu",
+  "nome": "Centro de IST HIV",
+  "selo": "referencia",
+  "endereco": "Rua Arlete Aparecida, 140",
+  "bairro": "Centro",
+  "telefone": "(11) 4664-9150",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4241401",
+  "lat": -23.8273,
+  "lon": -46.8165,
+  "exato": true,
+  "base": true
+}

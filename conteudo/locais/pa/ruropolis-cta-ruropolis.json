@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Rurópolis",
+  "nome": "CTA Rurópolis",
+  "selo": "referencia",
+  "endereco": "Rua Ministro Sérgio Mota",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "0858560",
+  "lat": -4.0936,
+  "lon": -54.9055,
+  "exato": true,
+  "base": true
+}

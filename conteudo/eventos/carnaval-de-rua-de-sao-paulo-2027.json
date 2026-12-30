@@ -1,0 +1,14 @@
+{
+  "situacao": "publicado",
+  "nome": "Carnaval de rua de São Paulo",
+  "onde": "São Paulo",
+  "ini": "2027-01-30",
+  "fim": "2027-02-14",
+  "ufs": [
+    "SP"
+  ],
+  "nota": "30 e 31/01, 6 a 9/02, 13 e 14/02",
+  "fonte": "Prefeitura de São Paulo",
+  "url": "https://prefeitura.sp.gov.br/w/carnaval-de-rua-2027-tem-780-blocos-inscritos-alta-de-quase-14-em-rela%C3%A7%C3%A3o-a-2026-veja-hor%C3%A1rios-e-trajetos",
+  "base": true
+}

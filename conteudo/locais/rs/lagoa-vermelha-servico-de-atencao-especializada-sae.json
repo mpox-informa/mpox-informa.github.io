@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Lagoa Vermelha",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Av Afonso Pena, 1",
+  "bairro": "Centro",
+  "telefone": "(54) 3358-9606",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7714165",
+  "lat": -28.2101,
+  "lon": -51.5239,
+  "exato": true,
+  "base": true
+}

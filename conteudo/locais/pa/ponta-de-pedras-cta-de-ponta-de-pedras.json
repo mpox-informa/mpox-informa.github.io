@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Ponta de Pedras",
+  "nome": "CTA de Ponta de Pedras",
+  "selo": "referencia",
+  "endereco": "Av. Raimundo Malato, 85 - Bairro Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -1.3959,
+  "lon": -48.8661,
+  "exato": false,
+  "base": true
+}

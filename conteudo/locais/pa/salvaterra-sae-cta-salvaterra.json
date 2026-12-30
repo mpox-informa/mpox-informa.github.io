@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Salvaterra",
+  "nome": "SAE/CTA Salvaterra",
+  "selo": "referencia",
+  "endereco": "Av N Nossa Senhora da Conceição",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "4608348",
+  "lat": -0.7552,
+  "lon": -48.5138,
+  "exato": true,
+  "base": true
+}

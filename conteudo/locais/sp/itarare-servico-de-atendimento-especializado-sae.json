@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itararé",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Amazonas Ribas, 670",
+  "bairro": "Centro",
+  "telefone": "(15) 3531-3181",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "3871177",
+  "lat": -24.1076,
+  "lon": -49.3372,
+  "exato": true,
+  "base": true
+}

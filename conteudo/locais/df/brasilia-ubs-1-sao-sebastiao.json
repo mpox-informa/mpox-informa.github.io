@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "UBS 1 São Sebastião",
+  "selo": "vacina",
+  "endereco": "Av. Comercial, Centro de Múltiplas Atividades",
+  "bairro": "São Sebastião",
+  "telefone": "(61) 3335-1503",
+  "nota": "A secretaria chama quem tem direito. Você também pode ir para saber como agendar. Quarta, 13h às 18h; quinta, 7h30 às 12h.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0010790",
+  "lat": -15.9024,
+  "lon": -47.7726,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Parauapebas",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua P, 38",
+  "bairro": "União",
+  "telefone": "(94) 3346-1682",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "3717917",
+  "lat": -6.0739,
+  "lon": -49.9071,
+  "exato": true,
+  "base": true
+}

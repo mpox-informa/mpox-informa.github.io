@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Contagem",
+  "nome": "CTA - Contagem / Centro de Consultas Especializadas Lia Diniz",
+  "selo": "referencia",
+  "endereco": "Avenida João César De Oliveira, 2889",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -19.9321,
+  "lon": -44.0539,
+  "exato": false,
+  "base": true
+}

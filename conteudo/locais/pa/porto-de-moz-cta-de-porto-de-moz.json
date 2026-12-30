@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Porto de Moz",
+  "nome": "CTA de Porto de Moz",
+  "selo": "referencia",
+  "endereco": "Rua da República, s/nº - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -1.7469,
+  "lon": -52.2361,
+  "exato": false,
+  "base": true
+}

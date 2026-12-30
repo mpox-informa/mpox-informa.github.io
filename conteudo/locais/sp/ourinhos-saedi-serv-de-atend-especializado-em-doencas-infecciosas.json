@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Ourinhos",
+  "nome": "SAEDI Serv de Atend Especializado em Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Rua Wenceslau Braz, 39",
+  "bairro": "Centro",
+  "telefone": "(14) 3302-6100",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "7298854",
+  "lat": -22.9762,
+  "lon": -49.8652,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "nome": "Centro de Referência em IST de Vitória",
+  "selo": "referencia",
+  "endereco": "Rua CAIS de São Francisco, 54",
+  "bairro": "Centro",
+  "telefone": "(27) 3132-5106",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "0012084",
+  "lat": -20.32,
+  "lon": -40.3404,
+  "exato": true,
+  "base": true
+}

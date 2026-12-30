@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Ivaiporã",
+  "nome": "Centro de Saúde de Ivaiporã",
+  "selo": "referencia",
+  "endereco": "RUA PONTA GROSSA 435, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -24.2485,
+  "lon": -51.6754,
+  "exato": false,
+  "base": true
+}

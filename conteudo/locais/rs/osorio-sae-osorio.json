@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Osório",
+  "nome": "SAE Osório",
+  "selo": "referencia",
+  "endereco": "Rua João Sarmento, 910",
+  "bairro": "Centro",
+  "telefone": "(51) 3601-3305",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4185323",
+  "lat": -29.891,
+  "lon": -50.263,
+  "exato": true,
+  "base": true
+}

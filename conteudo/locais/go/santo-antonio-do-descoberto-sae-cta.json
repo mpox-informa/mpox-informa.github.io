@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Santo Antônio do Descoberto",
+  "nome": "SAE/CTA",
+  "selo": "referencia",
+  "endereco": "Quadra 79 Lote 17 18",
+  "bairro": "P e D Xii",
+  "telefone": "(61) 3626-3562",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "5148650",
+  "lat": -15.9537,
+  "lon": -48.2923,
+  "exato": true,
+  "base": true
+}

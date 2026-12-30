@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Jandira",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Favo de Mel",
+  "selo": "referencia",
+  "endereco": "Rua Salomao Barjud, 250",
+  "bairro": "Centro",
+  "telefone": "(11) 4619-9433",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "9981780",
+  "lat": -23.5278,
+  "lon": -46.8988,
+  "exato": true,
+  "base": true
+}

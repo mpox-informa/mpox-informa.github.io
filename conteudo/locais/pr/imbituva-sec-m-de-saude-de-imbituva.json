@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Imbituva",
+  "nome": "Sec M de Saúde de Imbituva",
+  "selo": "referencia",
+  "endereco": "RUA SANTO ANTÔNIO 696, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -25.2285,
+  "lon": -50.5989,
+  "exato": false,
+  "base": true
+}

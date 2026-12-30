@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Imbaú",
+  "nome": "Centro de Saúde Dep. Elias Abraão",
+  "selo": "referencia",
+  "endereco": "Rua Alzemira B. Oliveira s/n, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -24.448,
+  "lon": -50.7533,
+  "exato": false,
+  "base": true
+}

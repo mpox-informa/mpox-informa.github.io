@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Santa Inês",
+  "nome": "Serviço de Assistência Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Dom Pedro",
+  "bairro": "Centro",
+  "telefone": "(98) 3653-7887",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "6047726",
+  "lat": -3.6614,
+  "lon": -45.3801,
+  "exato": true,
+  "base": true
+}

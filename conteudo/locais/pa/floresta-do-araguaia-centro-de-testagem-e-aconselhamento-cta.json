@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Floresta do Araguaia",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua 1",
+  "bairro": "Bananal",
+  "telefone": "(94) 3432-1621",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "7172273",
+  "lat": -7.5635,
+  "lon": -49.7099,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AL",
+  "cidade": "Maragogi",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua José Buarque Sampaio",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2022",
+  "cnes": "9851550",
+  "lat": -9.0127,
+  "lon": -35.2236,
+  "exato": true,
+  "base": true
+}

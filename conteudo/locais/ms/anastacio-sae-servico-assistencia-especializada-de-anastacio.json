@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Anastácio",
+  "nome": "SAE Serviço Assistência Especializada de Anastácio",
+  "selo": "doses",
+  "endereco": "Rua Manoel Murtinho, 1692",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar. Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "9828818",
+  "lat": -20.4842,
+  "lon": -55.7995,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Campos dos Goytacazes",
+  "nome": "Centro Ref Imuno Biologicos Especiais Norte",
+  "selo": "referencia",
+  "endereco": "Rua Voluntários da Pátria, 875",
+  "bairro": "Centro",
+  "telefone": "(22) 2726-1378",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "9112006",
+  "lat": -21.7571,
+  "lon": -41.3309,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Araxá",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Calimério Guimarães, 850",
+  "bairro": "Centro",
+  "telefone": "(34) 3691-7081",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "2202719",
+  "lat": -19.6007,
+  "lon": -46.9319,
+  "exato": true,
+  "base": true
+}

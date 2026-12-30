@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Moreno",
+  "nome": "CTA do Moreno",
+  "selo": "referencia",
+  "endereco": "Rua Prefeito Antônio Lemos, 1947",
+  "bairro": "Nsa Sra de Fátima",
+  "telefone": "(81) 3535-5092",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "7487363",
+  "lat": -8.1209,
+  "lon": -35.0904,
+  "exato": true,
+  "base": true
+}

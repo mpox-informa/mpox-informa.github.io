@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Guaíba",
+  "nome": "Serviço de Assistência Especializada de Guaíba",
+  "selo": "referencia",
+  "endereco": "Rua Doutor Montaury, s/n, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -30.1086,
+  "lon": -51.3233,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "São Leopoldo",
+  "nome": "Centro de Testagem Municipal",
+  "selo": "referencia",
+  "endereco": "Praça Tiradentes, 35",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2024",
+  "cnes": "0249688",
+  "lat": -29.765,
+  "lon": -51.146,
+  "exato": true,
+  "base": true
+}

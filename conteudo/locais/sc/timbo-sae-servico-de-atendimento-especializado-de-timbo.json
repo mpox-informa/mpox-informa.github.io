@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Timbó",
+  "nome": "SAE Serviço de Atendimento Especializado de Timbó",
+  "selo": "referencia",
+  "endereco": "Rua Gustavo Milchert, 310",
+  "bairro": "Imigrantes",
+  "telefone": "(47) 3380-7261",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "5644119",
+  "lat": -26.8282,
+  "lon": -49.2656,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "João Monlevade",
+  "nome": "CTA de João Monlevade - CS/SAE Padre Hildebrando",
+  "selo": "referencia",
+  "endereco": "Rua 17, S/N, Vila Tanque",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -19.8126,
+  "lon": -43.1735,
+  "exato": false,
+  "base": true
+}

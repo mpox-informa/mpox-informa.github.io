@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Tijucas",
+  "nome": "Serviço de Atendimento Especializado Tijucas Infectologia",
+  "selo": "referencia",
+  "endereco": "Av Hercilio Luz, 465",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2024",
+  "cnes": "4896114",
+  "lat": -27.2408,
+  "lon": -48.6408,
+  "exato": true,
+  "base": true
+}

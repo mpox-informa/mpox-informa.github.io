@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "São Francisco de Itabapoana",
+  "nome": "Cetdic Centro de Tratamento de Doenças Infectocontagiosas",
+  "selo": "referencia",
+  "endereco": "Estrada Ponto de Cacimbas X Santa Luizia",
+  "bairro": "Ponto de Cacimbas",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "0992712",
+  "lat": -21.3187,
+  "lon": -41.0576,
+  "exato": true,
+  "base": true
+}

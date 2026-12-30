@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "PA Ilha de Maré",
+  "selo": "exame",
+  "endereco": "Ilha de Maré",
+  "bairro": "Praia Grande",
+  "telefone": "(71) 3202-1842",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4445252",
+  "lat": -12.7666,
+  "lon": -38.5333,
+  "exato": true,
+  "base": true
+}

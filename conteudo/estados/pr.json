@@ -1,0 +1,22 @@
+{
+  "uf": "PR",
+  "nome": "Paraná",
+  "em": "no",
+  "populacao": 11952456,
+  "ministerio": 39,
+  "secretaria": null,
+  "vacina": {
+    "texto": "A vacina não é aplicada nas UBS, e sim nos Centros de Orientação e Aconselhamento (COA) e nos Serviços de Atenção Especializada em HIV/Aids (SAE), para grupos específicos. O Paraná ficou fora da remessa de 18/12 e aguardava novas doses, então ligue antes.",
+    "locais": [],
+    "data": "2026-12-21",
+    "fonte": "Blog do Raoni, citando a Sesa",
+    "url": "https://blogdoraoni.com/mpox-parana-fica-fora-do-primeiro-envio-das-novas-vacinas-veja-quem-pode-se-vacinar-pelo-sus/",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://www.saude.pr.gov.br/",
+  "link": {
+    "texto": "Página de mpox da secretaria",
+    "url": "https://www.saude.pr.gov.br/Pagina/Mpox"
+  }
+}

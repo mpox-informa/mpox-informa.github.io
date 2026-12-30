@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Igarapé-Miri",
+  "nome": "SAE/CTA de Igarapé Miri",
+  "selo": "referencia",
+  "endereco": "Avenida Carambolas",
+  "bairro": "Centro",
+  "telefone": "(91) 98580-8309",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9587713",
+  "lat": -1.9845,
+  "lon": -48.9627,
+  "exato": true,
+  "base": true
+}

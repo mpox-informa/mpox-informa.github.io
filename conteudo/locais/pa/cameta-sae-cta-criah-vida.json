@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Cametá",
+  "nome": "SAE/CTA Criah Vida",
+  "selo": "referencia",
+  "endereco": "Travessa Cônego Mon Senhor Miguel Inácio",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "6525784",
+  "lat": -2.2452,
+  "lon": -49.4967,
+  "exato": true,
+  "base": true
+}

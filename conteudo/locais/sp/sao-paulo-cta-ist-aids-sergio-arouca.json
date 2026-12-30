@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS Sérgio Arouca",
+  "selo": "referencia",
+  "endereco": "Rua Valente de Novais, 131",
+  "bairro": "Itaim Paulista",
+  "telefone": "(11) 2561-3052",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "3024652",
+  "lat": -23.5012,
+  "lon": -46.3967,
+  "exato": true,
+  "base": true
+}

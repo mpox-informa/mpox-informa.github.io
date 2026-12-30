@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Campo Formoso",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Cristal",
+  "bairro": "Mutirao",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "7511167",
+  "lat": -10.5006,
+  "lon": -40.3211,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Maricá",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Joaquim Ferreira da Silva, 3",
+  "bairro": "Aracatiba",
+  "telefone": "(21) 97182-1238",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6633641",
+  "lat": -22.9203,
+  "lon": -42.8261,
+  "exato": true,
+  "base": true
+}

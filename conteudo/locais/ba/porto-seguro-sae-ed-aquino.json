@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Porto Seguro",
+  "nome": "SAE Ed Aquino",
+  "selo": "doses",
+  "endereco": "Rua dos Maracanãs, 59",
+  "bairro": "Centro",
+  "telefone": "(73) 99971-7889",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "3321053",
+  "lat": -16.443,
+  "lon": -39.0635,
+  "exato": true,
+  "base": true
+}

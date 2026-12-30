@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Luís Eduardo Magalhães",
+  "nome": "SAE/CTA Ceni dos Santos Fraga",
+  "selo": "doses",
+  "endereco": "Das Orquídeas",
+  "bairro": "Jardim Primavera",
+  "telefone": "(77) 3628-0532",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "9025898",
+  "lat": -12.0907,
+  "lon": -45.8077,
+  "exato": true,
+  "base": true
+}

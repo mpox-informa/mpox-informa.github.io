@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "São Leopoldo",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Osvaldo Aranha, 779",
+  "bairro": "Centro",
+  "telefone": "(51) 3592-2670",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2230712",
+  "lat": -29.7634,
+  "lon": -51.1489,
+  "exato": true,
+  "base": true
+}

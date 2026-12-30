@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "TO",
+  "cidade": "Palmas",
+  "nome": "Centro de Atenção Especializada à Saúde Dr. Ewaldo Borges",
+  "selo": "doses",
+  "endereco": "Av Joaquim T Segurado 1102 Sul Conj 01 Lote 14",
+  "bairro": "Plano Diretor Sul",
+  "telefone": "(63) 3212-7869",
+  "nota": "O estado aplica a vacina no SAE de Palmas. Confirme por telefone se é aqui.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2467925",
+  "lat": -10.2513,
+  "lon": -48.3324,
+  "exato": true,
+  "base": true
+}

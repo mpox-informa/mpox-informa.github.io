@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Serrinha",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Serrinha",
+  "selo": "doses",
+  "endereco": "Avenida Lauro Mota",
+  "bairro": "Centro",
+  "telefone": "(75) 3261-3502",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2022",
+  "cnes": "6314244",
+  "lat": -11.6657,
+  "lon": -39.005,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Fortaleza",
+  "nome": "Hospital São José de Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Rua Nestor Barbosa, 315",
+  "bairro": "Amadeu Furtado",
+  "telefone": "(85) 3101-2334",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "2561417",
+  "lat": -3.7449,
+  "lon": -38.5582,
+  "exato": true,
+  "base": true
+}

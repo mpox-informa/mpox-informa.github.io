@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h Vale dos Barris",
+  "selo": "exame",
+  "endereco": "Praça João Mangabeira Rotula Av Vale dos Barris",
+  "bairro": "Barris",
+  "telefone": "(71) 3277-5489",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7633149",
+  "lat": -12.9897,
+  "lon": -38.5119,
+  "exato": true,
+  "base": true
+}

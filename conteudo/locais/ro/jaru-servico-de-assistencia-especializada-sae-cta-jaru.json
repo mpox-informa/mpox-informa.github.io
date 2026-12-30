@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Jaru",
+  "nome": "Serviço de Assistência Especializada SAE CTA Jaru",
+  "selo": "referencia",
+  "endereco": "Av Rio Branco, 1341",
+  "bairro": "Setor Dois",
+  "telefone": "(69) 3521-2549",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "2927241",
+  "lat": -10.4328,
+  "lon": -62.4708,
+  "exato": true,
+  "base": true
+}

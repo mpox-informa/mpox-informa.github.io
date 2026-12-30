@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "Serviço de Atenção Especializada Marymar Novaes",
+  "selo": "doses",
+  "endereco": "Rua Arthur Bernardes",
+  "bairro": "Bonfim",
+  "telefone": "(71) 3202-0646",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0007072",
+  "lat": -12.9293,
+  "lon": -38.509,
+  "exato": true,
+  "base": true
+}

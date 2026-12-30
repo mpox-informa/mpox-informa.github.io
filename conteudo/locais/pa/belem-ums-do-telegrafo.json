@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Belém",
+  "nome": "UMS do Telégrafo",
+  "selo": "exame",
+  "endereco": "Rua do Fio",
+  "bairro": "Telégrafo",
+  "telefone": "(91) 91244-0471",
+  "nota": "Coleta o exame depois do encaminhamento de uma unidade municipal. Atende das 8h às 12h, por enquanto.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2025",
+  "cnes": "2337436",
+  "lat": -1.4212,
+  "lon": -48.4853,
+  "exato": true,
+  "base": true
+}

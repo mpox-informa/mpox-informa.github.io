@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Extrema",
+  "nome": "SAE/CTA Extrema",
+  "selo": "referencia",
+  "endereco": "Estrada Municipal Vereador Tica Bertlotti, 280",
+  "bairro": "Barreiro",
+  "telefone": "(35) 3435-2849",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "6451993",
+  "lat": -22.8451,
+  "lon": -46.2906,
+  "exato": true,
+  "base": true
+}

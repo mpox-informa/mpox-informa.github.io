@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Viamão",
+  "nome": "Serviço Especializado de DST e AIDS Herbert de Souza",
+  "selo": "referencia",
+  "endereco": "Rua Ângelo Silveira, 170",
+  "bairro": "Lomba do Sabao",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "4068599",
+  "lat": -30.0781,
+  "lon": -51.1047,
+  "exato": true,
+  "base": true
+}

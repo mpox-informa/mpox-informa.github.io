@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Balsas",
+  "nome": "Serviço de Atenção a IST HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Rua São Pedro",
+  "bairro": "Nazaré",
+  "telefone": "(99) 3541-2197",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7415281",
+  "lat": -7.5402,
+  "lon": -46.0443,
+  "exato": true,
+  "base": true
+}

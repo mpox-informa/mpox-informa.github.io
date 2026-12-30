@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "São Mateus do Maranhão",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Volta Redonda",
+  "bairro": "São José",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2023",
+  "cnes": "4079493",
+  "lat": -4.0358,
+  "lon": -44.4664,
+  "exato": true,
+  "base": true
+}

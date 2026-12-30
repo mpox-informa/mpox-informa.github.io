@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "nome": "Universidade Federal de Mato Grosso do Sul (UFMS)",
+  "logo": "img/marcas/ufms.webp",
+  "papel": "Parceria",
+  "url": "https://www.ufms.br/",
+  "quem_somos": false,
+  "pesquisa": true,
+  "ordem": 8
+}

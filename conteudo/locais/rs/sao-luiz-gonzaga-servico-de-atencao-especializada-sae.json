@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "São Luiz Gonzaga",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Coronel Fernando Machado, 2899",
+  "bairro": "Agrícola",
+  "telefone": "(55) 3352-9001",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2024",
+  "cnes": "9840710",
+  "lat": -28.4078,
+  "lon": -54.9475,
+  "exato": true,
+  "base": true
+}

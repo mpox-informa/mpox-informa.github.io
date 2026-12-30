@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Suzano",
+  "nome": "SAE/CTA Suzano",
+  "selo": "referencia",
+  "endereco": "Rua Otávio Miguel da Silva, 323",
+  "bairro": "Parque Suzano",
+  "telefone": "(11) 4744-6120",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2022",
+  "cnes": "6259669",
+  "lat": -23.5519,
+  "lon": -46.3128,
+  "exato": true,
+  "base": true
+}

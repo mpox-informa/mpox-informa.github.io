@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Salgueiro",
+  "nome": "Serviço de Assistência Especializada DST AIDS",
+  "selo": "referencia",
+  "endereco": "Av Aurora de Carvalho Rosa, 2240",
+  "bairro": "Granja Aurora",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "3046222",
+  "lat": -8.0756,
+  "lon": -39.121,
+  "exato": true,
+  "base": true
+}

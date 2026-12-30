@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "nome": "SAE/CTA João Pessoa",
+  "selo": "referencia",
+  "endereco": "Rua Alberto de Brito",
+  "bairro": "Jaguaribe",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2025",
+  "cnes": "2400278",
+  "lat": -7.1302,
+  "lon": -34.8755,
+  "exato": true,
+  "base": true
+}

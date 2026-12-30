@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Batatais",
+  "nome": "Ambulatório de Infectologia de Batatais",
+  "selo": "referencia",
+  "endereco": "Praça Doutor José Arantes Junqueira, 1",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4446577",
+  "lat": -20.891,
+  "lon": -47.581,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "São Paulo do Potengi",
+  "nome": "SAE de São Paulo do Potengi",
+  "selo": "referencia",
+  "endereco": "Rua Manjericao, 50",
+  "bairro": "Novo Juremal",
+  "telefone": "(84) 3251-4920",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "7884923",
+  "lat": -5.8925,
+  "lon": -35.7587,
+  "exato": true,
+  "base": true
+}

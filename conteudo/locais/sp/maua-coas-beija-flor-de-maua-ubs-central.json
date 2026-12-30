@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Mauá",
+  "nome": "COAS - Beija Flor de Mauá / UBS CENTRAL",
+  "selo": "referencia",
+  "endereco": "Rua Prefeito Américo Perrella, 171, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.6677,
+  "lon": -46.4613,
+  "exato": false,
+  "base": true
+}

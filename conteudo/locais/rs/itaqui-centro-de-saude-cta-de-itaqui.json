@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Itaqui",
+  "nome": "Centro de Saúde - CTA de Itaqui",
+  "selo": "referencia",
+  "endereco": "Rua Borges do Canto, 984, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.1311,
+  "lon": -56.5515,
+  "exato": false,
+  "base": true
+}

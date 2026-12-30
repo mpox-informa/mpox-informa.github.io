@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "nome": "Hospital Eduardo de Menezes",
+  "selo": "vacina",
+  "endereco": "Rua Doutor Cristiano de Resende, 2213",
+  "bairro": "Bom Sucesso",
+  "telefone": "(31) 3328-5000",
+  "nota": "Segunda a sexta, 8h às 16h, enquanto houver doses. Hoje, a primeira dose é para pessoas vivendo com HIV e CD4 abaixo de 200.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2181770",
+  "lat": -19.9869,
+  "lon": -43.9868,
+  "exato": true,
+  "base": true
+}

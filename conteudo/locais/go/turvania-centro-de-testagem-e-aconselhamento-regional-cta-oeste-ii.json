@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Turvânia",
+  "nome": "Centro de Testagem e Aconselhamento Regional CTA Oeste II",
+  "selo": "referencia",
+  "endereco": "Rua do Comércio",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2025",
+  "cnes": "7506791",
+  "lat": -16.6162,
+  "lon": -50.1348,
+  "exato": true,
+  "base": true
+}

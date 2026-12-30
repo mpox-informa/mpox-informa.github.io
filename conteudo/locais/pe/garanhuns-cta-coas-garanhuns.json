@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Garanhuns",
+  "nome": "CTA COAS Garanhuns",
+  "selo": "referencia",
+  "endereco": "Rua Mato Grosso do Norte, 26",
+  "bairro": "Boa Vista",
+  "telefone": "(87) 3762-7054",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "6340598",
+  "lat": -8.891,
+  "lon": -36.4931,
+  "exato": true,
+  "base": true
+}

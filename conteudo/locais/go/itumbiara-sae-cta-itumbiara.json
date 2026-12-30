@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Itumbiara",
+  "nome": "SAE/CTA Itumbiara",
+  "selo": "referencia",
+  "endereco": "Wilsom Barbosa, 325",
+  "bairro": "Jardim América",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6001335",
+  "lat": -18.4178,
+  "lon": -49.221,
+  "exato": true,
+  "base": true
+}

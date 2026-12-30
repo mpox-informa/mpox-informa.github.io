@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Goianésia do Pará",
+  "nome": "CTA Goianésia do para",
+  "selo": "referencia",
+  "endereco": "Avenida Tiradentes, 64",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "9161295",
+  "lat": -3.8422,
+  "lon": -49.1013,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Pederneiras",
+  "nome": "CTA Pederneiras",
+  "selo": "referencia",
+  "endereco": "Rua Benjamin Monteiro, 142",
+  "bairro": "Centro",
+  "telefone": "(14) 3284-1933",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6070140",
+  "lat": -22.3519,
+  "lon": -48.7748,
+  "exato": true,
+  "base": true
+}

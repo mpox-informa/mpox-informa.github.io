@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Chapadinha",
+  "nome": "SAE/CTA de Chapadinha",
+  "selo": "referencia",
+  "endereco": "Av Raimundo Olivera",
+  "bairro": "Areal",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "6175627",
+  "lat": -3.7368,
+  "lon": -43.3617,
+  "exato": true,
+  "base": true
+}

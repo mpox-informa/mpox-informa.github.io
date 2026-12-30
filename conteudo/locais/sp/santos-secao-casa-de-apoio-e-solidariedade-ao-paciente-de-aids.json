@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Santos",
+  "nome": "Secao Casa de Apoio e Solidariedade ao Paciente de AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Luís de Camoes, 192",
+  "bairro": "Vila Mathias",
+  "telefone": "(13) 3232-3192",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2021",
+  "cnes": "2698528",
+  "lat": -23.9496,
+  "lon": -46.3237,
+  "exato": true,
+  "base": true
+}

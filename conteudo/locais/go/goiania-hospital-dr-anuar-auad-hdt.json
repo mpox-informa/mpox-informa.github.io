@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Goiânia",
+  "nome": "Hospital Dr. Anuar Auad - HDT",
+  "selo": "referencia",
+  "endereco": "Av. ContornoJardim Bela Vista",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -16.6864,
+  "lon": -49.2643,
+  "exato": false,
+  "base": true
+}

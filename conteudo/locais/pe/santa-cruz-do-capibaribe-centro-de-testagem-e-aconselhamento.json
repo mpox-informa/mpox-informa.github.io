@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Santa Cruz do Capibaribe",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Av Tito Sinesio Aragao",
+  "bairro": "Centro",
+  "telefone": "(81) 3731-5172",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6249205",
+  "lat": -7.957,
+  "lon": -36.2051,
+  "exato": true,
+  "base": true
+}

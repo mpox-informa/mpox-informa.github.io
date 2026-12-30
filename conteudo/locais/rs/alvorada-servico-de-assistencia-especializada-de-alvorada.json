@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Alvorada",
+  "nome": "Serviço de Assistência Especializada de Alvorada",
+  "selo": "referencia",
+  "endereco": "R. Roberto de Souza Feijó, 147, Bela Vista",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.9914,
+  "lon": -51.0809,
+  "exato": false,
+  "base": true
+}

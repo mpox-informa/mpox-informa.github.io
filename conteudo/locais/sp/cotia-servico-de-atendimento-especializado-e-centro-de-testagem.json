@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cotia",
+  "nome": "Serviço de Atendimento Especializado e Centro de Testagem",
+  "selo": "referencia",
+  "endereco": "Av Professor Manoel José Pedroso, 843",
+  "bairro": "Vila São Francisco",
+  "telefone": "(11) 4616-5921",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6912923",
+  "lat": -23.6073,
+  "lon": -46.9248,
+  "exato": true,
+  "base": true
+}

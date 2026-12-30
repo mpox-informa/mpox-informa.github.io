@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "TO",
+  "cidade": "Porto Nacional",
+  "nome": "Serviço Ambulatorial Especializado de Porto Nacional",
+  "selo": "doses",
+  "endereco": "Área Pública Entre As Ruas 7 e 32",
+  "bairro": "Porto Real",
+  "telefone": "(63) 3363-4177",
+  "nota": "O estado aplica a vacina no SAE desta cidade. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "5891868",
+  "lat": -10.6899,
+  "lon": -48.4045,
+  "exato": true,
+  "base": true
+}

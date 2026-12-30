@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Olímpia",
+  "nome": "Serviço de Atendimento Especializado",
+  "selo": "referencia",
+  "endereco": "Rua Joaquim Miguel Santos, 753",
+  "bairro": "Centro",
+  "telefone": "(17) 3279-9702",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6999980",
+  "lat": -20.7366,
+  "lon": -48.9106,
+  "exato": false,
+  "base": true
+}

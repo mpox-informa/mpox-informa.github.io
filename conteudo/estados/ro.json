@@ -1,0 +1,19 @@
+{
+  "uf": "RO",
+  "nome": "Rondônia",
+  "em": "em",
+  "populacao": 1757338,
+  "ministerio": 21,
+  "secretaria": null,
+  "vacina": {
+    "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu doses em 21/12, mas ainda não encontramos os locais publicados.",
+    "locais": [],
+    "data": "2026-12-21",
+    "fonte": "Correio Central, citando o Ministério da Saúde",
+    "url": "https://correiocentral.com.br/noticia/com-21-casos-de-mpox-em-2026-rondonia-recebe-ate-1-000-doses-de-vacina-do-ministerio-da-saude",
+    "nivel": "geral"
+  },
+  "teste": null,
+  "site": "https://rondonia.ro.gov.br/sesau/",
+  "link": null
+}

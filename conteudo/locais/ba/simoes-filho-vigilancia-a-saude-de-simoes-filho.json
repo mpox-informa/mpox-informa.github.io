@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Simões Filho",
+  "nome": "Vigilância à Saúde de Simões Filho",
+  "selo": "doses",
+  "endereco": "Rua Recanto das Arvores, 20",
+  "bairro": "Centro",
+  "telefone": "(71) 3296-1704",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação. A lista do Ministério de 2022 cita um CTA/SAE na Av. Washington Luís, Centro. A vigilância confirma onde está hoje.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7124724",
+  "lat": -12.784,
+  "lon": -38.404,
+  "exato": true,
+  "base": true
+}

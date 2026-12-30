@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Pacajá",
+  "nome": "SAE/CTA Pacajá",
+  "selo": "referencia",
+  "endereco": "Av Marechal Castelo Branco",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4158997",
+  "lat": -3.8397,
+  "lon": -50.6374,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Fraiburgo",
+  "nome": "Ambulatório de DST e AIDS",
+  "selo": "referencia",
+  "endereco": "R. Rene Frey, 411, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -27.0233,
+  "lon": -50.92,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Diamantina",
+  "nome": "CTA IST AIDS Diamantina",
+  "selo": "referencia",
+  "endereco": "Rua da Glória, 469",
+  "bairro": "Centro",
+  "telefone": "(38) 99982-4925",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "8198152",
+  "lat": -18.2419,
+  "lon": -43.6037,
+  "exato": true,
+  "base": true
+}

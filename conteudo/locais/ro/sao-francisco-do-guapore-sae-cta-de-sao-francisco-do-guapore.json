@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "São Francisco do Guaporé",
+  "nome": "SAE/CTA de São Francisco do Guaporé",
+  "selo": "referencia",
+  "endereco": "Rua São Paulo",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "4120639",
+  "lat": -12.0622,
+  "lon": -63.5755,
+  "exato": true,
+  "base": true
+}

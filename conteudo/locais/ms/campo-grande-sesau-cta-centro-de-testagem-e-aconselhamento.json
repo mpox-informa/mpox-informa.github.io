@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "nome": "SESAU CTA Centro de Testagem e Aconselhamento",
+  "selo": "doses",
+  "endereco": "Rua Anhandui, 353",
+  "bairro": "Amambai",
+  "telefone": "(67) 2020-1701",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "7003439",
+  "lat": -20.4706,
+  "lon": -54.6209,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Primavera",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Tv Enéas Pinheiro, 1271",
+  "bairro": "Ardep",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2024",
+  "cnes": "7011865",
+  "lat": -0.9439,
+  "lon": -47.1149,
+  "exato": true,
+  "base": true
+}

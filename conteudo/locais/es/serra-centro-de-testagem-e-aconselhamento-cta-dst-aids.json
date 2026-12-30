@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Serra",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Braulina Baptista Lopes, 10",
+  "bairro": "Nossa Senhora do Ros",
+  "telefone": "(27) 3338-6727",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "7326572",
+  "lat": -20.2313,
+  "lon": -40.2712,
+  "exato": true,
+  "base": true
+}

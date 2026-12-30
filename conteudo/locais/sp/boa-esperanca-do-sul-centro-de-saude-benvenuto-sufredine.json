@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Boa Esperança do Sul",
+  "nome": "Centro de Saúde Benvenuto Sufredine",
+  "selo": "referencia",
+  "endereco": "Rua Padre Guedes, 104",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.9918,
+  "lon": -48.3906,
+  "exato": false,
+  "base": true
+}

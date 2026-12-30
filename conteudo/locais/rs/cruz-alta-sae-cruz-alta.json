@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Cruz Alta",
+  "nome": "SAE Cruz Alta",
+  "selo": "referencia",
+  "endereco": "Pinheiro Machado, 1437",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "3144305",
+  "lat": -28.6391,
+  "lon": -53.606,
+  "exato": true,
+  "base": true
+}

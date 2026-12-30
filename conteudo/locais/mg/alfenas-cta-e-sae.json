@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Alfenas",
+  "nome": "CTA e SAE",
+  "selo": "referencia",
+  "endereco": "Rua Alterosa, 214",
+  "bairro": "Vista Alegre",
+  "telefone": "(35) 3698-2198",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "5662761",
+  "lat": -21.3623,
+  "lon": -46.1377,
+  "exato": true,
+  "base": true
+}

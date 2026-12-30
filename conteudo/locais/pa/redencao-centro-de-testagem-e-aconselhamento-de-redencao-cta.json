@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Redenção",
+  "nome": "Centro de Testagem e Aconselhamento de Redenção CTA",
+  "selo": "referencia",
+  "endereco": "Rua Altamira, 2",
+  "bairro": "Alto Paraná",
+  "telefone": "(94) 99135-9531",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "9930361",
+  "lat": -8.0443,
+  "lon": -50.0214,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Anchieta",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rod Sol, 1621",
+  "bairro": "Vila Residencial Sam",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "3814505",
+  "lat": -20.8127,
+  "lon": -40.6336,
+  "exato": true,
+  "base": true
+}

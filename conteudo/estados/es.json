@@ -1,0 +1,28 @@
+{
+  "uf": "ES",
+  "nome": "Espírito Santo",
+  "em": "no",
+  "populacao": 4150692,
+  "ministerio": 6,
+  "secretaria": {
+    "casos": 46,
+    "data": "2026-12-12",
+    "fonte": "Tempo Novo, citando a Sesa",
+    "url": "https://www.portaltemponovo.com.br/es-vai-receber-120-doses-da-vacina-contra-mpox/",
+    "oficial": false
+  },
+  "vacina": {
+    "texto": "A vacinação é com agendamento, nos Serviços de Assistência Especializada (SAE) e nos Centros de Testagem e Aconselhamento (CTA). Fale primeiro com o serviço que já acompanha você. Em 20/12, ainda não havia data de início.",
+    "locais": [],
+    "data": "2026-12-20",
+    "fonte": "Tempo Novo",
+    "url": "https://www.portaltemponovo.com.br/es-vai-receber-120-doses-da-vacina-contra-mpox/",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://saude.es.gov.br/",
+  "link": {
+    "texto": "Boletins da secretaria",
+    "url": "https://saude.es.gov.br/Mpox"
+  }
+}

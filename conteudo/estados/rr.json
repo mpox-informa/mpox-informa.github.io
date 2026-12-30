@@ -1,0 +1,21 @@
+{
+  "uf": "RR",
+  "nome": "Roraima",
+  "em": "em",
+  "populacao": 761012,
+  "ministerio": 3,
+  "secretaria": {
+    "casos": 2,
+    "data": "2026-12-11",
+    "fonte": "Vigilância em Saúde de Roraima",
+    "url": "https://vigilancia.saude.rr.gov.br/paineis-de-monitoramento-2026/",
+    "oficial": true
+  },
+  "vacina": null,
+  "teste": null,
+  "site": "https://saude.rr.gov.br/",
+  "link": {
+    "texto": "Painéis da vigilância",
+    "url": "https://vigilancia.saude.rr.gov.br/paineis-de-monitoramento-2026/"
+  }
+}

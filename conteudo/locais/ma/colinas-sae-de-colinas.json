@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Colinas",
+  "nome": "SAE de Colinas",
+  "selo": "referencia",
+  "endereco": "Rua do Grupo",
+  "bairro": "Sem Terra",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "5911672",
+  "lat": -6.0369,
+  "lon": -44.237,
+  "exato": true,
+  "base": true
+}

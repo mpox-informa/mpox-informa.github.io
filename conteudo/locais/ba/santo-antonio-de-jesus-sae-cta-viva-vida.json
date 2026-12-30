@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Santo Antônio de Jesus",
+  "nome": "SAE/CTA Viva Vida",
+  "selo": "doses",
+  "endereco": "Praça Egidio Moreira",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "5521130",
+  "lat": -12.9621,
+  "lon": -39.2591,
+  "exato": true,
+  "base": true
+}

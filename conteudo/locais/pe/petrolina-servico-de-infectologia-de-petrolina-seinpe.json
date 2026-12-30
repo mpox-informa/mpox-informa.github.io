@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Petrolina",
+  "nome": "Serviço de Infectologia de Petrolina Seinpe",
+  "selo": "referencia",
+  "endereco": "Rua Dr José e Maria, 130",
+  "bairro": "Centro",
+  "telefone": "(87) 3864-9084",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "6680437",
+  "lat": -9.3965,
+  "lon": -40.4982,
+  "exato": true,
+  "base": true
+}

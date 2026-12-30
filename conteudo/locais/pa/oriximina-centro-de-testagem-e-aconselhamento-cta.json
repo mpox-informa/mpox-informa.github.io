@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Oriximiná",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Travessa Carlos Maria Teixeira, 311",
+  "bairro": "Centro",
+  "telefone": "(93) 3544-1218",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2022",
+  "cnes": "6700179",
+  "lat": -1.7655,
+  "lon": -55.8679,
+  "exato": true,
+  "base": true
+}

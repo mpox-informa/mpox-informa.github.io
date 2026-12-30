@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Sertãozinho",
+  "nome": "Centro de Referência de Infectologia Dr João Batista",
+  "selo": "referencia",
+  "endereco": "Hideo Takada",
+  "bairro": "Cohab 3",
+  "telefone": "(16) 3947-1302",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "6187048",
+  "lat": -21.1377,
+  "lon": -48.0005,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Itabela",
+  "nome": "SAE Serviço de Atenção Especializada Viver Melhor",
+  "selo": "doses",
+  "endereco": "Avenida Pedro Calmon, 100",
+  "bairro": "Bandeirantes",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "7542410",
+  "lat": -16.576,
+  "lon": -39.5531,
+  "exato": true,
+  "base": true
+}

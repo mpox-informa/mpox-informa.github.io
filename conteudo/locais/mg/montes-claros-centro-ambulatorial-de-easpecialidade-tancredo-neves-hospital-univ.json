@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Montes Claros",
+  "nome": "Centro Ambulatorial de Easpecialidade Tancredo Neves / Hospital Universitário Clemente de Faria",
+  "selo": "referencia",
+  "endereco": "Avenida Cula Mangabeira, 500, 6º andarSanto Expedito",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -16.7282,
+  "lon": -43.8578,
+  "exato": false,
+  "base": true
+}

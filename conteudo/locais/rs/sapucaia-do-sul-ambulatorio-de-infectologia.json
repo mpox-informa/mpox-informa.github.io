@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Sapucaia do Sul",
+  "nome": "Ambulatório de Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Sete de Setembro, 35",
+  "bairro": "Santa Catarina",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "3922456",
+  "lat": -29.8273,
+  "lon": -51.155,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Baixo Guandu",
+  "nome": "CTA de Baixo Guandu - US Dilma Neto Ferreira",
+  "selo": "referencia",
+  "endereco": "Rua Fritz Von Lutzon, s/nº - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -19.5213,
+  "lon": -41.0109,
+  "exato": false,
+  "base": true
+}

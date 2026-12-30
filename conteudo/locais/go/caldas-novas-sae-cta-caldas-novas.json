@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Caldas Novas",
+  "nome": "SAE/CTA Caldas Novas",
+  "selo": "referencia",
+  "endereco": "Rua Dr Ciro Palmerston, 600",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "0778222",
+  "lat": -17.7999,
+  "lon": -48.6999,
+  "exato": true,
+  "base": true
+}

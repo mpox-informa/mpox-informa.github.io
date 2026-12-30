@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Bragança",
+  "nome": "Centro de Testagem e Aconselhamento SAE",
+  "selo": "referencia",
+  "endereco": "Rua Polidorio Coelho",
+  "bairro": "Cereja",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "2678365",
+  "lat": -1.0582,
+  "lon": -46.7706,
+  "exato": true,
+  "base": true
+}

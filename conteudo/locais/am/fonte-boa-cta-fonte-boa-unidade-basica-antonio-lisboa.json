@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Fonte Boa",
+  "nome": "CTA Fonte Boa - Unidade Básica Antônio Lisboa",
+  "selo": "referencia",
+  "endereco": "Rua Samuel Fritz, s/nº - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -2.5234,
+  "lon": -66.0942,
+  "exato": false,
+  "base": true
+}

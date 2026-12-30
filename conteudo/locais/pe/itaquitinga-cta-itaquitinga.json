@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Itaquitinga",
+  "nome": "CTA Itaquitinga",
+  "selo": "referencia",
+  "endereco": "Lot Gutiuba II",
+  "bairro": "Centro",
+  "telefone": "(81) 3643-1201",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "8170703",
+  "lat": -7.6713,
+  "lon": -35.1033,
+  "exato": true,
+  "base": true
+}

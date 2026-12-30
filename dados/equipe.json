@@ -1,5 +1,4 @@
 {
- "_leia": "Grupos: Coordenação, Desenvolvimento, Colaboradores, Apoio. Grupo sem ninguém não aparece. 'foto' vazia mostra as iniciais. 'registro' só com o número do conselho. 'revisou_em' só depois que a pessoa ler o conteúdo de saúde inteiro.",
  "pessoas": [
   {
    "nome": "Nilo Manoel Pereira Vieira Barreto",
@@ -15,7 +14,7 @@
   {
    "nome": "Anderson Reis de Sousa",
    "papel": "Orientador e pesquisador responsável pela pesquisa nacional",
-   "resumo": "Enfermeiro, mestre e doutor pela UFBA, com pós-doutorado na Toronto Metropolitan University, no Canadá. É professor adjunto da Escola de Enfermagem da UFBA e um dos líderes do NECTA, o Núcleo de Estudos em Cuidado e Tecnologia da Saúde do Adulto. Pesquisa saúde de homens e masculinidades.",
+   "resumo": "Enfermeiro, mestre e doutor pela UFBA, com pós-doutorado na Toronto Metropolitan University, no Canadá. É professor adjunto da Escola de Enfermagem da UFBA e um dos líderes do NECTA, o Núcleo de Estudos de Cuidado e Tecnologia da Saúde do Adulto. Pesquisa saúde de homens e masculinidades.",
    "lattes": "https://busca-cv-lattes.cnpq.br/curriculo/0532233090665413",
    "orcid": "https://orcid.org/0000-0001-8534-1960",
    "registro": "",

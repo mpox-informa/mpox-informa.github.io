@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Castro",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "doses",
+  "endereco": "Praça Nossa Senhora do Rosário, 10",
+  "bairro": "Vila Rio Branco",
+  "telefone": "(42) 2122-5236",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "3456188",
+  "lat": -24.7939,
+  "lon": -49.9976,
+  "exato": true,
+  "base": true
+}

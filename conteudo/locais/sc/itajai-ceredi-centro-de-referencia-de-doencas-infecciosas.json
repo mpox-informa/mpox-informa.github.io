@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Itajaí",
+  "nome": "CEREDI Centro de Referência de Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Jorge Tzachel, 78",
+  "bairro": "Fazenda",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "2513935",
+  "lat": -26.9176,
+  "lon": -48.653,
+  "exato": true,
+  "base": true
+}

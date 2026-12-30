@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Mucuri",
+  "nome": "Serviço de Atenção Especializada de Mucuri",
+  "selo": "doses",
+  "endereco": "Avenida Rondônia, 380",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2025",
+  "cnes": "7604947",
+  "lat": -18.0053,
+  "lon": -39.8642,
+  "exato": true,
+  "base": true
+}

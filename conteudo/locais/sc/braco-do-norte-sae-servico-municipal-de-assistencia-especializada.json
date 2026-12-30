@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Braço do Norte",
+  "nome": "SAE Serviço Municipal de Assistência Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Wilson Wespthal, 233",
+  "bairro": "Centro",
+  "telefone": "(48) 3658-8239",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "9848177",
+  "lat": -28.2724,
+  "lon": -49.1685,
+  "exato": true,
+  "base": true
+}

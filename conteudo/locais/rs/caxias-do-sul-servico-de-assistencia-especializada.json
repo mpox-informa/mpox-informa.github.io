@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Caxias do Sul",
+  "nome": "Serviço de Assistência Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Sinimbu, 2231",
+  "bairro": "Centro",
+  "telefone": "(54) 3901-1410",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "2239604",
+  "lat": -29.169,
+  "lon": -51.1851,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Cachoeira do Piriá",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Mário Costa",
+  "bairro": "São José",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "6885527",
+  "lat": -1.762,
+  "lon": -46.5484,
+  "exato": true,
+  "base": true
+}

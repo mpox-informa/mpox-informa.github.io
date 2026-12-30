@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Cuiabá",
+  "nome": "CERMAC, Centro Estadual de Referência",
+  "selo": "referencia",
+  "endereco": "Rua Thogo da Silva Pereira, 63",
+  "bairro": "Centro Sul",
+  "telefone": "(65) 3613-5376",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2473054",
+  "lat": -15.6056,
+  "lon": -56.1002,
+  "exato": true,
+  "base": true
+}

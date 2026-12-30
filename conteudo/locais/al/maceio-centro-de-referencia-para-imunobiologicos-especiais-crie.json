@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AL",
+  "cidade": "Maceió",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "doses",
+  "endereco": "Rua Cônego Fernando Mlyra",
+  "bairro": "Trapiche",
+  "telefone": "",
+  "nota": "Atende casos de exposição de alto risco, depois de avaliação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2020",
+  "cnes": "0128147",
+  "lat": -9.6658,
+  "lon": -35.7339,
+  "exato": true,
+  "base": true
+}

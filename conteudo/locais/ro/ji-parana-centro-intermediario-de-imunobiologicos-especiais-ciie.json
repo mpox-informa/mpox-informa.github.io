@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Ji-Paraná",
+  "nome": "Centro Intermediario de Imunobiológicos Especiais Ciie",
+  "selo": "referencia",
+  "endereco": "Rua Caucheiro, 1618",
+  "bairro": "Nova Brasília",
+  "telefone": "(69) 99398-0815",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "8509557",
+  "lat": -10.888,
+  "lon": -61.9136,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Arcoverde",
+  "nome": "Centro de Testagem e Aconselhamento SAE",
+  "selo": "referencia",
+  "endereco": "Rua Artur Licio, 34",
+  "bairro": "Centro",
+  "telefone": "(87) 3821-0265",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "3355357",
+  "lat": -8.419,
+  "lon": -37.054,
+  "exato": true,
+  "base": true
+}

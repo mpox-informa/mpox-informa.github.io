@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Zé Doca",
+  "nome": "SAE de Ze Doca",
+  "selo": "referencia",
+  "endereco": "Rua do Sol",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "5794528",
+  "lat": -3.2775,
+  "lon": -45.653,
+  "exato": true,
+  "base": true
+}

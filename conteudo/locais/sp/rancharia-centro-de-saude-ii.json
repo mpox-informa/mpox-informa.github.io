@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Rancharia",
+  "nome": "Centro de Saúde II",
+  "selo": "referencia",
+  "endereco": "Rua Duque de Caxias, 740, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.2269,
+  "lon": -50.893,
+  "exato": false,
+  "base": true
+}

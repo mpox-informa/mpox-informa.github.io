@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Santa Fé do Sul",
+  "nome": "Amb. de Especialidades",
+  "selo": "referencia",
+  "endereco": "Av. Navarro de Andrade, 40, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.2083,
+  "lon": -50.932,
+  "exato": false,
+  "base": true
+}

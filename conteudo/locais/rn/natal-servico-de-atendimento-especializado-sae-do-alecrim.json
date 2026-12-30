@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "Natal",
+  "nome": "Serviço de Atendimento Especializado (SAE) do Alecrim",
+  "selo": "vacina",
+  "endereco": "Alecrim",
+  "bairro": "",
+  "telefone": "",
+  "nota": "O estado previu a retomada para 23/12. Fale antes com o serviço que acompanha você.",
+  "fonte": "Secretaria de saúde",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "",
+  "lat": -5.801,
+  "lon": -35.218,
+  "exato": true,
+  "base": true
+}

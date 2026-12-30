@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Camaragibe",
+  "nome": "Serviço de Assistência Especializada em DST HIV AIDS SAE",
+  "selo": "referencia",
+  "endereco": "Avenida Ersina Lapenda, 349",
+  "bairro": "Timbi",
+  "telefone": "(81) 3456-6715",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "6440916",
+  "lat": -8.0143,
+  "lon": -34.9904,
+  "exato": true,
+  "base": true
+}

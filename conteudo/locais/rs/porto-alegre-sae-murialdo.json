@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Porto Alegre",
+  "nome": "SAE Murialdo",
+  "selo": "referencia",
+  "endereco": "Av Bento Gonçalves, 3722",
+  "bairro": "Partenon",
+  "telefone": "(51) 3289-5470",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4060431",
+  "lat": -30.0609,
+  "lon": -51.1783,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "nome": "Universidade Federal do Tocantins (UFT)",
+  "logo": "img/marcas/uft.webp",
+  "papel": "Parceria",
+  "url": "https://www.uft.edu.br/",
+  "quem_somos": false,
+  "pesquisa": true,
+  "ordem": 11
+}

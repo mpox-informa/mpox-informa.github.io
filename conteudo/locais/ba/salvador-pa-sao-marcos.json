@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "PA São Marcos",
+  "selo": "exame",
+  "endereco": "Rua Djalma Sanches",
+  "bairro": "São Marcos",
+  "telefone": "(71) 3202-0784",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "0028568",
+  "lat": -12.9246,
+  "lon": -38.4348,
+  "exato": true,
+  "base": true
+}

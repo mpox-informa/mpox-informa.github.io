@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Sebastião",
+  "nome": "Centro de Infectologia Municipal Cemin",
+  "selo": "referencia",
+  "endereco": "Rua Antônio Pereira da Silva, 280",
+  "bairro": "Topolandia",
+  "telefone": "(12) 3891-4992",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "8003815",
+  "lat": -23.8106,
+  "lon": -45.415,
+  "exato": true,
+  "base": true
+}

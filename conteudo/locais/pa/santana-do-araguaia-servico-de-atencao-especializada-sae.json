@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Santana do Araguaia",
+  "nome": "Serviço de Atenção Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Juarez Cruz",
+  "bairro": "Treze Casas",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "9823654",
+  "lat": -9.333,
+  "lon": -50.3383,
+  "exato": true,
+  "base": true
+}

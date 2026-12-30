@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Unaí",
+  "nome": "SAME - Unaí",
+  "selo": "referencia",
+  "endereco": "Rua Luíz Alves, 700 - Cachoeira",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -16.3592,
+  "lon": -46.9022,
+  "exato": false,
+  "base": true
+}

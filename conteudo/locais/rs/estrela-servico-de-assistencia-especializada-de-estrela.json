@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Estrela",
+  "nome": "Serviço de Assistência Especializada de Estrela",
+  "selo": "referencia",
+  "endereco": "Rua Coronel Brito, 1058, Imigrantes",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.5002,
+  "lon": -51.9495,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Porto Seguro",
+  "nome": "Vigilância em Saúde Centro de Testagem e Aconselhamento",
+  "selo": "doses",
+  "endereco": "Rua Cova da Moça",
+  "bairro": "Centro",
+  "telefone": "(73) 3288-5354",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "3547264",
+  "lat": -16.4425,
+  "lon": -39.0649,
+  "exato": true,
+  "base": true
+}

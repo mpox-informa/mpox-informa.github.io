@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Santa Cruz do Rio Pardo",
+  "nome": "SAEDI Serv Atendimento Especializado em Doenças",
+  "selo": "referencia",
+  "endereco": "Tiradentes, 934",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "3519104",
+  "lat": -22.8984,
+  "lon": -49.6197,
+  "exato": true,
+  "base": true
+}

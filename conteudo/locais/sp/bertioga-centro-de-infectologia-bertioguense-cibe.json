@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Bertioga",
+  "nome": "Centro de Infectologia Bertioguense Cibe",
+  "selo": "referencia",
+  "endereco": "Rua Antônio Rodrigues de Almeida, 492",
+  "bairro": "Centro",
+  "telefone": "(13) 3317-4296",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "5266661",
+  "lat": -23.8514,
+  "lon": -46.139,
+  "exato": true,
+  "base": true
+}

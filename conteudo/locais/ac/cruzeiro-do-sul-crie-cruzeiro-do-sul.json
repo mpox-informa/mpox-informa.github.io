@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AC",
+  "cidade": "Cruzeiro do Sul",
+  "nome": "CRIE Cruzeiro do Sul",
+  "selo": "referencia",
+  "endereco": "Av Lauro Muller, 350",
+  "bairro": "Centro",
+  "telefone": "(68) 3322-3165",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2024",
+  "cnes": "9957650",
+  "lat": -7.6361,
+  "lon": -72.6748,
+  "exato": true,
+  "base": true
+}

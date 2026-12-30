@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Mairiporã",
+  "nome": "Centro de Testagem e Aconselhamento José Ávila Pereira",
+  "selo": "referencia",
+  "endereco": "Rua Coronel Otávio Azeredo, 131",
+  "bairro": "Centro",
+  "telefone": "(11) 4419-6517",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "3568377",
+  "lat": -23.3199,
+  "lon": -46.5906,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Nova Odessa",
+  "nome": "Cri Centro de Referência em Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Primeiro de Janeiro, 280",
+  "bairro": "Centro",
+  "telefone": "(19) 3466-5442",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "4238842",
+  "lat": -22.7762,
+  "lon": -47.2936,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Irati",
+  "nome": "SAE/CTA de Irati",
+  "selo": "doses",
+  "endereco": "Rua Antônio Cândido Cavalin, 532",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "5826616",
+  "lat": -25.4784,
+  "lon": -50.6521,
+  "exato": true,
+  "base": true
+}

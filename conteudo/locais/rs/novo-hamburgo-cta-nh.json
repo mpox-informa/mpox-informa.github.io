@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Novo Hamburgo",
+  "nome": "CTA Nh",
+  "selo": "referencia",
+  "endereco": "Joaquim Nabuco, 640",
+  "bairro": "Centro",
+  "telefone": "(51) 3097-9413",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "4773543",
+  "lat": -29.6835,
+  "lon": -51.1312,
+  "exato": true,
+  "base": true
+}

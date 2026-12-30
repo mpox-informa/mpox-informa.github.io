@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Carazinho",
+  "nome": "Serviço de Assistência Especializada SAE Carazinho",
+  "selo": "referencia",
+  "endereco": "Avenida Pátria, 719",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "2693771",
+  "lat": -28.2832,
+  "lon": -52.7943,
+  "exato": true,
+  "base": true
+}

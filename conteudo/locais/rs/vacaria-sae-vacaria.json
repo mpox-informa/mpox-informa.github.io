@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Vacaria",
+  "nome": "SAE Vacaria",
+  "selo": "referencia",
+  "endereco": "Rua Júlio de Castilhos, 930",
+  "bairro": "Carazinho",
+  "telefone": "(54) 99199-1439",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "0489395",
+  "lat": -28.5045,
+  "lon": -50.9334,
+  "exato": true,
+  "base": true
+}

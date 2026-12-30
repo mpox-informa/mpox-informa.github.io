@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Ji-Paraná",
+  "nome": "SAE DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Porto Velho, 2323",
+  "bairro": "Dom Bosco",
+  "telefone": "(69) 3416-4187",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2360276",
+  "lat": -10.8631,
+  "lon": -61.9433,
+  "exato": true,
+  "base": true
+}

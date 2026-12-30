@@ -28,12 +28,21 @@ Mapa: @svg-maps/brazil (CC BY 4.0). Fontes: Fira Sans (OFL).
 
 A regra fica em `vacina.js`. Se a norma mudar, altere a regra e a tabela de conferência em `tools/testar_vacina.js` e rode `node tools/testar_vacina.js`. O teste passa por todas as combinações de respostas.
 
-## O que editar em cada arquivo
+## Como o site funciona
 
-- `dados/estados.json`: texto da vacina, casos e exame de cada estado.
-- `dados/locais.json`: locais de atendimento. `selo` pode ser `vacina`, `doses`, `referencia` ou `exame`. Só use `vacina` com fonte que diga que o serviço aplica.
-- `dados/noticias.json`: notícias. Depois de 45 dias, saem sozinhas da página inicial.
-- `dados/documentos.json`: documentos importantes. `profissionais: true` mostra também na página de profissionais.
-- `dados/equipe.json` e `dados/instituicoes.json`: pessoas, fotos (`img/equipe/`) e instituições.
+- **GitHub** (este repositório) guarda os arquivos.
+- **Painel** (app.pagescms.org) edita as fichas da pasta `conteudo/`, sem mexer em código. O menu do painel vem do arquivo `.pages.yml`.
+- **Cloudflare** percebe a mudança, roda `python3 tools/construir.py` e atualiza https://mpox-informa.pages.dev em cerca de 2 minutos.
 
-Depois de mudar um arquivo, rode `python3 tools/construir.py` e envie. Os arquivos em `dados/` são a versão que vale.
+A página https://mpox-informa.pages.dev/painel tem o passo a passo, as fichas esperando revisão e as que ficaram fora do site por erro de preenchimento.
+
+## Onde fica cada coisa
+
+- `conteudo/`: **a versão que vale**. Uma ficha por pessoa, instituição, artigo, notícia, documento, dúvida, evento, local (por estado) e estado, além de `textos.json` e `pesquisa.json`.
+- `dados/`: `equipe`, `instituicoes`, `documentos`, `noticias`, `festas`, `duvidas`, `locais`, `estados` e `participacao` são gerados a partir de `conteudo/`. Não edite. Os outros (`brasil`, `informacoes`, `config`, `mapa`, `contornos`, `cidades`) são editados aqui.
+- `tools/juntar.py`: confere as fichas e gera `dados/`. `tools/construir.py`: chama o `juntar.py` e gera as páginas.
+- As páginas `.html` são geradas. Não edite à mão.
+
+Sintomas, regra da vacina, orientações para profissionais e números nacionais ficam fora do painel de propósito: mudam no código, com revisão.
+
+Tudo aqui é público, inclusive fichas em revisão e o histórico. Nada de dado de paciente, resposta da pesquisa ou contato pessoal.

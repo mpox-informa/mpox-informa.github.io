@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS São Mateus",
+  "selo": "vacina",
+  "endereco": "Av Mateo Bei, 838",
+  "bairro": "São Mateus",
+  "telefone": "(11) 5237-8915",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "3219798",
+  "lat": -23.5906,
+  "lon": -46.4899,
+  "exato": true,
+  "base": true
+}

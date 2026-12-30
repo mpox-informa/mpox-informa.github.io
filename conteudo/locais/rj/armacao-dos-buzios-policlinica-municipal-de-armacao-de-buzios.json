@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Armação dos Búzios",
+  "nome": "Policlínica Municipal de Armação de Búzios",
+  "selo": "referencia",
+  "endereco": "ESTRADA CAMPO ESQUERDO DE GERIBA s/nmanguinhos",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.7528,
+  "lon": -41.8846,
+  "exato": false,
+  "base": true
+}

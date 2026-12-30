@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Porto Alegre",
+  "nome": "SAE IAPI",
+  "selo": "vacina",
+  "endereco": "Rua Três de Abril, 90",
+  "bairro": "Passo da Areia",
+  "telefone": "(51) 3289-3400",
+  "nota": "Sem livre demanda. Confirme antes de ir.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6950086",
+  "lat": -30.0142,
+  "lon": -51.178,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS Santo Amaro Paula Legno",
+  "selo": "referencia",
+  "endereco": "Avenida Mário Lopes Leão, 240",
+  "bairro": "Santo Amaro",
+  "telefone": "(11) 5686-9960",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2027259",
+  "lat": -23.6506,
+  "lon": -46.7078,
+  "exato": true,
+  "base": true
+}

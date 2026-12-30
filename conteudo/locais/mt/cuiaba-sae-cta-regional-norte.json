@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Cuiabá",
+  "nome": "SAE/CTA Regional Norte",
+  "selo": "referencia",
+  "endereco": "Rua Abidos",
+  "bairro": "Cpa I",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "0281514",
+  "lat": -15.5547,
+  "lon": -56.0546,
+  "exato": true,
+  "base": true
+}

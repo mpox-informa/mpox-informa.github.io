@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Presidente Figueiredo",
+  "nome": "CTA Presidente Figueiredo - Unidade de Saúde Gama e Silva",
+  "selo": "referencia",
+  "endereco": "BR 174 Km 107",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -2.0298,
+  "lon": -60.0234,
+  "exato": false,
+  "base": true
+}

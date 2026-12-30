@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Sabará",
+  "nome": "Sabará Amb de Ref Doenças Infec e Parasitaria SAE CTA",
+  "selo": "referencia",
+  "endereco": "Rua Francisco de Assis Pereira, 191",
+  "bairro": "Centro",
+  "telefone": "(31) 3674-5267",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "7009488",
+  "lat": -19.8884,
+  "lon": -43.8082,
+  "exato": true,
+  "base": true
+}

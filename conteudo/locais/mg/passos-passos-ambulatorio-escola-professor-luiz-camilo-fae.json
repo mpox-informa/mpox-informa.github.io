@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Passos",
+  "nome": "Passos - Ambulatório Escola Professor Luiz Camilo - Fae",
+  "selo": "referencia",
+  "endereco": "Rua Sabará, 164",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.7193,
+  "lon": -46.609,
+  "exato": false,
+  "base": true
+}

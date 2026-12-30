@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Xinguara",
+  "nome": "SAE/CTA Xinguara",
+  "selo": "referencia",
+  "endereco": "Av Antônio Pedroso",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "7364520",
+  "lat": -7.1009,
+  "lon": -49.939,
+  "exato": true,
+  "base": true
+}

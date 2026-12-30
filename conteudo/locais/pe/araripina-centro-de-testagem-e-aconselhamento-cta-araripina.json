@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Araripina",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Araripina",
+  "selo": "referencia",
+  "endereco": "Rua Antônio Rodrigues dos Reis, 210",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "9134506",
+  "lat": -7.5776,
+  "lon": -40.5055,
+  "exato": true,
+  "base": true
+}

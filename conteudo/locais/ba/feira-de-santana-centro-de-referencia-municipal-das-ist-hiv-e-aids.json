@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Feira de Santana",
+  "nome": "Centro de Referência Municipal das IST HIV e AIDS",
+  "selo": "doses",
+  "endereco": "Rua Comandante Almiro, 1170",
+  "bairro": "Serraria Brasil",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4025474",
+  "lat": -12.2637,
+  "lon": -38.9594,
+  "exato": true,
+  "base": true
+}

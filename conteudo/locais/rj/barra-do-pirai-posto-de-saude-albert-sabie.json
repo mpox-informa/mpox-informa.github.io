@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Barra do Piraí",
+  "nome": "Posto de Saúde Albert Sabie",
+  "selo": "referencia",
+  "endereco": "RUA ANGÉLICA 238, Santana",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.4715,
+  "lon": -43.8269,
+  "exato": false,
+  "base": true
+}

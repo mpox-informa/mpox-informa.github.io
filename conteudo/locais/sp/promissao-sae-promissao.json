@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Promissão",
+  "nome": "SAE Promissão",
+  "selo": "referencia",
+  "endereco": "Av Júlio Prestes, 1144",
+  "bairro": "Centro",
+  "telefone": "(14) 3541-6070",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "5002982",
+  "lat": -21.5317,
+  "lon": -49.8607,
+  "exato": true,
+  "base": true
+}

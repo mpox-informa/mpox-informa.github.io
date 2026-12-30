@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "nome": "Serviço de Atendimento Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Duque de Caxias, 1960",
+  "bairro": "São Cristóvão",
+  "telefone": "(69) 3901-2970",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6863868",
+  "lat": -8.7586,
+  "lon": -63.8949,
+  "exato": true,
+  "base": true
+}

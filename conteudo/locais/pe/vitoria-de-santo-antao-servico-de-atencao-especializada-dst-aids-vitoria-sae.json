@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Vitória de Santo Antão",
+  "nome": "Serviço de Atenção Especializada DST AIDS Vitória SAE",
+  "selo": "doses",
+  "endereco": "Av Henrique de Holanda, 927",
+  "bairro": "Matriz",
+  "telefone": "",
+  "nota": "A cidade recebeu doses do estado. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "7561997",
+  "lat": -8.116,
+  "lon": -35.2663,
+  "exato": true,
+  "base": true
+}

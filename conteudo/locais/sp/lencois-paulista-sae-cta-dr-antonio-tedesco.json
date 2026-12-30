@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Lençóis Paulista",
+  "nome": "SAE/CTA Dr Antônio Tedesco",
+  "selo": "referencia",
+  "endereco": "Avenida Brasil, 686",
+  "bairro": "Centro",
+  "telefone": "(14) 3269-1970",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "4955951",
+  "lat": -22.605,
+  "lon": -48.7965,
+  "exato": true,
+  "base": true
+}

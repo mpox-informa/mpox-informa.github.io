@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Cruz das Almas",
+  "nome": "Serviço de Atenção Especializada em HIV e Aids",
+  "selo": "referencia",
+  "endereco": "Rua Gerson Maia",
+  "bairro": "Coplan",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "9746455",
+  "lat": -12.6589,
+  "lon": -39.1224,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Campo Largo",
+  "nome": "Infectologia",
+  "selo": "doses",
+  "endereco": "Rua Joanin Stroparo, 114",
+  "bairro": "Centro",
+  "telefone": "(41) 3291-5272",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "9827870",
+  "lat": -25.4685,
+  "lon": -49.5245,
+  "exato": true,
+  "base": true
+}

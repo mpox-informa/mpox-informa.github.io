@@ -1,0 +1,19 @@
+{
+  "uf": "MA",
+  "nome": "Maranhão",
+  "em": "no",
+  "populacao": 7024557,
+  "ministerio": 80,
+  "secretaria": null,
+  "vacina": {
+    "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu 500 frascos em dezembro. Ainda não encontramos a lista de serviços por cidade.",
+    "locais": [],
+    "data": "2026-12-19",
+    "fonte": "Ministério da Saúde",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/maranhao/2026/dezembro/mpox-ministerio-da-saude-entrega-500-frascos-da-vacina-contra-a-mpox-ao-maranhao",
+    "nivel": "geral"
+  },
+  "teste": null,
+  "site": "https://www.saude.ma.gov.br/",
+  "link": null
+}

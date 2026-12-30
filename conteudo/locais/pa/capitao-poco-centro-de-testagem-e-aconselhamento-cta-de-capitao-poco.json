@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Capitão Poço",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Capitão Poço",
+  "selo": "referencia",
+  "endereco": "Avenida João Moura da Costa",
+  "bairro": "Coutilandia",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2024",
+  "cnes": "9274006",
+  "lat": -1.7451,
+  "lon": -47.0649,
+  "exato": true,
+  "base": true
+}

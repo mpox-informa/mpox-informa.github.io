@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Beruri",
+  "nome": "CTA Beruri - Unidade Básica José Belarmino",
+  "selo": "referencia",
+  "endereco": "Av. Vicente Gomes, s/nº - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -3.8987,
+  "lon": -61.3616,
+  "exato": false,
+  "base": true
+}

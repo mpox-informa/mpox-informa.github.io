@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Bezerros",
+  "nome": "CTA Bezerros",
+  "selo": "referencia",
+  "endereco": "Av Otávio Pessoa Souto Maior",
+  "bairro": "Bairro do Cruzeiro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2025",
+  "cnes": "4960378",
+  "lat": -8.2354,
+  "lon": -35.7545,
+  "exato": true,
+  "base": true
+}

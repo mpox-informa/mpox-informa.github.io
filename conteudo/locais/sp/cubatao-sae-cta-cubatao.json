@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cubatão",
+  "nome": "SAE/CTA Cubatão",
+  "selo": "referencia",
+  "endereco": "Rua Dom Pedro I, 104",
+  "bairro": "Vila Nova",
+  "telefone": "(13) 3362-6917",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "8000298",
+  "lat": -23.8922,
+  "lon": -46.4226,
+  "exato": true,
+  "base": true
+}

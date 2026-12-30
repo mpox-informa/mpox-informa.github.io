@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Taboão da Serra",
+  "nome": "SAE/CTA Taboão da Serra",
+  "selo": "referencia",
+  "endereco": "Rua Pedro Borba, 259",
+  "bairro": "Jardim Maria Rosa",
+  "telefone": "(11) 4135-3556",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "5347386",
+  "lat": -23.6129,
+  "lon": -46.7623,
+  "exato": true,
+  "base": true
+}

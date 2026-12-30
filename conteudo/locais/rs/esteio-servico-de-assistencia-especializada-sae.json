@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Esteio",
+  "nome": "Serviço de Assistência Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Travessa Mário Cutruneo, 45",
+  "bairro": "Vila Olimpica",
+  "telefone": "(51) 3110-0068",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7713126",
+  "lat": -29.8596,
+  "lon": -51.1516,
+  "exato": true,
+  "base": true
+}

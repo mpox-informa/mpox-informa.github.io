@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Canaã dos Carajás",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Canaã",
+  "selo": "referencia",
+  "endereco": "Rua Constancia Lino",
+  "bairro": "Novo Horizonte 2",
+  "telefone": "(94) 3358-1671",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "7511787",
+  "lat": -6.5458,
+  "lon": -49.8498,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Ilha Amarela",
+  "selo": "exame",
+  "endereco": "Rua Boa Esperança",
+  "bairro": "Ilha Amarela",
+  "telefone": "",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0006963",
+  "lat": -12.9383,
+  "lon": -38.4854,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Franco da Rocha",
+  "nome": "SAE/CTA Franco da Rocha",
+  "selo": "referencia",
+  "endereco": "Rua Joaquim Nunes Pereira",
+  "bairro": "Centro",
+  "telefone": "(11) 4800-1935",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "5733979",
+  "lat": -23.322,
+  "lon": -46.727,
+  "exato": true,
+  "base": true
+}

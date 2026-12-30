@@ -1,0 +1,27 @@
+{
+  "uf": "CE",
+  "nome": "Ceará",
+  "em": "no",
+  "populacao": 9302211,
+  "ministerio": 503,
+  "secretaria": null,
+  "vacina": {
+    "texto": "Em Fortaleza, a vigilância chama diretamente quem teve contato com um caso e informa local e data. A partir de janeiro, a prefeitura prevê incluir pessoas vivendo com HIV ou aids, usuários de PrEP e técnicos de laboratório, no serviço onde já são acompanhados. Os postos não aplicam, mas cadastram interessados para doses que sobrarem.",
+    "locais": [],
+    "data": "2026-12-23",
+    "fonte": "O POVO, citando a Secretaria Municipal da Saúde",
+    "url": "https://mais.opovo.com.br/jornal/cidades/2026/12/23/vacina-contra-mpox-em-fortaleza-sera-ampliada-para-pessoas-com-hiv-e-usuarios-de-prep-em-janeiro.html",
+    "nivel": "imprensa"
+  },
+  "teste": {
+    "texto": "Em Fortaleza, a prefeitura orienta procurar qualquer posto de saúde ou UPA.",
+    "fonte": "Prefeitura de Fortaleza",
+    "url": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-neste-sabado-e-domingo-12-e-13-12-com-testagem-para-mpox-vacinacao-e-entrega-de-medicamentos",
+    "data": "2026-12-12"
+  },
+  "site": "https://www.saude.ce.gov.br/",
+  "link": {
+    "texto": "Painel IntegraSUS",
+    "url": "https://integrasus.saude.ce.gov.br/#/indicadores/indicadores-vigilancia-saude/situacao-epidemiologica/monkeypox"
+  }
+}

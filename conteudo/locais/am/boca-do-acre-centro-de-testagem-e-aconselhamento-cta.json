@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Boca do Acre",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Avenida Bl 11, 430",
+  "bairro": "Platô do Piquiá",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "2928388",
+  "lat": -8.7716,
+  "lon": -67.3261,
+  "exato": true,
+  "base": true
+}

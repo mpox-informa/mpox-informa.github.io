@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Rolim de Moura",
+  "nome": "Serviço de Assistência Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Tocantins, 3990",
+  "bairro": "Planato",
+  "telefone": "(69) 3442-1043",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "2960427",
+  "lat": -11.7162,
+  "lon": -61.783,
+  "exato": true,
+  "base": true
+}

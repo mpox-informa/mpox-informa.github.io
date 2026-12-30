@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Santarém Novo",
+  "nome": "Centro de Testagem e Aconselhamento de Santarém Novo",
+  "selo": "referencia",
+  "endereco": "Av Francisco Martins de Oliveira",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "7714408",
+  "lat": -0.9292,
+  "lon": -47.398,
+  "exato": true,
+  "base": true
+}

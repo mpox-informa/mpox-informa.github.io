@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Três Pontas",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Doze de Outubro, 150",
+  "bairro": "Centro",
+  "telefone": "(35) 3265-4615",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "5294592",
+  "lat": -21.365,
+  "lon": -45.5099,
+  "exato": true,
+  "base": true
+}

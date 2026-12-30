@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Torres",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Alexandrino de Alencar",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2024",
+  "cnes": "0257834",
+  "lat": -29.3352,
+  "lon": -49.7244,
+  "exato": true,
+  "base": true
+}

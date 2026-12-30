@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Ipiranga José Francisco de Araújo Ipiranga",
+  "selo": "vacina",
+  "endereco": "Rua Gonçalves Ledo, 606",
+  "bairro": "Ipiranga",
+  "telefone": "(11) 5237-8862",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2752131",
+  "lat": -23.597,
+  "lon": -46.6016,
+  "exato": true,
+  "base": true
+}

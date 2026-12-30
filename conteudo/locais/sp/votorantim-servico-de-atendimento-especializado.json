@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Votorantim",
+  "nome": "Serviço de Atendimento Especializado",
+  "selo": "referencia",
+  "endereco": "Rua João Walter, 111",
+  "bairro": "Centro",
+  "telefone": "(15) 3343-2740",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "3541657",
+  "lat": -23.542,
+  "lon": -47.4497,
+  "exato": true,
+  "base": true
+}

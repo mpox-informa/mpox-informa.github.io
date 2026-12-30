@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Pesqueira",
+  "nome": "CTA Centro de Testagem e Aconsenhamento",
+  "selo": "referencia",
+  "endereco": "Rua Zeferino Galvão",
+  "bairro": "Centro",
+  "telefone": "(87) 3835-8726",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7980299",
+  "lat": -8.3588,
+  "lon": -36.6998,
+  "exato": true,
+  "base": true
+}

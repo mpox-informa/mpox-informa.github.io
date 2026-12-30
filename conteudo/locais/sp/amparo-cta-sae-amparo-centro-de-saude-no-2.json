@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Amparo",
+  "nome": "CTA/SAE - Amparo - Centro de Saúde nº 2",
+  "selo": "referencia",
+  "endereco": "Av. Dr. Carlos Burgos., s/n, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.7088,
+  "lon": -46.772,
+  "exato": false,
+  "base": true
+}

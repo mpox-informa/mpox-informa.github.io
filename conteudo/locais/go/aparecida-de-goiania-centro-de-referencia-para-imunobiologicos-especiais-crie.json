@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Aparecida de Goiânia",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "referencia",
+  "endereco": "Av das Bandeiras",
+  "bairro": "Vila Brasília",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "0127329",
+  "lat": -16.737,
+  "lon": -49.2605,
+  "exato": true,
+  "base": true
+}

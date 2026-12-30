@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Belém",
+  "nome": "UBS do Jurunas (Postão)",
+  "selo": "exame",
+  "endereco": "Av Fernando Guilhon",
+  "bairro": "Jurunas",
+  "telefone": "(91) 3272-4881",
+  "nota": "Coleta o exame depois do encaminhamento de uma unidade municipal. Atende das 8h às 17h.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "2694808",
+  "lat": -1.4729,
+  "lon": -48.4919,
+  "exato": true,
+  "base": true
+}

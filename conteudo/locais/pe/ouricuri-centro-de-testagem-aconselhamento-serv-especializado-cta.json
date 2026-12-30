@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Ouricuri",
+  "nome": "Centro de Testagem Aconselhamento Serv Especializado CTA",
+  "selo": "referencia",
+  "endereco": "Rua Tereza Rejane G Coriolano, 83",
+  "bairro": "Santo Antônio",
+  "telefone": "(87) 99158-4214",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "5359252",
+  "lat": -7.8882,
+  "lon": -40.08,
+  "exato": true,
+  "base": true
+}

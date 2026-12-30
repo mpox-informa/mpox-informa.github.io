@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Jabaquara",
+  "selo": "vacina",
+  "endereco": "Rua dos Comerciários, 236",
+  "bairro": "Cidade Vargas",
+  "telefone": "(11) 5237-8845",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7079648",
+  "lat": -23.647,
+  "lon": -46.638,
+  "exato": true,
+  "base": true
+}

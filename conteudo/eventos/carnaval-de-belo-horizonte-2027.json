@@ -1,0 +1,14 @@
+{
+  "situacao": "publicado",
+  "nome": "Carnaval de Belo Horizonte",
+  "onde": "Belo Horizonte",
+  "ini": "2027-01-23",
+  "fim": "2027-02-14",
+  "ufs": [
+    "MG"
+  ],
+  "nota": "",
+  "fonte": "imprensa, com dados da prefeitura",
+  "url": "https://voyagevoyage.com.br/carnaval/",
+  "base": true
+}

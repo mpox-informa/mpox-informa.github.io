@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Santos Dumont",
+  "nome": "IST Ambulatório Médico Municipal SAE CTA",
+  "selo": "referencia",
+  "endereco": "Rua Afonso Pena, 238",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2024",
+  "cnes": "0875406",
+  "lat": -21.4688,
+  "lon": -43.5493,
+  "exato": true,
+  "base": true
+}

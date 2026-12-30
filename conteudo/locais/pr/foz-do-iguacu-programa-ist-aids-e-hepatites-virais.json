@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Foz do Iguaçu",
+  "nome": "Programa IST AIDS e Hepatites Virais",
+  "selo": "doses",
+  "endereco": "Avenida Juscelino Kubitscheck, 2826",
+  "bairro": "Centro",
+  "telefone": "(45) 3308-2188",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "0075477",
+  "lat": -25.5194,
+  "lon": -54.5852,
+  "exato": true,
+  "base": true
+}

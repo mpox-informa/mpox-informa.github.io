@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS Pirituba",
+  "selo": "referencia",
+  "endereco": "Avenida Doutor Felipe Pinel, 12",
+  "bairro": "Pirituba",
+  "telefone": "(11) 5237-6395",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2752050",
+  "lat": -23.4557,
+  "lon": -46.7408,
+  "exato": true,
+  "base": true
+}

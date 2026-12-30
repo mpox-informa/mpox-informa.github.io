@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "nome": "Universidade Federal da Bahia (UFBA)",
+  "logo": "img/marcas/ufba.webp",
+  "papel": "Realização",
+  "url": "https://www.ufba.br/",
+  "quem_somos": true,
+  "pesquisa": true,
+  "ordem": 1
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CRIE do Instituto de Infectologia Emílio Ribas",
+  "selo": "vacina",
+  "endereco": "Dr Arnaldo, 165",
+  "bairro": "Sumaré",
+  "telefone": "",
+  "nota": "Aplica conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2028840",
+  "lat": -23.5558,
+  "lon": -46.6672,
+  "exato": true,
+  "base": true
+}

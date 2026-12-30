@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Vargem Grande Paulista",
+  "nome": "SAE Vargem Grande Paulista",
+  "selo": "referencia",
+  "endereco": "Rua Nazaré, 109",
+  "bairro": "Centro",
+  "telefone": "(11) 4158-2104",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "8195420",
+  "lat": -23.6151,
+  "lon": -47.0206,
+  "exato": true,
+  "base": true
+}

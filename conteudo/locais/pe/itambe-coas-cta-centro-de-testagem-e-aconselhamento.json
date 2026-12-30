@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Itambé",
+  "nome": "COAS CTA Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Bordada",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6348602",
+  "lat": -7.4043,
+  "lon": -35.1209,
+  "exato": true,
+  "base": true
+}

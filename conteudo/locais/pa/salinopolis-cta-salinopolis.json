@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Salinópolis",
+  "nome": "CTA Salinópolis",
+  "selo": "referencia",
+  "endereco": "Rua Vidal de Negreiros, 229",
+  "bairro": "São Vicente",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "5527244",
+  "lat": -0.6261,
+  "lon": -47.3565,
+  "exato": true,
+  "base": true
+}

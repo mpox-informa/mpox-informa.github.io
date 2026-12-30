@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio de Janeiro",
+  "nome": "Super Centro Carioca de Vacinação, Zona Oeste",
+  "selo": "vacina",
+  "endereco": "ParkShopping Campo Grande",
+  "bairro": "Campo Grande",
+  "telefone": "",
+  "nota": "Informação de novembro. A oferta depende do estoque: confirme antes de ir.",
+  "fonte": "Secretaria de saúde",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "",
+  "lat": -22.879,
+  "lon": -43.555,
+  "exato": true,
+  "base": true
+}

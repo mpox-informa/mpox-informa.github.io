@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AL",
+  "cidade": "Campo Alegre",
+  "nome": "CTA de Campo Alegre",
+  "selo": "referencia",
+  "endereco": "AL 220, 36",
+  "bairro": "Cruzeiro",
+  "telefone": "(82) 3275-1183",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "4814681",
+  "lat": -9.7789,
+  "lon": -36.3529,
+  "exato": true,
+  "base": true
+}

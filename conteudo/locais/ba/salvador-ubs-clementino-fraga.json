@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UBS Clementino Fraga",
+  "selo": "exame",
+  "endereco": "Av Centenário 1 Andar",
+  "bairro": "Centenário",
+  "telefone": "(71) 3202-1524",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7222122",
+  "lat": -13.0149,
+  "lon": -38.4881,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Tupã",
+  "nome": "Ambulatório de DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Nhambiquaras, 432",
+  "bairro": "Centro",
+  "telefone": "(14) 3491-5640",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2023",
+  "cnes": "3136388",
+  "lat": -21.937,
+  "lon": -50.5196,
+  "exato": true,
+  "base": true
+}

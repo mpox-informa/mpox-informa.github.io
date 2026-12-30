@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Volta Redonda",
+  "nome": "Cmi Centro Municipal de Infectologia Dr Luiz Gonzaga",
+  "selo": "referencia",
+  "endereco": "Dioneia Faria, 329",
+  "bairro": "Aterrado",
+  "telefone": "(24) 3339-2061",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0024600",
+  "lat": -22.5035,
+  "lon": -44.0926,
+  "exato": true,
+  "base": true
+}

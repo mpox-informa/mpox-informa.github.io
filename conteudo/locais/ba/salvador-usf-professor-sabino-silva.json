@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Professor Sabino Silva",
+  "selo": "exame",
+  "endereco": "Rua Reinaldo de Matos",
+  "bairro": "Nordeste Amaralina",
+  "telefone": "(71) 3202-0767",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "0004014",
+  "lat": -13.0095,
+  "lon": -38.4722,
+  "exato": true,
+  "base": true
+}

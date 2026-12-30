@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "São Lourenço da Mata",
+  "nome": "Serviço de Assistência Especializado em DST HIV AIDS SAE",
+  "selo": "referencia",
+  "endereco": "Rua Goianá, 49",
+  "bairro": "Pixete",
+  "telefone": "(81) 92000-5635",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7157428",
+  "lat": -7.9958,
+  "lon": -35.0413,
+  "exato": true,
+  "base": true
+}

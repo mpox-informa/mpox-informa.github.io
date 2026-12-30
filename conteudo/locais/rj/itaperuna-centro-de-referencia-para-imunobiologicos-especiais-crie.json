@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Itaperuna",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "referencia",
+  "endereco": "Rua Sátiro Garibaldi, 171",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "7513925",
+  "lat": -21.2026,
+  "lon": -41.89,
+  "exato": true,
+  "base": true
+}

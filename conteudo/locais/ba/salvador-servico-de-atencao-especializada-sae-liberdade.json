@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "Serviço de Atenção Especializada SAE Liberdade",
+  "selo": "doses",
+  "endereco": "Rua Domingos Requião ao Lado do 3 Centro",
+  "bairro": "Liberdade",
+  "telefone": "(71) 3021-7300",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "6929729",
+  "lat": -13.0148,
+  "lon": -38.488,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itapeva",
+  "nome": "SAE Serviço de Assistência Especializada M I Itapeva",
+  "selo": "referencia",
+  "endereco": "Praça Espiridiao Lúcio Martins, 144",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "6644813",
+  "lat": -23.9835,
+  "lon": -48.8776,
+  "exato": true,
+  "base": true
+}

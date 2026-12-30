@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Santa Maria",
+  "nome": "Hospital Universitário de Santa Maria",
+  "selo": "referencia",
+  "endereco": "Av. Roraima, 22, Bairro Camobi",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.6868,
+  "lon": -53.8149,
+  "exato": false,
+  "base": true
+}

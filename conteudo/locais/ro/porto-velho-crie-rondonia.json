@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "nome": "CRIE Rondônia",
+  "selo": "referencia",
+  "endereco": "Avenida Jorge Teixeira, 3766",
+  "bairro": "Industrial",
+  "telefone": "(69) 3216-5452",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2022",
+  "cnes": "7289677",
+  "lat": -8.7537,
+  "lon": -63.8872,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Jacobina",
+  "nome": "SAE/CTA Jacobina BA",
+  "selo": "referencia",
+  "endereco": "Rua Edgar Pereira",
+  "bairro": "Centro",
+  "telefone": "(74) 3621-2884",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "7605374",
+  "lat": -11.1812,
+  "lon": -40.5117,
+  "exato": false,
+  "base": true
+}

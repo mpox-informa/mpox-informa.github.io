@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h Paripe",
+  "selo": "exame",
+  "endereco": "Av São Luís Antiga Estrada de São Tomé de Paripe",
+  "bairro": "Paripe",
+  "telefone": "(71) 99700-4240",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9019308",
+  "lat": -12.8328,
+  "lon": -38.4653,
+  "exato": true,
+  "base": true
+}

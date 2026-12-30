@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Cidade Dutra",
+  "selo": "vacina",
+  "endereco": "Rua Cristina Vasconcelos Ceccato, 109",
+  "bairro": "Cidade Dutra",
+  "telefone": "(11) 5237-7515",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4049802",
+  "lat": -23.7101,
+  "lon": -46.7047,
+  "exato": true,
+  "base": true
+}

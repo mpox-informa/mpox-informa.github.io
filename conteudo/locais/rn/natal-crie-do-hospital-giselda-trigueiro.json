@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "Natal",
+  "nome": "CRIE do Hospital Giselda Trigueiro",
+  "selo": "vacina",
+  "endereco": "Rua Cônego Monte, 110",
+  "bairro": "Quintas",
+  "telefone": "",
+  "nota": "O estado previu a retomada para 23/12. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "0423734",
+  "lat": -5.4654,
+  "lon": -35.128,
+  "exato": true,
+  "base": true
+}

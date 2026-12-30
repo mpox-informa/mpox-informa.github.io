@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itapecerica da Serra",
+  "nome": "SAE/CTA Itapecerica da Serra",
+  "selo": "referencia",
+  "endereco": "Avenida Quinze de Novembro, 926",
+  "bairro": "Jardim Tereza Maria",
+  "telefone": "(11) 97492-9917",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "4161815",
+  "lat": -23.7006,
+  "lon": -46.8513,
+  "exato": true,
+  "base": true
+}

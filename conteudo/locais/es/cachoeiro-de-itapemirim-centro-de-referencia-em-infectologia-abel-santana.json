@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Cachoeiro de Itapemirim",
+  "nome": "Centro de Referência em Infectologia Abel Santana",
+  "selo": "referencia",
+  "endereco": "Av Francisco Lacerda de Aguiar, 26",
+  "bairro": "Gilberto Machado",
+  "telefone": "(28) 3155-5387",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "2547708",
+  "lat": -20.8518,
+  "lon": -41.1151,
+  "exato": true,
+  "base": true
+}

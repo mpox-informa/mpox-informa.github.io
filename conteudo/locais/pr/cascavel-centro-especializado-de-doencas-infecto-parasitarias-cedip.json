@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Cascavel",
+  "nome": "Centro Especializado de Doenças Infecto Parasitárias (CEDIP)",
+  "selo": "referencia",
+  "endereco": "Rua Cuiaba 2340 - esquina com Carlos de Carvalho",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -24.9573,
+  "lon": -53.459,
+  "exato": false,
+  "base": true
+}

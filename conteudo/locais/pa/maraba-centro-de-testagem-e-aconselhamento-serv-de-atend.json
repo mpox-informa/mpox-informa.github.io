@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Marabá",
+  "nome": "Centro de Testagem e Aconselhamento Serv de Atend",
+  "selo": "referencia",
+  "endereco": "Fl 23",
+  "bairro": "Nova Marabá",
+  "telefone": "(94) 94321-2195",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "2614782",
+  "lat": -5.3339,
+  "lon": -49.1082,
+  "exato": true,
+  "base": true
+}

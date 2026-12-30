@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "TO",
+  "cidade": "Paraíso do Tocantins",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "doses",
+  "endereco": "Rua para Esquina com Rua Araguaia",
+  "bairro": "Oeste",
+  "telefone": "(63) 3602-5056",
+  "nota": "O estado aplica a vacina no SAE desta cidade. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "0073067",
+  "lat": -10.1716,
+  "lon": -48.8866,
+  "exato": true,
+  "base": true
+}

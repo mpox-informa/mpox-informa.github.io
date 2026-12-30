@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Sinop",
+  "nome": "Centro Intermediario de Imunobiológicos Especiais Ciie",
+  "selo": "referencia",
+  "endereco": "Avenida das Figueiras, 1503",
+  "bairro": "Setor Comercial",
+  "telefone": "(66) 3520-7225",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "8385041",
+  "lat": -11.8526,
+  "lon": -55.5081,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SE",
+  "cidade": "Propriá",
+  "nome": "CTA - Propriá Centro de Saúde Dr. Ciro Tavares",
+  "selo": "referencia",
+  "endereco": "Pç. Rodrigues Dória, 68",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -10.2138,
+  "lon": -36.8442,
+  "exato": false,
+  "base": true
+}

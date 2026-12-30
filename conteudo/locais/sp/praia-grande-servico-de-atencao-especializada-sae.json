@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Praia Grande",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Cidade de Santos, 89",
+  "bairro": "Boqueirão",
+  "telefone": "(13) 3496-5240",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "4049365",
+  "lat": -24.0024,
+  "lon": -46.4135,
+  "exato": true,
+  "base": true
+}

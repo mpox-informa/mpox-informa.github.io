@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "São Gonçalo",
+  "nome": "Centro de Testagem e Acolhimento Goncalense",
+  "selo": "referencia",
+  "endereco": "Rua Francisco Portela, 2421",
+  "bairro": "Parada 40",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "0250309",
+  "lat": -22.8287,
+  "lon": -43.0641,
+  "exato": true,
+  "base": true
+}

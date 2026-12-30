@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Laranjal Paulista",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Murilo de Freitas, 136",
+  "bairro": "São José",
+  "telefone": "(15) 3283-8332",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "5040671",
+  "lat": -23.054,
+  "lon": -47.8338,
+  "exato": true,
+  "base": true
+}

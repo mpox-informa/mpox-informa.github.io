@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Castanhal",
+  "nome": "CADIST Centro de Atend a Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Alameda Manoel Porpino",
+  "bairro": "Cristo",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "5493463",
+  "lat": -1.2953,
+  "lon": -47.9429,
+  "exato": true,
+  "base": true
+}

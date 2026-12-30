@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "PA Edson Teixeira",
+  "selo": "exame",
+  "endereco": "Pernambués",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "Secretaria da Saúde de Salvador",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "",
+  "lat": -12.971,
+  "lon": -38.459,
+  "exato": true,
+  "base": true
+}

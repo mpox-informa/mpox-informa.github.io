@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Saquarema",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Fábio Lúcio dos Santos",
+  "bairro": "Verde Vale",
+  "telefone": "(22) 2653-7610",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "7783701",
+  "lat": -22.898,
+  "lon": -42.4789,
+  "exato": true,
+  "base": true
+}

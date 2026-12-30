@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CRT DST/Aids",
+  "selo": "vacina",
+  "endereco": "Rua Santa Cruz, 81",
+  "bairro": "Vila Mariana",
+  "telefone": "(11) 5087-9911",
+  "nota": "Aplica conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2077957",
+  "lat": -23.5966,
+  "lon": -46.6358,
+  "exato": true,
+  "base": true
+}

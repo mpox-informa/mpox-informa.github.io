@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "nome": "Centro de Referência em DST/AIDS",
+  "selo": "referencia",
+  "endereco": "RUA BAHIA s/n, Siqueira Campos",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -10.9091,
+  "lon": -37.0677,
+  "exato": false,
+  "base": true
+}

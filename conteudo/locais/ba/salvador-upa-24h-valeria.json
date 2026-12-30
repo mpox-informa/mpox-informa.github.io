@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h Valéria",
+  "selo": "exame",
+  "endereco": "Rua do Lavrador",
+  "bairro": "Valéria",
+  "telefone": "(71) 3273-4695",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "7476469",
+  "lat": -12.866,
+  "lon": -38.4385,
+  "exato": true,
+  "base": true
+}

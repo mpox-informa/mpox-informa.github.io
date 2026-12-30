@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Jacareacanga",
+  "nome": "Centro de Testagem Anonima CTA",
+  "selo": "referencia",
+  "endereco": "Travessa Santos Dumont",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2024",
+  "cnes": "9013881",
+  "lat": -6.2233,
+  "lon": -57.7578,
+  "exato": true,
+  "base": true
+}

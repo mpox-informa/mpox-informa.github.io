@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Ipatinga",
+  "nome": "Centro de Controle de Doenças Infectoparasitaria",
+  "selo": "referencia",
+  "endereco": "Avenida Monteiro Lobato, 826 - Cidade Nobre",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -19.4703,
+  "lon": -42.5476,
+  "exato": false,
+  "base": true
+}

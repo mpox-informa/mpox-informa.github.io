@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio Bonito",
+  "nome": "Hospital Municipal Manoel e Loyola Júnior",
+  "selo": "referencia",
+  "endereco": "RUA MARTINS ALMEIDA 222, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.7181,
+  "lon": -42.6276,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Barcarena",
+  "nome": "SAE/CTA Centro de Referência Municipal",
+  "selo": "referencia",
+  "endereco": "Av Magalhães Barata, 2000",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "3489086",
+  "lat": -1.5104,
+  "lon": -48.6172,
+  "exato": true,
+  "base": true
+}

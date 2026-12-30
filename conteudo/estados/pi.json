@@ -1,0 +1,25 @@
+{
+  "uf": "PI",
+  "nome": "Piauí",
+  "em": "no",
+  "populacao": 3392617,
+  "ministerio": 38,
+  "secretaria": {
+    "casos": 42,
+    "data": "2026-12-28",
+    "fonte": "ConectaPiauí, citando a Sesapi",
+    "url": "https://conectapiaui.com.br/noticia/saude/piaui-registra-42-casos-confirmados-de-mpox-em-2026-aponta-sesapi-24619.html",
+    "oficial": false
+  },
+  "vacina": {
+    "texto": "Em Teresina, a vacina é aplicada no CRIE do Hospital Infantil Lucídio Portella. A partir de 4/1/2027, também nos Centros de Testagem e Aconselhamento (CTA). Nas outras cidades, é preciso solicitar pela rede do município.",
+    "locais": [],
+    "data": "2026-12-29",
+    "fonte": "Portal O Dia",
+    "url": "https://portalodia.com/noticias/saude/piaui-recebe-mais-400-doses-da-vacina-contra-mpox-veja-quem-pode-se-imunizar-600005490.html",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://portal.pi.gov.br/sesapi/",
+  "link": null
+}

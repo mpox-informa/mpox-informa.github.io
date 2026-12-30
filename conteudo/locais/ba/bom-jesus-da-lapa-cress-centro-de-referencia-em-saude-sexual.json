@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Bom Jesus da Lapa",
+  "nome": "CRESS, Centro de Referência em Saúde Sexual",
+  "selo": "doses",
+  "endereco": "Rua Oriente Médio 2",
+  "bairro": "Nossa Sra da Soledad",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7387350",
+  "lat": -13.2539,
+  "lon": -43.4171,
+  "exato": true,
+  "base": true
+}

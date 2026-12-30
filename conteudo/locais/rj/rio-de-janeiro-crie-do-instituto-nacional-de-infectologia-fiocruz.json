@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio de Janeiro",
+  "nome": "CRIE do Instituto Nacional de Infectologia, Fiocruz",
+  "selo": "vacina",
+  "endereco": "Avenida Brasil, 4365",
+  "bairro": "Manguinhos",
+  "telefone": "(21) 3865-9124",
+  "nota": "Informação de novembro. A oferta depende do estoque: confirme antes de ir.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7388470",
+  "lat": -22.8769,
+  "lon": -43.242,
+  "exato": true,
+  "base": true
+}

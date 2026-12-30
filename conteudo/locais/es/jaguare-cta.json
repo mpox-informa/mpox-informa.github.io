@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Jaguaré",
+  "nome": "CTA",
+  "selo": "referencia",
+  "endereco": "09 de Agosto, 2326",
+  "bairro": "Centro",
+  "telefone": "(27) 3769-2900",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "8384770",
+  "lat": -18.9116,
+  "lon": -40.078,
+  "exato": true,
+  "base": true
+}

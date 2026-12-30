@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "Mossoró",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "referencia",
+  "endereco": "Rua Professor Antônio Campos, 1",
+  "bairro": "Presidente Costa e S",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "5778093",
+  "lat": -5.1938,
+  "lon": -37.3569,
+  "exato": true,
+  "base": true
+}

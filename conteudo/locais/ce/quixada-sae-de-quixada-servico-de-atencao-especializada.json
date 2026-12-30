@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Quixadá",
+  "nome": "SAE de Quixadá Serviço de Atenção Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Clarindo de Queiroz, 320",
+  "bairro": "Centro",
+  "telefone": "(88) 98145-1374",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "2565870",
+  "lat": -4.969,
+  "lon": -39.0131,
+  "exato": true,
+  "base": true
+}

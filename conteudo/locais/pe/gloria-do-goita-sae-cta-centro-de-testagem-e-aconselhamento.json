@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Glória do Goitá",
+  "nome": "SAE/CTA Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Madre de Deus",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "4031776",
+  "lat": -8.001,
+  "lon": -35.2932,
+  "exato": true,
+  "base": true
+}

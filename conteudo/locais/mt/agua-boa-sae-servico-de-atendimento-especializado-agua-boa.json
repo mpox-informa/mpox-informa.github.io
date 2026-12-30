@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Água Boa",
+  "nome": "SAE Serviço de Atendimento Especializado Água Boa",
+  "selo": "referencia",
+  "endereco": "Avenida Araguaia",
+  "bairro": "Centro",
+  "telefone": "(66) 3468-5511",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "9848762",
+  "lat": -14.0508,
+  "lon": -52.1598,
+  "exato": true,
+  "base": true
+}

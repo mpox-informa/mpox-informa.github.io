@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SE",
+  "cidade": "Aracaju",
+  "nome": "CEMAR Siqueira Campos",
+  "selo": "referencia",
+  "endereco": "Rua Bahia",
+  "bairro": "Siqueira Campos",
+  "telefone": "(79) 3711-0900",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "0002186",
+  "lat": -10.916,
+  "lon": -37.0709,
+  "exato": true,
+  "base": true
+}

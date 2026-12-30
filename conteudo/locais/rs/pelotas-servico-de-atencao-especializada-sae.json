@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Pelotas",
+  "nome": "Serviço de Atenção Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Almirante Guilhobel, 221",
+  "bairro": "Fragata",
+  "telefone": "(53) 3284-4900",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "5085640",
+  "lat": -31.7535,
+  "lon": -52.3656,
+  "exato": true,
+  "base": true
+}

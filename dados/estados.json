@@ -21,11 +21,11 @@
    "nivel": "oficial"
   },
   "teste": null,
-  "site": "https://saude.ac.gov.br/",
   "link": {
    "texto": "Notícia do governo do estado",
    "url": "https://agencia.ac.gov.br/acre-recebe-doses-de-vacina-contra-a-mpox-destinadas-a-pacientes-de-grupos-prioritarios-entenda/"
-  }
+  },
+  "site": "https://saude.ac.gov.br/"
  },
  {
   "uf": "AL",
@@ -49,11 +49,11 @@
    "nivel": "oficial"
   },
   "teste": null,
-  "site": "https://www.saude.al.gov.br/",
   "link": {
    "texto": "Boletins da secretaria",
    "url": "https://www.saude.al.gov.br/boletim-epidemiologico-monkeypox/"
-  }
+  },
+  "site": "https://www.saude.al.gov.br/"
  },
  {
   "uf": "AP",
@@ -70,8 +70,8 @@
   },
   "vacina": null,
   "teste": null,
-  "site": "https://saude.portal.ap.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://saude.portal.ap.gov.br/"
  },
  {
   "uf": "AM",
@@ -95,11 +95,11 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://www.saude.am.gov.br/",
   "link": {
    "texto": "Painel da FVS-RCP",
    "url": "https://www.fvs.am.gov.br/ver_painel/3"
-  }
+  },
+  "site": "https://www.saude.am.gov.br/"
  },
  {
   "uf": "BA",
@@ -124,15 +124,15 @@
   },
   "teste": {
    "texto": "Em Salvador, 26 unidades básicas e 18 de urgência coletam o exame de mpox, e a lista está logo abaixo. No interior, procure a unidade de saúde mais perto.",
+   "data": "2026-12-28",
    "fonte": "Secretaria Municipal da Saúde de Salvador",
-   "url": "https://saude.salvador.ba.gov.br/wp-content/uploads/2026/12/unidades_testagem_mpox_salvador.pdf",
-   "data": "2026-12-28"
+   "url": "https://saude.salvador.ba.gov.br/wp-content/uploads/2026/12/unidades_testagem_mpox_salvador.pdf"
   },
-  "site": "https://www.ba.gov.br/saude/",
   "link": {
    "texto": "Página da secretaria municipal de Salvador",
    "url": "https://saude.salvador.ba.gov.br/sms-reforca-acoes-de-vigilancia-e-testagem-contra-mpox-municipio-recebeu-13-frascos-do-imunizante-encaminhados-pelo-ministerio-da-saude/"
-  }
+  },
+  "site": "https://www.ba.gov.br/saude/"
  },
  {
   "uf": "CE",
@@ -151,15 +151,15 @@
   },
   "teste": {
    "texto": "Em Fortaleza, a prefeitura orienta procurar qualquer posto de saúde ou UPA.",
+   "data": "2026-12-12",
    "fonte": "Prefeitura de Fortaleza",
-   "url": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-neste-sabado-e-domingo-12-e-13-12-com-testagem-para-mpox-vacinacao-e-entrega-de-medicamentos",
-   "data": "2026-12-12"
+   "url": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-neste-sabado-e-domingo-12-e-13-12-com-testagem-para-mpox-vacinacao-e-entrega-de-medicamentos"
   },
-  "site": "https://www.saude.ce.gov.br/",
   "link": {
    "texto": "Painel IntegraSUS",
    "url": "https://integrasus.saude.ce.gov.br/#/indicadores/indicadores-vigilancia-saude/situacao-epidemiologica/monkeypox"
-  }
+  },
+  "site": "https://www.saude.ce.gov.br/"
  },
  {
   "uf": "DF",
@@ -183,11 +183,11 @@
    "nivel": "oficial"
   },
   "teste": null,
-  "site": "https://www.saude.df.gov.br/",
   "link": {
    "texto": "Vacinação contra mpox no DF",
    "url": "https://www.saude.df.gov.br/vacinacao-mpox"
-  }
+  },
+  "site": "https://www.saude.df.gov.br/"
  },
  {
   "uf": "ES",
@@ -211,11 +211,11 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://saude.es.gov.br/",
   "link": {
    "texto": "Boletins da secretaria",
    "url": "https://saude.es.gov.br/Mpox"
-  }
+  },
+  "site": "https://saude.es.gov.br/"
  },
  {
   "uf": "GO",
@@ -239,8 +239,8 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://goias.gov.br/saude/",
-  "link": null
+  "link": null,
+  "site": "https://goias.gov.br/saude/"
  },
  {
   "uf": "MA",
@@ -258,8 +258,8 @@
    "nivel": "geral"
   },
   "teste": null,
-  "site": "https://www.saude.ma.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://www.saude.ma.gov.br/"
  },
  {
   "uf": "MT",
@@ -276,8 +276,8 @@
   },
   "vacina": null,
   "teste": null,
-  "site": "https://www.saude.mt.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://www.saude.mt.gov.br/"
  },
  {
   "uf": "MS",
@@ -301,8 +301,8 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://www.saude.ms.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://www.saude.ms.gov.br/"
  },
  {
   "uf": "MG",
@@ -326,11 +326,11 @@
    "nivel": "oficial"
   },
   "teste": null,
-  "site": "https://www.saude.mg.gov.br/",
   "link": {
    "texto": "Página de mpox da secretaria",
    "url": "https://www.saude.mg.gov.br/mpox/"
-  }
+  },
+  "site": "https://www.saude.mg.gov.br/"
  },
  {
   "uf": "PA",
@@ -349,12 +349,12 @@
   },
   "teste": {
    "texto": "Em Belém, vá primeiro a qualquer unidade municipal. Se precisar coletar o exame, ela encaminha para o Postão do Jurunas (8h às 17h), a UBS Satélite (8h às 17h) ou a UMS do Telégrafo (8h às 12h, por enquanto).",
+   "data": "2026-12-29",
    "fonte": "G1 Pará, no Jornal Passaporte",
-   "url": "https://www.jornalpassaporte.com.br/2026/12/29/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento/",
-   "data": "2026-12-29"
+   "url": "https://www.jornalpassaporte.com.br/2026/12/29/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento/"
   },
-  "site": "https://www.saude.pa.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://www.saude.pa.gov.br/"
  },
  {
   "uf": "PB",
@@ -378,11 +378,11 @@
    "nivel": "oficial"
   },
   "teste": null,
-  "site": "https://paraiba.pb.gov.br/diretas/saude",
   "link": {
    "texto": "Boletins da secretaria",
    "url": "https://paraiba.pb.gov.br/diretas/saude/consultas/vigilancia-em-saude/boletins-epidemiologicos"
-  }
+  },
+  "site": "https://paraiba.pb.gov.br/diretas/saude"
  },
  {
   "uf": "PR",
@@ -400,11 +400,11 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://www.saude.pr.gov.br/",
   "link": {
    "texto": "Página de mpox da secretaria",
    "url": "https://www.saude.pr.gov.br/Pagina/Mpox"
-  }
+  },
+  "site": "https://www.saude.pr.gov.br/"
  },
  {
   "uf": "PE",
@@ -428,11 +428,11 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://portal.saude.pe.gov.br/",
   "link": {
    "texto": "Notícia da secretaria",
    "url": "https://portal.saude.pe.gov.br/saude-de-pernambuco-reune-profissionais-da-rede-de-urgencia-e-emergencia-para-qualificar-o-atendimento-aos-casos-de-mpox-no-estado/"
-  }
+  },
+  "site": "https://portal.saude.pe.gov.br/"
  },
  {
   "uf": "PI",
@@ -456,8 +456,30 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://portal.pi.gov.br/sesapi/",
-  "link": null
+  "link": null,
+  "site": "https://portal.pi.gov.br/sesapi/"
+ },
+ {
+  "uf": "RJ",
+  "nome": "Rio de Janeiro",
+  "em": "no",
+  "populacao": 17225410,
+  "ministerio": 943,
+  "secretaria": null,
+  "vacina": {
+   "texto": "Em 14/12, só a capital e Niterói vacinavam, para grupos prioritários. O estado recebeu nova remessa em 19/12, então pergunte também na sua cidade. Na capital, a prefeitura informou cinco unidades em novembro. Confirme antes de ir, porque a oferta depende do estoque.",
+   "locais": [],
+   "data": "2026-12-14",
+   "fonte": "A Voz da Serra",
+   "url": "http://avozdaserra.com.br/noticias/mpox-estado-registra-terceira-morte-e-vacinacao-ainda-nao-chegou-ao-interior",
+   "nivel": "imprensa"
+  },
+  "teste": null,
+  "link": {
+   "texto": "Painel da secretaria",
+   "url": "https://cisshiny.saude.rj.gov.br/mpox/"
+  },
+  "site": "https://www.rj.gov.br/saude/"
  },
  {
   "uf": "RN",
@@ -481,8 +503,8 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://www.saude.rn.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://www.saude.rn.gov.br/"
  },
  {
   "uf": "RS",
@@ -506,33 +528,11 @@
    "nivel": "oficial"
   },
   "teste": null,
-  "site": "https://saude.rs.gov.br/",
   "link": {
    "texto": "Página de casos da secretaria",
    "url": "https://saude.rs.gov.br/casos-mpox"
-  }
- },
- {
-  "uf": "RJ",
-  "nome": "Rio de Janeiro",
-  "em": "no",
-  "populacao": 17225410,
-  "ministerio": 943,
-  "secretaria": null,
-  "vacina": {
-   "texto": "Em 14/12, só a capital e Niterói vacinavam, para grupos prioritários. O estado recebeu nova remessa em 19/12, então pergunte também na sua cidade. Na capital, a prefeitura informou cinco unidades em novembro. Confirme antes de ir, porque a oferta depende do estoque.",
-   "locais": [],
-   "data": "2026-12-14",
-   "fonte": "A Voz da Serra",
-   "url": "http://avozdaserra.com.br/noticias/mpox-estado-registra-terceira-morte-e-vacinacao-ainda-nao-chegou-ao-interior",
-   "nivel": "imprensa"
   },
-  "teste": null,
-  "site": "https://www.rj.gov.br/saude/",
-  "link": {
-   "texto": "Painel da secretaria",
-   "url": "https://cisshiny.saude.rj.gov.br/mpox/"
-  }
+  "site": "https://saude.rs.gov.br/"
  },
  {
   "uf": "RO",
@@ -550,8 +550,8 @@
    "nivel": "geral"
   },
   "teste": null,
-  "site": "https://rondonia.ro.gov.br/sesau/",
-  "link": null
+  "link": null,
+  "site": "https://rondonia.ro.gov.br/sesau/"
  },
  {
   "uf": "RR",
@@ -568,11 +568,11 @@
   },
   "vacina": null,
   "teste": null,
-  "site": "https://saude.rr.gov.br/",
   "link": {
    "texto": "Painéis da vigilância",
    "url": "https://vigilancia.saude.rr.gov.br/paineis-de-monitoramento-2026/"
-  }
+  },
+  "site": "https://saude.rr.gov.br/"
  },
  {
   "uf": "SC",
@@ -596,8 +596,8 @@
    "nivel": "geral"
   },
   "teste": null,
-  "site": "https://www.saude.sc.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://www.saude.sc.gov.br/"
  },
  {
   "uf": "SP",
@@ -621,11 +621,11 @@
    "nivel": "oficial"
   },
   "teste": null,
-  "site": "https://www.saude.sp.gov.br/",
   "link": {
    "texto": "Painel do CIEVS",
    "url": "https://cievs.saude.sp.gov.br/mpox/"
-  }
+  },
+  "site": "https://www.saude.sp.gov.br/"
  },
  {
   "uf": "SE",
@@ -643,8 +643,8 @@
    "nivel": "geral"
   },
   "teste": null,
-  "site": "https://saude.se.gov.br/",
-  "link": null
+  "link": null,
+  "site": "https://saude.se.gov.br/"
  },
  {
   "uf": "TO",
@@ -662,7 +662,7 @@
    "nivel": "imprensa"
   },
   "teste": null,
-  "site": "https://www.to.gov.br/saude",
-  "link": null
+  "link": null,
+  "site": "https://www.to.gov.br/saude"
  }
 ]

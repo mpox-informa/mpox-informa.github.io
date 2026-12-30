@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itatiba",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Pompéia, 15",
+  "bairro": "Giardino D Itália C",
+  "telefone": "(11) 4534-0832",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2023",
+  "cnes": "2023725",
+  "lat": -23.017,
+  "lon": -46.8489,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Magé",
+  "nome": "Serv Ico de Infectologia Municipal de Magé Simm",
+  "selo": "referencia",
+  "endereco": "Rua Papa Pio Xii",
+  "bairro": "Figueira",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6284787",
+  "lat": -22.6489,
+  "lon": -43.0325,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Florianópolis",
+  "nome": "Hospital Nereu Ramos",
+  "selo": "referencia",
+  "endereco": "Rui Barbosa, 800",
+  "bairro": "Agronômica",
+  "telefone": "(48) 3665-9401",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2664879",
+  "lat": -27.5741,
+  "lon": -48.5355,
+  "exato": true,
+  "base": true
+}

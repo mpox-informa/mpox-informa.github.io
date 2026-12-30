@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Mussurunga",
+  "selo": "exame",
+  "endereco": "Setor e Caminho 16",
+  "bairro": "Mussurunga",
+  "telefone": "(71) 3611-6411",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7592450",
+  "lat": -13.0148,
+  "lon": -38.4882,
+  "exato": true,
+  "base": true
+}

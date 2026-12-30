@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "Mossoró",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Afonso Pena, 152",
+  "bairro": "Bom Jardim",
+  "telefone": "(84) 3314-5357",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2023",
+  "cnes": "0278475",
+  "lat": -5.1815,
+  "lon": -37.3411,
+  "exato": true,
+  "base": true
+}

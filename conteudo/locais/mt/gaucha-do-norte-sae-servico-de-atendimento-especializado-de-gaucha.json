@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Gaúcha do Norte",
+  "nome": "SAE Serviço de Atendimento Especializado de Gaúcha",
+  "selo": "referencia",
+  "endereco": "Rua Curitiba",
+  "bairro": "Vila Nova",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "4458931",
+  "lat": -13.1786,
+  "lon": -53.2516,
+  "exato": true,
+  "base": true
+}

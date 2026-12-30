@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Canoas",
+  "nome": "SAE Serviço de Assistência Especializada Canoas",
+  "selo": "referencia",
+  "endereco": "Avenida Guilherme Schell, 6184",
+  "bairro": "Centro",
+  "telefone": "(51) 3236-1678",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "5423392",
+  "lat": -29.9143,
+  "lon": -51.1829,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Nova Olinda do Norte",
+  "nome": "CTA Nova Olinda do Norte - UBS Raimundo Rosario Melo",
+  "selo": "referencia",
+  "endereco": "Rua Getúlio Vargas, s/nº - Bairro Nossa Senhora de Fátima",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -3.9004,
+  "lon": -59.094,
+  "exato": false,
+  "base": true
+}

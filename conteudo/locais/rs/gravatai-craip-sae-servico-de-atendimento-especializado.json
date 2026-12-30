@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Gravataí",
+  "nome": "Craip SAE Serviço de Atendimento Especializado",
+  "selo": "referencia",
+  "endereco": "Ernesto Fonseca, 35",
+  "bairro": "Centro",
+  "telefone": "(51) 3600-7780",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2707772",
+  "lat": -29.9638,
+  "lon": -50.9738,
+  "exato": true,
+  "base": true
+}

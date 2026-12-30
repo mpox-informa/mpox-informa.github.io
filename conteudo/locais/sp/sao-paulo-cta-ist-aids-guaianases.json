@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS Guaianases",
+  "selo": "referencia",
+  "endereco": "Rua Otelo Augusto Ribeiro, 582",
+  "bairro": "Guaianases",
+  "telefone": "(11) 5237-8595",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "7047568",
+  "lat": -23.5488,
+  "lon": -46.408,
+  "exato": true,
+  "base": true
+}

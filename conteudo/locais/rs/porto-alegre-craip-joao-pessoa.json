@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Porto Alegre",
+  "nome": "Craip João Pessoa",
+  "selo": "vacina",
+  "endereco": "Av João Pessoa, 1327",
+  "bairro": "Cidade Baixa",
+  "telefone": "",
+  "nota": "Sem livre demanda. Confirme antes de ir.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "8005087",
+  "lat": -30.0426,
+  "lon": -51.2154,
+  "exato": true,
+  "base": true
+}

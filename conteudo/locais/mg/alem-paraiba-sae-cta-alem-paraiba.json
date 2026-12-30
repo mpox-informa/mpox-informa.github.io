@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Além Paraíba",
+  "nome": "SAE/CTA Além Paraíba",
+  "selo": "referencia",
+  "endereco": "Praça Joaquim Dias Moreira, 985",
+  "bairro": "Ilha Gama Cerqueira",
+  "telefone": "(32) 3462-3564",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "3409309",
+  "lat": -21.7995,
+  "lon": -42.704,
+  "exato": true,
+  "base": true
+}

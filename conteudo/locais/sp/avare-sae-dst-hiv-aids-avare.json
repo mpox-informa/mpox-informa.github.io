@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Avaré",
+  "nome": "SAE DST HIV AIDS Avaré",
+  "selo": "referencia",
+  "endereco": "Rua Abraim Dabus, 284",
+  "bairro": "Ipiranga",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "5879795",
+  "lat": -23.1032,
+  "lon": -48.9233,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Sobral",
+  "nome": "Cris II Centro de Referência em Infectologia de Sobral",
+  "selo": "referencia",
+  "endereco": "Rua Oriano Mendes, 250",
+  "bairro": "Centro",
+  "telefone": "(88) 3695-5167",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2424460",
+  "lat": -3.6845,
+  "lon": -40.3494,
+  "exato": true,
+  "base": true
+}

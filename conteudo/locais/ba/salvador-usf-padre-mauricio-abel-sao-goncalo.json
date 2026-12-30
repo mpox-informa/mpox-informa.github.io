@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Padre Maurício Abel São Gonçalo",
+  "selo": "exame",
+  "endereco": "Travessa Santinha",
+  "bairro": "São Gonçalo do Retir",
+  "telefone": "(71) 3202-0807",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9992251",
+  "lat": -12.954,
+  "lon": -38.469,
+  "exato": true,
+  "base": true
+}

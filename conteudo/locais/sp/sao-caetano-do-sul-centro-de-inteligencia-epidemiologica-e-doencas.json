@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Caetano do Sul",
+  "nome": "Centro de Inteligencia Epidemiológica e Doenças",
+  "selo": "referencia",
+  "endereco": "Rua Pernambuco, 98",
+  "bairro": "Centro",
+  "telefone": "(11) 4223-7509",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "6006884",
+  "lat": -23.6087,
+  "lon": -46.5745,
+  "exato": true,
+  "base": true
+}

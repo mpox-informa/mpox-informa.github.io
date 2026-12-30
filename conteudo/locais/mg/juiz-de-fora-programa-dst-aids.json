@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Juiz de Fora",
+  "nome": "Programa DST AIDS",
+  "selo": "referencia",
+  "endereco": "Avenida dos Andradas, 523",
+  "bairro": "Morro da Glória",
+  "telefone": "(32) 3690-7054",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "7004176",
+  "lat": -21.7488,
+  "lon": -43.3567,
+  "exato": true,
+  "base": true
+}

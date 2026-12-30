@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Vitória da Conquista",
+  "nome": "CAAV, Centro de Atenção e Apoio à Vida Dr. David Capistrano Filho",
+  "selo": "doses",
+  "endereco": "Praça João Gonçalves",
+  "bairro": "Centro",
+  "telefone": "(77) 3429-7250",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2486458",
+  "lat": -14.8492,
+  "lon": -40.8364,
+  "exato": true,
+  "base": true
+}

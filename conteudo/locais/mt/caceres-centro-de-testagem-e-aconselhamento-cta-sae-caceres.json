@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Cáceres",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) SAE Cáceres",
+  "selo": "referencia",
+  "endereco": "Rua Leopoldo Ambrosio Filho",
+  "bairro": "Dner",
+  "telefone": "(65) 3223-8238",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "3037886",
+  "lat": -16.0798,
+  "lon": -57.6661,
+  "exato": true,
+  "base": true
+}

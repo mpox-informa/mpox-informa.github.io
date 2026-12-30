@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Sorriso",
+  "nome": "SAE Serviço de Assistência Especializada em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Avenida dos Imigrantes, 2495",
+  "bairro": "Centro Norte",
+  "telefone": "(66) 3545-8011",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "3560899",
+  "lat": -12.5403,
+  "lon": -55.7239,
+  "exato": true,
+  "base": true
+}

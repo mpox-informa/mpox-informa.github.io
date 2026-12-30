@@ -1,0 +1,28 @@
+{
+  "uf": "PE",
+  "nome": "Pernambuco",
+  "em": "em",
+  "populacao": 9583176,
+  "ministerio": 67,
+  "secretaria": {
+    "casos": 54,
+    "data": "2026-12-22",
+    "fonte": "Secretaria de Saúde de Pernambuco",
+    "url": "https://portal.saude.pe.gov.br/saude-de-pernambuco-reune-profissionais-da-rede-de-urgencia-e-emergencia-para-qualificar-o-atendimento-aos-casos-de-mpox-no-estado/",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "O estado recebeu 250 doses em novembro e mais 180 em 29/12, para grupos prioritários. Quem se encaixa deve falar com o serviço onde já é acompanhado. Caruaru, Gravatá e Vitória de Santo Antão estão entre as cidades que receberam. O programa estadual de imunização informa pelo telefone (81) 3184-4000.",
+    "locais": [],
+    "data": "2026-12-30",
+    "fonte": "Portal de Prefeitura, citando a SES-PE",
+    "url": "https://portaldeprefeitura.com.br/pernambuco/2026/12/30/pernambuco-recebe-180-doses-de-vacina-contra-mpox-estado-confirma-62-casos-da-doenca.html",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://portal.saude.pe.gov.br/",
+  "link": {
+    "texto": "Notícia da secretaria",
+    "url": "https://portal.saude.pe.gov.br/saude-de-pernambuco-reune-profissionais-da-rede-de-urgencia-e-emergencia-para-qualificar-o-atendimento-aos-casos-de-mpox-no-estado/"
+  }
+}

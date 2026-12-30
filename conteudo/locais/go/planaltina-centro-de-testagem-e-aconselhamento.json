@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Planaltina",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Qc 1 Mc, 1",
+  "bairro": "St Oeste",
+  "telefone": "(61) 3637-3888",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "2438232",
+  "lat": -15.4559,
+  "lon": -47.6149,
+  "exato": true,
+  "base": true
+}

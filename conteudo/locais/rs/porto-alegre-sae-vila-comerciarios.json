@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Porto Alegre",
+  "nome": "SAE Vila Comerciários",
+  "selo": "referencia",
+  "endereco": "Av Moab Caldas, 400",
+  "bairro": "Santa Tereza",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "6924506",
+  "lat": -30.0699,
+  "lon": -51.2168,
+  "exato": true,
+  "base": true
+}

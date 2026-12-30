@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Diamantino",
+  "nome": "SAE/CTA de Diamantino",
+  "selo": "referencia",
+  "endereco": "Almirante Batista das Neves, 150",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "6916678",
+  "lat": -14.4093,
+  "lon": -56.4503,
+  "exato": true,
+  "base": true
+}

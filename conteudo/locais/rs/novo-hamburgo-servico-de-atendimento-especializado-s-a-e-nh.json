@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Novo Hamburgo",
+  "nome": "Serviço de Atendimento Especializado S a e Nh",
+  "selo": "referencia",
+  "endereco": "Rua Joaquim Nabuco, 640",
+  "bairro": "Centro",
+  "telefone": "(51) 3097-9413",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2230992",
+  "lat": -29.6836,
+  "lon": -51.1312,
+  "exato": true,
+  "base": true
+}

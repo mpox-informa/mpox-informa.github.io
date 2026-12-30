@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Santa Luzia do Pará",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Travessa Lauro Sodre, 987",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2025",
+  "cnes": "7683359",
+  "lat": -1.5229,
+  "lon": -46.9039,
+  "exato": true,
+  "base": true
+}

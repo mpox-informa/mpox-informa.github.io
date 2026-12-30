@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Rio Bananal",
+  "nome": "CTA de Rio Bananal / UBS Rio Bananal",
+  "selo": "referencia",
+  "endereco": "Rua João Cipriano, 520São Sebastião",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -19.2719,
+  "lon": -40.3366,
+  "exato": false,
+  "base": true
+}

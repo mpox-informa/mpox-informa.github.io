@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Alagoinhas",
+  "nome": "SAE/CTA Alagoinhas",
+  "selo": "doses",
+  "endereco": "Rua Maria Feijó, 193",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "7322259",
+  "lat": -12.1399,
+  "lon": -38.4171,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Humaitá",
+  "nome": "CTA Humaitá",
+  "selo": "referencia",
+  "endereco": "Rua Cinco de Setembro, 1199",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "7624999",
+  "lat": -7.515,
+  "lon": -63.0266,
+  "exato": true,
+  "base": true
+}

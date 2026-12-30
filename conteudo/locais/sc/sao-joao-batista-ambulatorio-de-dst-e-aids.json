@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "São João Batista",
+  "nome": "Ambulatório de DST e AIDS",
+  "selo": "referencia",
+  "endereco": "R. Anastácio Espíndola, 35, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -27.2772,
+  "lon": -48.8474,
+  "exato": false,
+  "base": true
+}

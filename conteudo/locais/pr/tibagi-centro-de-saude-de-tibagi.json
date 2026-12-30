@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Tibagi",
+  "nome": "Centro de Saúde de Tibagi",
+  "selo": "referencia",
+  "endereco": "Travessa Manoel Evêncio Moreira 80, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -24.5153,
+  "lon": -50.4176,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Olinda",
+  "nome": "CTA/ COAS de Olinda / Policlínica João de Barros Barreto",
+  "selo": "referencia",
+  "endereco": "R. Dr. Justino Gonçalves, s/n, Carmo",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -8.0102,
+  "lon": -34.8545,
+  "exato": false,
+  "base": true
+}

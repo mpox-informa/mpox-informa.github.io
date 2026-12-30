@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Lucas do Rio Verde",
+  "nome": "SAE/CTA Udm Serviço de Assistência Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Corbélia, 1859",
+  "bairro": "Jardim das Palmeiras",
+  "telefone": "(65) 3548-2527",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4192605",
+  "lat": -13.0766,
+  "lon": -55.91,
+  "exato": true,
+  "base": true
+}

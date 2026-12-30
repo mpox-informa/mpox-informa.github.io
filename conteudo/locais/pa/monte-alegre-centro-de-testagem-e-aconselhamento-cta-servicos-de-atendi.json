@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Monte Alegre",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Serviços de Atendi",
+  "selo": "referencia",
+  "endereco": "Avenida Barão do Rio Branco, 143",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2023",
+  "cnes": "4268687",
+  "lat": -2.0039,
+  "lon": -54.071,
+  "exato": true,
+  "base": true
+}

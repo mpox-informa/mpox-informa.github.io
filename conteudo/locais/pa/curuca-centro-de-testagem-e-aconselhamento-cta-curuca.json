@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Curuçá",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Curuçá",
+  "selo": "referencia",
+  "endereco": "Travessa Justo Cherment",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "9411496",
+  "lat": -0.7287,
+  "lon": -47.8531,
+  "exato": true,
+  "base": true
+}

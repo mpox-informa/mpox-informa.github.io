@@ -1,0 +1,28 @@
+{
+  "uf": "AM",
+  "nome": "Amazonas",
+  "em": "no",
+  "populacao": 4360926,
+  "ministerio": 3,
+  "secretaria": {
+    "casos": 3,
+    "data": "2026-12-16",
+    "fonte": "FVS-RCP",
+    "url": "https://www.fvs.am.gov.br/ver_painel/3",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "Em Manaus, a vacina é aplicada no CRIE, que fica na Fundação de Medicina Tropical Dr. Heitor Vieira Dourado, para os grupos prioritários.",
+    "locais": [],
+    "data": "2026-12-21",
+    "fonte": "NC News, citando a FVS-RCP",
+    "url": "https://ncnews.com.br/2026/12/21/amazonas-recebe-500-doses-vacina-mpox/",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://www.saude.am.gov.br/",
+  "link": {
+    "texto": "Painel da FVS-RCP",
+    "url": "https://www.fvs.am.gov.br/ver_painel/3"
+  }
+}

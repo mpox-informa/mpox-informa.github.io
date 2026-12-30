@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Balneário Piçarras",
+  "nome": "CEREDI Centro de Referência de Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Rua Natal Paulo Galastri",
+  "bairro": "Centro",
+  "telefone": "(47) 3345-4783",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "5331358",
+  "lat": -26.7557,
+  "lon": -48.6795,
+  "exato": true,
+  "base": true
+}

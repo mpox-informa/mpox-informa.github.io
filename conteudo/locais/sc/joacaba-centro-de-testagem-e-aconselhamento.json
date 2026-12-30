@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Joaçaba",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Getúlio Vargas, 205",
+  "bairro": "Centro",
+  "telefone": "(49) 3521-1555",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "5730635",
+  "lat": -27.1747,
+  "lon": -51.506,
+  "exato": true,
+  "base": true
+}

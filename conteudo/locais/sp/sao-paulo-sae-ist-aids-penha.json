@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Penha",
+  "selo": "vacina",
+  "endereco": "Praça Nossa Senhora da Penha, 55",
+  "bairro": "Penha",
+  "telefone": "(11) 5237-8881",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "2027313",
+  "lat": -23.5265,
+  "lon": -46.5504,
+  "exato": true,
+  "base": true
+}

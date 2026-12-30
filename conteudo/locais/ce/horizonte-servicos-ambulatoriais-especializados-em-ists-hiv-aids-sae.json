@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Horizonte",
+  "nome": "Serviços Ambulatoriais Especializados em Ists HIV AIDS SAE",
+  "selo": "referencia",
+  "endereco": "Rua Luiza Noronha, 45",
+  "bairro": "Zumbi",
+  "telefone": "(85) 4042-8214",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "5559081",
+  "lat": -4.098,
+  "lon": -38.4873,
+  "exato": true,
+  "base": true
+}

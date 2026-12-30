@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Porciúncula",
+  "nome": "Centro Municipal de Infectologia de Porciúncula",
+  "selo": "referencia",
+  "endereco": "Rua Antônio Duarte, 178",
+  "bairro": "Centro",
+  "telefone": "(22) 3842-2598",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "6630243",
+  "lat": -20.9651,
+  "lon": -42.0408,
+  "exato": true,
+  "base": true
+}

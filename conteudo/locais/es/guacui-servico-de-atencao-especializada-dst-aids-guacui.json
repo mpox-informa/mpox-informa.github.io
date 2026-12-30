@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Guaçuí",
+  "nome": "Serviço de Atenção Especializada DST AIDS Guaçuí",
+  "selo": "referencia",
+  "endereco": "Avenida Espírito Santo",
+  "bairro": "Centro",
+  "telefone": "(28) 3553-3865",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "5147336",
+  "lat": -20.7731,
+  "lon": -41.6748,
+  "exato": true,
+  "base": true
+}

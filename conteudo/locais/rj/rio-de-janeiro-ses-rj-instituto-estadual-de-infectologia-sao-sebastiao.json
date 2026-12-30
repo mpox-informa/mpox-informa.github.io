@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio de Janeiro",
+  "nome": "SES RJ Instituto Estadual de Infectologia São Sebastião",
+  "selo": "referencia",
+  "endereco": "Rua Sacadura Cabral, 178",
+  "bairro": "Saúde",
+  "telefone": "(21) 2332-7165",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2273365",
+  "lat": -22.8942,
+  "lon": -43.1879,
+  "exato": true,
+  "base": true
+}

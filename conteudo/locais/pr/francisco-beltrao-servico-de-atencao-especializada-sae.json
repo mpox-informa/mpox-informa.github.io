@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Francisco Beltrão",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "doses",
+  "endereco": "Antonina, 1025",
+  "bairro": "Nossa Senhora Aparec",
+  "telefone": "(46) 3527-2363",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "5114179",
+  "lat": -26.0784,
+  "lon": -53.0584,
+  "exato": true,
+  "base": true
+}

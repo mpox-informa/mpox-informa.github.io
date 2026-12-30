@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Bragança Paulista",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Dr Freitas",
+  "bairro": "Lavapés",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "0130591",
+  "lat": -22.9471,
+  "lon": -46.5406,
+  "exato": true,
+  "base": true
+}

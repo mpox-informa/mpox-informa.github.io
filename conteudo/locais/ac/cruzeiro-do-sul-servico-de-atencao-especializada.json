@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AC",
+  "cidade": "Cruzeiro do Sul",
+  "nome": "Serviço de Atenção Especializada",
+  "selo": "referencia",
+  "endereco": "Avenida Copacabana",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "2937425",
+  "lat": -7.6313,
+  "lon": -72.6654,
+  "exato": true,
+  "base": true
+}

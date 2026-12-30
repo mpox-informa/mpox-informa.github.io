@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Rio Grande",
+  "nome": "CTA de Rio Grande / Policlínica - Posto IV",
+  "selo": "referencia",
+  "endereco": "Rua Major Carlos Pinto, nº 551, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -32.0349,
+  "lon": -52.1071,
+  "exato": false,
+  "base": true
+}

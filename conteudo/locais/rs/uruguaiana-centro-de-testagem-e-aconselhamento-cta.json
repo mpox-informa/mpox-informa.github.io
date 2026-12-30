@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Uruguaiana",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Av Presidente Vargas, 2990",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2022",
+  "cnes": "5477344",
+  "lat": -29.7582,
+  "lon": -57.0795,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itanhaém",
+  "nome": "Centro de Infectologia de Itanhaém",
+  "selo": "referencia",
+  "endereco": "Estrada Gentil Peres, 260",
+  "bairro": "Umuarama",
+  "telefone": "(13) 3426-3350",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "8003033",
+  "lat": -24.1839,
+  "lon": -46.8201,
+  "exato": true,
+  "base": true
+}

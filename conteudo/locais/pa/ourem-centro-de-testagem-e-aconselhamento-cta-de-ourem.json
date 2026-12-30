@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Ourém",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Ourém",
+  "selo": "referencia",
+  "endereco": "Rua Cipriano Santos, 111",
+  "bairro": "Centro",
+  "telefone": "(91) 3467-1101",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "7681372",
+  "lat": -1.5524,
+  "lon": -47.1156,
+  "exato": true,
+  "base": true
+}

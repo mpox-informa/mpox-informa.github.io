@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Santo Amaro Dra Denize Dornelas de Oliveira",
+  "selo": "vacina",
+  "endereco": "Rua Padre José de Anchieta, 640",
+  "bairro": "Santo Amaro",
+  "telefone": "(11) 5283-8330",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2786656",
+  "lat": -23.6494,
+  "lon": -46.703,
+  "exato": true,
+  "base": true
+}

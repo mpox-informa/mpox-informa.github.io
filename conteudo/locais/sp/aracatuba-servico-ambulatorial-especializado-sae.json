@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Araçatuba",
+  "nome": "Serviço Ambulatorial Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Afonso Pena, 1537",
+  "bairro": "Vila Mendonça",
+  "telefone": "(18) 3622-3895",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "3048454",
+  "lat": -21.2082,
+  "lon": -50.4305,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Sombrio",
+  "nome": "Ambulatório de Dst/hiv/aids",
+  "selo": "referencia",
+  "endereco": "R. Pe. João Reitz, 492, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.108,
+  "lon": -49.6328,
+  "exato": false,
+  "base": true
+}

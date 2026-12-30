@@ -1,0 +1,19 @@
+{
+  "uf": "SE",
+  "nome": "Sergipe",
+  "em": "em",
+  "populacao": 2307255,
+  "ministerio": 4,
+  "secretaria": null,
+  "vacina": {
+    "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu 150 frascos em 21/12, mas ainda não encontramos os locais publicados.",
+    "locais": [],
+    "data": "2026-12-21",
+    "fonte": "Ministério da Saúde",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/sergipe/2026/dezembro/mpox-ministerio-da-saude-entrega-150-frascos-da-vacina-contra-a-mpox-em-sergipe",
+    "nivel": "geral"
+  },
+  "teste": null,
+  "site": "https://saude.se.gov.br/",
+  "link": null
+}

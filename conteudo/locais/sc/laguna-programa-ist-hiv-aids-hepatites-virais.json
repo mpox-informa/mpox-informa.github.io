@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Laguna",
+  "nome": "Programa IST HIV AIDS Hepatites Virais",
+  "selo": "referencia",
+  "endereco": "Rua Barão do Rio Branco",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "0887641",
+  "lat": -28.4823,
+  "lon": -48.7829,
+  "exato": true,
+  "base": true
+}

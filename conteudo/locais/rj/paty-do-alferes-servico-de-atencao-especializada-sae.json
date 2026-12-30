@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Paty do Alferes",
+  "nome": "Serviço de Atenção Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Dr Peralta, 639",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "8100659",
+  "lat": -22.4269,
+  "lon": -43.425,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Tailândia",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Avenida Belém",
+  "bairro": "Santa Amria",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "7724713",
+  "lat": -2.9409,
+  "lon": -48.9557,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "UBS 6 Taguatinga",
+  "selo": "vacina",
+  "endereco": "Setor C Sul, AE 01",
+  "bairro": "Taguatinga",
+  "telefone": "",
+  "nota": "A secretaria chama quem tem direito. Você também pode ir para saber como agendar. Terça, 13h às 17h30; quinta, 7h30 às 11h30.",
+  "fonte": "Secretaria de saúde",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "",
+  "lat": -15.841,
+  "lon": -48.057,
+  "exato": true,
+  "base": true
+}

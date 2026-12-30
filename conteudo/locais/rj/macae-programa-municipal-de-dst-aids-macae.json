@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Macaé",
+  "nome": "Programa Municipal de DST AIDS Macaé",
+  "selo": "referencia",
+  "endereco": "Rua Alfredo Backer, 177",
+  "bairro": "Centro",
+  "telefone": "(22) 2763-6302",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "6089577",
+  "lat": -22.3711,
+  "lon": -41.7834,
+  "exato": true,
+  "base": true
+}

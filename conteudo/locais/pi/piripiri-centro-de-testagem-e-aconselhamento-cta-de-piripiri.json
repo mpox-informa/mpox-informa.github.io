@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "Piripiri",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Piripiri",
+  "selo": "referencia",
+  "endereco": "Avenida Adersson Ferreira",
+  "bairro": "Russinhas",
+  "telefone": "(86) 3276-2179",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2024",
+  "cnes": "3834840",
+  "lat": -4.3064,
+  "lon": -41.7718,
+  "exato": true,
+  "base": true
+}

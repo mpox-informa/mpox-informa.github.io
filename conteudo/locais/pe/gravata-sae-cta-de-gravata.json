@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Gravatá",
+  "nome": "SAE/CTA de Gravatá",
+  "selo": "doses",
+  "endereco": "Rua Francisco Bezerra de Carvalho, 409",
+  "bairro": "N S Aparecida",
+  "telefone": "(81) 3299-1899",
+  "nota": "A cidade recebeu doses do estado. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2024",
+  "cnes": "7553072",
+  "lat": -8.2006,
+  "lon": -35.5598,
+  "exato": true,
+  "base": true
+}

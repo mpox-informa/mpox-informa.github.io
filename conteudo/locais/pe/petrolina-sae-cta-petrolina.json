@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Petrolina",
+  "nome": "SAE/CTA Petrolina",
+  "selo": "referencia",
+  "endereco": "Rua Joaquim Nabuco, 537",
+  "bairro": "Centro",
+  "telefone": "(87) 3866-8555",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "6231209",
+  "lat": -8.998,
+  "lon": -40.2716,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Américo Brasiliense",
+  "nome": "Vigilância em Saúde SAE Vigilância Epidemiológica",
+  "selo": "referencia",
+  "endereco": "Secondo Dellarovere, 622",
+  "bairro": "Centro",
+  "telefone": "(16) 3392-6194",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "7114680",
+  "lat": -21.7341,
+  "lon": -48.1191,
+  "exato": true,
+  "base": true
+}

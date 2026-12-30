@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Portel",
+  "nome": "CTA de Portel - Posto de Saúde do Bosque",
+  "selo": "referencia",
+  "endereco": "Rua Padre Antônio Vieira, s/nº - Bairro do Bosque, esquina com a rua 1º d",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -1.9364,
+  "lon": -50.8194,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Laranjeiras do Sul",
+  "nome": "SAE de Laranjeiras do Sul",
+  "selo": "doses",
+  "endereco": "Rua Barão do Rio Branco, 1861",
+  "bairro": "Centro",
+  "telefone": "(42) 3635-7561",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes. Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "9732845",
+  "lat": -25.4075,
+  "lon": -52.4195,
+  "exato": true,
+  "base": true
+}

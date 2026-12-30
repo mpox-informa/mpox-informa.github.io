@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Presidente Epitácio",
+  "nome": "Centro de Saúde II",
+  "selo": "referencia",
+  "endereco": "Rua São Paulo, 01-25",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.7651,
+  "lon": -52.1111,
+  "exato": false,
+  "base": true
+}

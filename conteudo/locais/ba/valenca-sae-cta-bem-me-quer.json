@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Valença",
+  "nome": "SAE/CTA Bem Me Quer",
+  "selo": "doses",
+  "endereco": "Rua Virgílio Damásio",
+  "bairro": "Centro",
+  "telefone": "(75) 3641-9159",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "9388575",
+  "lat": -13.3714,
+  "lon": -39.0742,
+  "exato": true,
+  "base": true
+}

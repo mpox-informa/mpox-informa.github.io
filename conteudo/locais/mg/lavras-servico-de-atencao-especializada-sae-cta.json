@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Lavras",
+  "nome": "Serviço de Atenção Especializada SAE CTA",
+  "selo": "referencia",
+  "endereco": "Rua América de Moura Maia, 412",
+  "bairro": "Retiro",
+  "telefone": "(35) 3694-2099",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "7003625",
+  "lat": -21.2442,
+  "lon": -44.9984,
+  "exato": true,
+  "base": true
+}

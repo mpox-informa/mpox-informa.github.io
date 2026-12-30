@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "Serviço de Atenção Especializada São Francisco",
+  "selo": "doses",
+  "endereco": "Rua do Carro, 72",
+  "bairro": "Nazaré",
+  "telefone": "(71) 3202-0898",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2470853",
+  "lat": -12.9783,
+  "lon": -38.5076,
+  "exato": true,
+  "base": true
+}

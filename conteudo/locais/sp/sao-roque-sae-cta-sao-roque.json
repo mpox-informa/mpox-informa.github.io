@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Roque",
+  "nome": "SAE/CTA São Roque",
+  "selo": "referencia",
+  "endereco": "R Paulino Hermilio de Campos, 45",
+  "bairro": "Centro",
+  "telefone": "(11) 4784-4963",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "4676173",
+  "lat": -23.5301,
+  "lon": -47.1376,
+  "exato": true,
+  "base": true
+}

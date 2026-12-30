@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h Cidade Baixa Santo Antônio",
+  "selo": "exame",
+  "endereco": "Avenida Dendenzeiros, 1",
+  "bairro": "Bonfim",
+  "telefone": "(71) 3877-3900",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "0204595",
+  "lat": -13.0146,
+  "lon": -38.488,
+  "exato": true,
+  "base": true
+}

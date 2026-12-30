@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "São Miguel do Guamá",
+  "nome": "SAE/CTA São Miguel do Guamá",
+  "selo": "referencia",
+  "endereco": "Rua Frei Miguel",
+  "bairro": "P Socorro",
+  "telefone": "(91) 98032-9772",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "6442889",
+  "lat": -1.6228,
+  "lon": -47.6228,
+  "exato": true,
+  "base": true
+}

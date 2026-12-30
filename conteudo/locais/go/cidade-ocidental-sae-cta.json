@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Cidade Ocidental",
+  "nome": "SAE/CTA",
+  "selo": "referencia",
+  "endereco": "Sq 13 Qd 11 a e",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4250753",
+  "lat": -16.0822,
+  "lon": -47.9163,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Ibirité",
+  "nome": "Serviço de Aconselhamento e Testagem de Ibirité",
+  "selo": "referencia",
+  "endereco": "Rua José Alves dos Anjos, 61",
+  "bairro": "Centro",
+  "telefone": "(31) 3079-6199",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6010431",
+  "lat": -20.0283,
+  "lon": -44.0586,
+  "exato": true,
+  "base": true
+}

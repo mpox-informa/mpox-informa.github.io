@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Bernardo do Campo",
+  "nome": "CTA/COAS - São Bernardo do Campo - Hospital de Clínicas Municipal",
+  "selo": "referencia",
+  "endereco": "Estrada dos Alvarengas, 1.001, Alvarenga",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.6914,
+  "lon": -46.5646,
+  "exato": false,
+  "base": true
+}

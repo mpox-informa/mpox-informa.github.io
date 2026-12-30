@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Campos do Jordão",
+  "nome": "Sai Serviço Ambulatorial de Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Brigadeiro Jordão, 217",
+  "bairro": "Abernessia",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "4259114",
+  "lat": -22.7421,
+  "lon": -45.595,
+  "exato": true,
+  "base": true
+}

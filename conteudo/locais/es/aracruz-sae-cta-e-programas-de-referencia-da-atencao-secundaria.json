@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Aracruz",
+  "nome": "SAE/CTA e Programas de Referência da Atenção Secundaria",
+  "selo": "referencia",
+  "endereco": "Lúcia Bitti Devens, 256",
+  "bairro": "Jequitibá",
+  "telefone": "(27) 99824-9847",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "9784136",
+  "lat": -19.8233,
+  "lon": -40.2761,
+  "exato": true,
+  "base": true
+}

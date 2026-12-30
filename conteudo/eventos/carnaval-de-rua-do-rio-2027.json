@@ -1,0 +1,14 @@
+{
+  "situacao": "publicado",
+  "nome": "Carnaval de rua do Rio",
+  "onde": "Rio de Janeiro",
+  "ini": "2027-01-16",
+  "fim": "2027-02-09",
+  "ufs": [
+    "RJ"
+  ],
+  "nota": "início previsto pela prefeitura",
+  "fonte": "imprensa, com previsão da prefeitura",
+  "url": "https://benway.com.br/blog/carnaval-2027-data",
+  "base": true
+}

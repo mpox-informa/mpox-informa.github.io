@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Maracanaú",
+  "nome": "Centro de Especialidades do Hospital Municipal de Maracanaú",
+  "selo": "referencia",
+  "endereco": "Rua João Alencar s/n, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -3.867,
+  "lon": -38.6259,
+  "exato": false,
+  "base": true
+}

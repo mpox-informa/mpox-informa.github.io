@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Baturité",
+  "nome": "Serviço de Atenção Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Nossa Senhora da Palma, 1264",
+  "bairro": "Centro",
+  "telefone": "(85) 99271-3139",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2722917",
+  "lat": -4.328,
+  "lon": -38.8826,
+  "exato": true,
+  "base": true
+}

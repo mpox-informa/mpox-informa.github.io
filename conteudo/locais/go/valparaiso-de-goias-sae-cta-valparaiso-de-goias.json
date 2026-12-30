@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Valparaíso de Goiás",
+  "nome": "SAE/CTA Valparaíso de Goiás",
+  "selo": "referencia",
+  "endereco": "Rpi Trecho 0607 Área Especial",
+  "bairro": "1 Etapa Ceu Azul",
+  "telefone": "(61) 3629-1754",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "0801429",
+  "lat": -16.0543,
+  "lon": -48.0082,
+  "exato": true,
+  "base": true
+}

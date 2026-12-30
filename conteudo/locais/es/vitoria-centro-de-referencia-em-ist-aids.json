@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "nome": "Centro de Referência em IST/Aids",
+  "selo": "referencia",
+  "endereco": "R. Cais de São Francisco, 54 - Parque Moscoso",
+  "bairro": "",
+  "telefone": "(27) 3132-5106",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.3155,
+  "lon": -40.3128,
+  "exato": false,
+  "base": true
+}

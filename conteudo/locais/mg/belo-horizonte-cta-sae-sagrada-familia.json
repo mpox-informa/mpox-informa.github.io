@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "nome": "CTA/SAE Sagrada Família",
+  "selo": "vacina",
+  "endereco": "Rua Joaquim Felício, 141",
+  "bairro": "Sagrada Família",
+  "telefone": "(31) 3277-7627",
+  "nota": "Segunda a sexta, 8h às 16h, enquanto houver doses. Hoje, a primeira dose é para pessoas vivendo com HIV e CD4 abaixo de 200.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "0025798",
+  "lat": -19.9077,
+  "lon": -43.9278,
+  "exato": true,
+  "base": true
+}

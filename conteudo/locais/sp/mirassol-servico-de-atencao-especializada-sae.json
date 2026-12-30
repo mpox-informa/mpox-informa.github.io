@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Mirassol",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua D Pedro II, 2175",
+  "bairro": "Centro",
+  "telefone": "(17) 3253-1812",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "6158331",
+  "lat": -20.8173,
+  "lon": -49.516,
+  "exato": true,
+  "base": true
+}

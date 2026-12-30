@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "São Borja",
+  "nome": "SAE São Borja",
+  "selo": "referencia",
+  "endereco": "Rua Presidente Vargas, 2389",
+  "bairro": "Centro",
+  "telefone": "(55) 3430-3748",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "0947997",
+  "lat": -28.6601,
+  "lon": -56.0076,
+  "exato": true,
+  "base": true
+}

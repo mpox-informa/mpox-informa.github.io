@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Florianópolis",
+  "nome": "Policlínica Municipal Centro",
+  "selo": "referencia",
+  "endereco": "Avenida Rio Branco, 90",
+  "bairro": "Centro",
+  "telefone": "(48) 3952-0100",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "0019313",
+  "lat": -27.5928,
+  "lon": -48.5573,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Gaspar",
+  "nome": "Serviço de Atenção Especializada SAE Gaspar",
+  "selo": "referencia",
+  "endereco": "Rua Prefeito Leopoldo Schramm, 230",
+  "bairro": "Coloninha",
+  "telefone": "(47) 3091-2100",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "6616186",
+  "lat": -26.931,
+  "lon": -48.9647,
+  "exato": true,
+  "base": true
+}

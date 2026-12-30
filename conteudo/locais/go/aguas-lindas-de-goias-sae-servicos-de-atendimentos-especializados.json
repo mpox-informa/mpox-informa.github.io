@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Águas Lindas de Goiás",
+  "nome": "SAE Serviços de Atendimentos Especializados",
+  "selo": "referencia",
+  "endereco": "Qd 42 Conj B Lote 14, 14",
+  "bairro": "Setor II",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "0991740",
+  "lat": -15.7454,
+  "lon": -48.27,
+  "exato": true,
+  "base": true
+}

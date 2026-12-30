@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Barcelos",
+  "nome": "CTA Barcelos - Unidade de Saúde da Família São Sebastião",
+  "selo": "referencia",
+  "endereco": "Av. Alexandre Ambrosio S/nº - Bairro São Francisco",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -0.9834,
+  "lon": -62.9311,
+  "exato": false,
+  "base": true
+}

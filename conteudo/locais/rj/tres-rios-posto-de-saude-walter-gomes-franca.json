@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Três Rios",
+  "nome": "Posto de Saúde Walter Gomes França",
+  "selo": "referencia",
+  "endereco": "RUA DA MAÇONARIA 320, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.1165,
+  "lon": -43.2185,
+  "exato": false,
+  "base": true
+}

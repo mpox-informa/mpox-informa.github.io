@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Barreirinhas",
+  "nome": "SAE Barreirinhas",
+  "selo": "referencia",
+  "endereco": "R Antônio Dias",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "4116224",
+  "lat": -2.7493,
+  "lon": -42.8272,
+  "exato": true,
+  "base": true
+}

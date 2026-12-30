@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "nome": "CTR Orestes Diniz",
+  "selo": "vacina",
+  "endereco": "Alameda Álvaro Celso, 241",
+  "bairro": "Santa Efigênia",
+  "telefone": "(31) 3277-1198",
+  "nota": "Segunda a sexta, 8h às 16h, enquanto houver doses. Hoje, a primeira dose é para pessoas vivendo com HIV e CD4 abaixo de 200.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "0022799",
+  "lat": -19.9237,
+  "lon": -43.9275,
+  "exato": true,
+  "base": true
+}

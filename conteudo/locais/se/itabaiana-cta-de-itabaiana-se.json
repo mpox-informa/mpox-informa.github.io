@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SE",
+  "cidade": "Itabaiana",
+  "nome": "CTA de Itabaiana SE",
+  "selo": "referencia",
+  "endereco": "Rua Percilio Andrade",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "2502860",
+  "lat": -10.6751,
+  "lon": -37.4344,
+  "exato": true,
+  "base": true
+}

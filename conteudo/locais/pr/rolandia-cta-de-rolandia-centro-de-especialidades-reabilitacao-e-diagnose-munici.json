@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Rolândia",
+  "nome": "CTA de Rolândia / Centro de Especialidades, Reabilitação e Diagnose Municipal de Rolândia",
+  "selo": "referencia",
+  "endereco": "Rua Alzira Tiburski, 102, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.3101,
+  "lon": -51.3659,
+  "exato": false,
+  "base": true
+}

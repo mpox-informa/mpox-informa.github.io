@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Taubaté",
+  "nome": "Ami Ambulatório Municipal de Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Vicente Costa Braga, 51",
+  "bairro": "Jardim das Nações",
+  "telefone": "(12) 3621-1964",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "7856474",
+  "lat": -23.0276,
+  "lon": -45.5666,
+  "exato": true,
+  "base": true
+}

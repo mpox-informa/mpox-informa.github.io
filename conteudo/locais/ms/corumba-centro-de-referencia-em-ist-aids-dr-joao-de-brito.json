@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Corumbá",
+  "nome": "Centro de Referência em IST AIDS Dr João de Brito",
+  "selo": "doses",
+  "endereco": "Rua Ciríaco Félix Toledo, 1624",
+  "bairro": "Aeroporto",
+  "telefone": "(67) 3907-5379",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "2376520",
+  "lat": -19.0039,
+  "lon": -57.6465,
+  "exato": true,
+  "base": true
+}

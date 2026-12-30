@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Araranguá",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Coronel Apolinário Pereira, 254",
+  "bairro": "Centro",
+  "telefone": "(48) 3524-5216",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6021034",
+  "lat": -28.9309,
+  "lon": -49.4861,
+  "exato": true,
+  "base": true
+}

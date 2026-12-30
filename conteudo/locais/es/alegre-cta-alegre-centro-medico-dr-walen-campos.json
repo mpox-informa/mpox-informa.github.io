@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Alegre",
+  "nome": "CTA - Alegre / Centro Médico Dr. Walen Campos",
+  "selo": "referencia",
+  "endereco": "Av. Dr Olívio Correia Pedrosa, s/n, Colina",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.758,
+  "lon": -41.5382,
+  "exato": false,
+  "base": true
+}

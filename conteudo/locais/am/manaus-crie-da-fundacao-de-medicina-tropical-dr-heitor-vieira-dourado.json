@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Manaus",
+  "nome": "CRIE da Fundação de Medicina Tropical Dr. Heitor Vieira Dourado",
+  "selo": "vacina",
+  "endereco": "Pedro Teixeira",
+  "bairro": "D Pedro I",
+  "telefone": "",
+  "nota": "Para grupos prioritários, segundo a vigilância do estado.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2013606",
+  "lat": -3.0867,
+  "lon": -60.035,
+  "exato": true,
+  "base": true
+}

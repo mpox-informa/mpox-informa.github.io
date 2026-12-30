@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Mafra",
+  "nome": "Ambulatório de DST e AIDS",
+  "selo": "referencia",
+  "endereco": "R. Mathias Pichnick, 37, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -26.1159,
+  "lon": -49.8086,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Itaiópolis",
+  "nome": "Ambulatório de DST e AIDS",
+  "selo": "referencia",
+  "endereco": "R. Alois Tyska, 250, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -26.339,
+  "lon": -49.9092,
+  "exato": false,
+  "base": true
+}

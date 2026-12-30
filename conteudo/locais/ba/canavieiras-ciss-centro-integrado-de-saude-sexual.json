@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Canavieiras",
+  "nome": "CISS, Centro Integrado de Saúde Sexual",
+  "selo": "doses",
+  "endereco": "Travessa Getúlio Vargas",
+  "bairro": "Centro",
+  "telefone": "(73) 3284-1561",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "6028489",
+  "lat": -15.6731,
+  "lon": -38.9471,
+  "exato": true,
+  "base": true
+}

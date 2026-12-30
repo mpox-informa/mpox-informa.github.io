@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "São José do Calçado",
+  "nome": "Hospital São José",
+  "selo": "referencia",
+  "endereco": "Rua Dr. Jose F Medina, s/n, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.0274,
+  "lon": -41.6636,
+  "exato": false,
+  "base": true
+}

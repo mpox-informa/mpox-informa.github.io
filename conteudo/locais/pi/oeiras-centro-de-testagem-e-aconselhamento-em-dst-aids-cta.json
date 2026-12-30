@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "Oeiras",
+  "nome": "Centro de Testagem e Aconselhamento em DST AIDS CTA",
+  "selo": "referencia",
+  "endereco": "Rua Prof Rafael Farias, 521",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "9022236",
+  "lat": -7.016,
+  "lon": -42.126,
+  "exato": true,
+  "base": true
+}

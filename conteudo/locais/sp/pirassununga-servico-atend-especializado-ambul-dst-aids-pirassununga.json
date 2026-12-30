@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Pirassununga",
+  "nome": "Serviço Atend Especializado Ambul DST AIDS Pirassununga",
+  "selo": "referencia",
+  "endereco": "Rua Siqueira Campos, 1683",
+  "bairro": "Centro",
+  "telefone": "(19) 3563-0389",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2023",
+  "cnes": "5116090",
+  "lat": -21.9985,
+  "lon": -47.426,
+  "exato": true,
+  "base": true
+}

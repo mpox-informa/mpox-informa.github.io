@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Guariba",
+  "nome": "Ambulatório de Infectologia de Guariba",
+  "selo": "referencia",
+  "endereco": "Rua Nello Petrini, 1650",
+  "bairro": "Jardim Boa Vista",
+  "telefone": "(16) 3251-1514",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "6759874",
+  "lat": -21.365,
+  "lon": -48.2261,
+  "exato": true,
+  "base": true
+}

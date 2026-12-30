@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Ariquemes",
+  "nome": "SAE/CTA Serviço de Assistência Especializada Ariquemes",
+  "selo": "referencia",
+  "endereco": "Rua 4 Nações",
+  "bairro": "Setor Institucional",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "6558801",
+  "lat": -9.9153,
+  "lon": -63.033,
+  "exato": true,
+  "base": true
+}

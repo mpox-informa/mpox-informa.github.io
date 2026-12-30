@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "TO",
+  "cidade": "Araguaína",
+  "nome": "Hospital de Doenças Tropicais",
+  "selo": "doses",
+  "endereco": "Rua José de Brito Soares, nº 10/15",
+  "bairro": "",
+  "telefone": "",
+  "nota": "O estado aplica a vacina no SAE desta cidade. Ligue antes. Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -7.1924,
+  "lon": -48.2044,
+  "exato": false,
+  "base": true
+}

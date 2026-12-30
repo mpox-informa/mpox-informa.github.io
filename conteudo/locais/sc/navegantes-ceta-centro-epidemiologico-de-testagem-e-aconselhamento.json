@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Navegantes",
+  "nome": "Ceta Centro Epidemiológico de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Avenida Santos Dumont, 448",
+  "bairro": "Centro",
+  "telefone": "(47) 3319-0382",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2693208",
+  "lat": -26.896,
+  "lon": -48.6561,
+  "exato": true,
+  "base": true
+}

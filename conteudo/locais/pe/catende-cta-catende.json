@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Catende",
+  "nome": "CTA Catende",
+  "selo": "referencia",
+  "endereco": "Rua Bela Aurora",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "8024952",
+  "lat": -8.6694,
+  "lon": -35.7232,
+  "exato": true,
+  "base": true
+}

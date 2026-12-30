@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Toledo",
+  "nome": "SAE/CTA Centro de Testagem e Aconselhamento",
+  "selo": "doses",
+  "endereco": "Rua Rodrigues Alves, 1437",
+  "bairro": "Jardim Coopagro",
+  "telefone": "(45) 3252-3524",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "7232853",
+  "lat": -24.7106,
+  "lon": -53.7687,
+  "exato": true,
+  "base": true
+}

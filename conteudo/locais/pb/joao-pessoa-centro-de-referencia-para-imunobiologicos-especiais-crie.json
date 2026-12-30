@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "vacina",
+  "endereco": "Av. Júlia Freire, 35",
+  "bairro": "Torre",
+  "telefone": "(83) 3255-8364",
+  "nota": "Segunda a sexta, das 8h às 12h e das 13h às 16h.",
+  "fonte": "Secretaria de saúde",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "",
+  "lat": -7.1246,
+  "lon": -34.8558,
+  "exato": true,
+  "base": true
+}

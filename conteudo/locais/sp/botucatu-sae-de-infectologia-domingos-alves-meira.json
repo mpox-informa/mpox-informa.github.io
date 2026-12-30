@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Botucatu",
+  "nome": "SAE de Infectologia Domingos Alves Meira",
+  "selo": "referencia",
+  "endereco": "Alameda dos Cedrinhos, 54",
+  "bairro": "Rubião Júnior",
+  "telefone": "(14) 3811-6537",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "6955029",
+  "lat": -22.8872,
+  "lon": -48.4862,
+  "exato": true,
+  "base": true
+}

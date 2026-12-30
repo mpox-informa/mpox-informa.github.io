@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Uberlândia",
+  "nome": "Uberlândia - Ambulatório de Moléstias",
+  "selo": "doses",
+  "endereco": "Rua Avelino Jorge Nascimento, 15",
+  "bairro": "",
+  "telefone": "",
+  "nota": "A cidade usou as doses recebidas em 22/12 e pediu mais. Ligue antes. Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -18.9141,
+  "lon": -48.2749,
+  "exato": false,
+  "base": true
+}

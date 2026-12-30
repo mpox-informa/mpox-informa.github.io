@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Santa Vitória",
+  "nome": "Centro Terapêutico Amanhecer CTA",
+  "selo": "referencia",
+  "endereco": "Rua Romario José de Souza, 120",
+  "bairro": "Jardim Tropical",
+  "telefone": "(34) 3251-0258",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "5328349",
+  "lat": -18.8549,
+  "lon": -50.1224,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Caieiras",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Av Presidente Kenedy, 111",
+  "bairro": "Centro",
+  "telefone": "(11) 4442-4749",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7091575",
+  "lat": -23.3634,
+  "lon": -46.7425,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Palmeira das Missões",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Mariz de Barros, 65",
+  "bairro": "Centro",
+  "telefone": "(55) 3742-2518",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7984170",
+  "lat": -27.8988,
+  "lon": -53.3126,
+  "exato": true,
+  "base": true
+}

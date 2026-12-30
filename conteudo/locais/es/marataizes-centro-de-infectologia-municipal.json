@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Marataízes",
+  "nome": "Centro de Infectologia Municipal",
+  "selo": "referencia",
+  "endereco": "Av Amélia Maltashe",
+  "bairro": "Cidade Nova",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "4292642",
+  "lat": -21.043,
+  "lon": -40.8243,
+  "exato": true,
+  "base": true
+}

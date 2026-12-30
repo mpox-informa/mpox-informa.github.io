@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "Pombal",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Cel João Leite",
+  "bairro": "Centro",
+  "telefone": "(83) 3431-2609",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2023",
+  "cnes": "9176764",
+  "lat": -6.7682,
+  "lon": -37.8015,
+  "exato": true,
+  "base": true
+}

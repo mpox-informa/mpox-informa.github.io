@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Nossa Senhora do o",
+  "selo": "vacina",
+  "endereco": "Avenida Itaberaba, 1377",
+  "bairro": "Freguesia do o",
+  "telefone": "(11) 5237-6015",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2752026",
+  "lat": -23.5479,
+  "lon": -46.636,
+  "exato": true,
+  "base": true
+}

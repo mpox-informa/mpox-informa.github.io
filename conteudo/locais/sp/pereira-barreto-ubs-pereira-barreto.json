@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Pereira Barreto",
+  "nome": "UBS Pereira Barreto",
+  "selo": "referencia",
+  "endereco": "Rua Dermival Franceschi, 1826centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.6368,
+  "lon": -51.1123,
+  "exato": false,
+  "base": true
+}

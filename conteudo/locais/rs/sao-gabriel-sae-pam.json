@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "São Gabriel",
+  "nome": "SAE Pam",
+  "selo": "referencia",
+  "endereco": "Francisco Leivas, 75",
+  "bairro": "Centro",
+  "telefone": "(55) 3232-1829",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2022",
+  "cnes": "9583661",
+  "lat": -30.3379,
+  "lon": -54.3145,
+  "exato": true,
+  "base": true
+}

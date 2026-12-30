@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Belo Jardim",
+  "nome": "SAE/CTA Belo Jardim",
+  "selo": "referencia",
+  "endereco": "Rua Coronel Adjar Maciel, 119",
+  "bairro": "Edson Mororo Moura",
+  "telefone": "(81) 99491-3233",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7618832",
+  "lat": -8.336,
+  "lon": -36.4201,
+  "exato": true,
+  "base": true
+}

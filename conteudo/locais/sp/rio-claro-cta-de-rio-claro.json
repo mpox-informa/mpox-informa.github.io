@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Rio Claro",
+  "nome": "CTA de Rio Claro",
+  "selo": "referencia",
+  "endereco": "Rua 05, n. 1241, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.3984,
+  "lon": -47.5546,
+  "exato": false,
+  "base": true
+}

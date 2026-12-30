@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Bom Jesus dos Passos",
+  "selo": "exame",
+  "endereco": "Ilha de Bom Jesus dos Passos",
+  "bairro": "Ilha Bom Jesus",
+  "telefone": "(71) 3297-3277",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "3325857",
+  "lat": -12.7606,
+  "lon": -38.6413,
+  "exato": true,
+  "base": true
+}

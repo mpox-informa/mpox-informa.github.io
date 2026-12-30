@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Itabuna",
+  "nome": "CERPAT, Centro de Referência em Prevenção, Assistência e Tratamento",
+  "selo": "doses",
+  "endereco": "Avenida Amélia Amado, 914",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2024",
+  "cnes": "2470551",
+  "lat": -14.791,
+  "lon": -39.2796,
+  "exato": true,
+  "base": true
+}

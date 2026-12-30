@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Santo André",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Paulo Novais, 501",
+  "bairro": "Vila Vitória",
+  "telefone": "(11) 4422-4809",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "2074109",
+  "lat": -23.6577,
+  "lon": -46.5308,
+  "exato": true,
+  "base": true
+}

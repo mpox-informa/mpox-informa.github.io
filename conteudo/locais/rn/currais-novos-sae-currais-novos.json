@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "Currais Novos",
+  "nome": "SAE Currais Novos",
+  "selo": "referencia",
+  "endereco": "Rua Cândido Mendes, 505",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "8093911",
+  "lat": -6.2568,
+  "lon": -36.5126,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "Teresina",
+  "nome": "Centro de Test e Aconselhamento em DST AIDS CTA Estadua",
+  "selo": "referencia",
+  "endereco": "Rua Vinte e Quatro de Janeiro, 124",
+  "bairro": "Centro",
+  "telefone": "(86) 3216-2046",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "9608575",
+  "lat": -5.0895,
+  "lon": -42.8118,
+  "exato": true,
+  "base": true
+}

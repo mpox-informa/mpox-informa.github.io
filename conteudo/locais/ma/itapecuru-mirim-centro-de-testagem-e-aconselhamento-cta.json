@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Itapecuru Mirim",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Claudiano Abreu, 12",
+  "bairro": "Malvinas",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "2529726",
+  "lat": -3.3965,
+  "lon": -44.3505,
+  "exato": true,
+  "base": true
+}

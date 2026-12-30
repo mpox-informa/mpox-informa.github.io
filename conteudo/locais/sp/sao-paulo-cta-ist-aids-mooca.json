@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS Mooca",
+  "selo": "referencia",
+  "endereco": "Rua Taquari, 549",
+  "bairro": "Mooca",
+  "telefone": "(11) 5237-8608",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7045212",
+  "lat": -23.5505,
+  "lon": -46.5999,
+  "exato": true,
+  "base": true
+}

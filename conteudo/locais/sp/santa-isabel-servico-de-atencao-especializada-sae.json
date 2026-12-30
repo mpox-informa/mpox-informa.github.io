@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Santa Isabel",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Avenida Brasil, 882",
+  "bairro": "Vila Gumercindo",
+  "telefone": "(11) 4656-4646",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "8427984",
+  "lat": -23.3163,
+  "lon": -46.2235,
+  "exato": true,
+  "base": true
+}

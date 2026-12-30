@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Cabo de Santo Agostinho",
+  "nome": "CTA - Hebert de Souza",
+  "selo": "referencia",
+  "endereco": "Rua Historiador Pereira da Costa,428, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -8.2822,
+  "lon": -35.0253,
+  "exato": false,
+  "base": true
+}

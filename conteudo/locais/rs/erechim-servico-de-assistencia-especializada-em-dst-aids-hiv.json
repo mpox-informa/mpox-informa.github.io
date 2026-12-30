@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Erechim",
+  "nome": "Serviço de Assistência Especializada em DST AIDS HIV",
+  "selo": "referencia",
+  "endereco": "Avenida Santo Dal Bosco, 160",
+  "bairro": "Centro",
+  "telefone": "(54) 3519-2322",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "3081842",
+  "lat": -27.6373,
+  "lon": -52.2759,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Porto Alegre",
+  "nome": "SAE Santa Marta",
+  "selo": "referencia",
+  "endereco": "Rua Capitão Montanha, 27",
+  "bairro": "Centro Histórico",
+  "telefone": "(51) 3289-2825",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7210280",
+  "lat": -30.0284,
+  "lon": -51.2325,
+  "exato": true,
+  "base": true
+}

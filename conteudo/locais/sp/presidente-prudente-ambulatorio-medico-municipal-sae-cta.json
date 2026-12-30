@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Presidente Prudente",
+  "nome": "Ambulatório Médico Municipal SAE CTA",
+  "selo": "referencia",
+  "endereco": "Av Cel José Soares Marcondes, 2357",
+  "bairro": "Vila Euclides",
+  "telefone": "(18) 3221-1366",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "6903649",
+  "lat": -22.1312,
+  "lon": -51.3928,
+  "exato": true,
+  "base": true
+}

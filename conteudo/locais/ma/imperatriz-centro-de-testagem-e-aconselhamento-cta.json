@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Imperatriz",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Rafael de Almeida",
+  "bairro": "Parque Anhanguera",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "7328672",
+  "lat": -5.5474,
+  "lon": -47.4716,
+  "exato": true,
+  "base": true
+}

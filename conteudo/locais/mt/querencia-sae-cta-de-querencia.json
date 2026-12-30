@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Querência",
+  "nome": "SAE/CTA de Querência",
+  "selo": "referencia",
+  "endereco": "Rua Rio Grande do Sul, 420",
+  "bairro": "Setor a",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "9267107",
+  "lat": -12.5951,
+  "lon": -52.2046,
+  "exato": true,
+  "base": true
+}

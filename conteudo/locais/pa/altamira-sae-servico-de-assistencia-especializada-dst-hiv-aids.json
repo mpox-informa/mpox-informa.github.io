@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Altamira",
+  "nome": "SAE Serviço de Assistência Especializada DST HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Av Brigadeiro Eduardo Gomes",
+  "bairro": "São Sebastião",
+  "telefone": "(93) 3515-0893",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "3176053",
+  "lat": -3.2206,
+  "lon": -52.219,
+  "exato": true,
+  "base": true
+}

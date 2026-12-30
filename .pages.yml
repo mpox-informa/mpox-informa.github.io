@@ -1,0 +1,349 @@
+# Painel de edição (Pages CMS, app.pagescms.org). Cada ficha é um arquivo em conteudo/.
+# Depois de salvar, a Cloudflare roda tools/construir.py e atualiza o site.
+media:
+  - name: fotos
+    label: Fotos da equipe
+    icon: Image01
+    input: img/equipe
+    output: img/equipe
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 8MB
+  - name: logos
+    label: Logos das instituições
+    icon: Image01
+    input: img/marcas
+    output: img/marcas
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 4MB
+  - name: pdfs
+    label: Documentos em PDF
+    icon: Pdf01
+    input: documentos
+    output: documentos
+    extensions: [pdf]
+    rename: safe
+    maxsize: 20MB
+
+settings:
+  content:
+    merge: true
+  config: false
+  commit:
+    templates:
+      create: 'Painel: cria {path}'
+      update: 'Painel: atualiza {path}'
+      delete: 'Painel: apaga {path}'
+      rename: 'Painel: renomeia {oldPath} para {newPath}'
+
+components:
+  situacao:
+    label: Situação
+    type: select
+    required: true
+    default: revisar
+    description: Ficha nova fica em **Aguardando revisão** até outra pessoa abrir a fonte e conferir. Só **Publicado** aparece no site.
+    options:
+      values:
+        - { value: revisar, label: Aguardando revisão (não aparece no site) }
+        - { value: publicado, label: Publicado }
+  ordem:
+    label: Ordem na página
+    type: number
+    description: Número menor aparece primeiro. Pode deixar vazio.
+  uf:
+    label: Estado
+    type: select
+    required: true
+    options:
+      values: [AC, AL, AP, AM, BA, CE, DF, ES, GO, MA, MT, MS, MG, PA, PB, PR, PE, PI, RJ, RN, RS, RO, RR, SC, SP, SE, TO]
+  link_fonte:
+    label: Link da fonte
+    type: string
+    description: Endereço completo, começando com https://. Abra e leia antes de salvar.
+    pattern: { regex: '^(https?://\S+)?$', message: Comece com https:// e não use espaços }
+
+content:
+  - name: quem_somos
+    label: Quem somos
+    type: group
+    items:
+      - name: equipe
+        label: Equipe e colaboradores
+        icon: UserMultiple
+        type: collection
+        path: conteudo/equipe
+        format: json
+        filename: '{nome}.json'
+        create: { label: Adicionar pessoa }
+        view: { fields: [nome, grupo, papel, situacao], primary: nome, sort: [nome, grupo, ordem], search: [nome, papel], default: { sort: ordem, order: asc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: nome, label: Nome completo, type: string, required: true }
+          - name: grupo
+            label: Grupo
+            type: select
+            required: true
+            description: Grupo sem ninguém publicado não aparece na página.
+            options: { values: [Coordenação, Desenvolvimento, Colaboradores, Apoio] }
+          - { name: papel, label: Função, type: string, required: true, description: 'Por exemplo: Estudante de Enfermagem, atualização dos locais.' }
+          - { name: foto, label: Foto, type: image, description: 'Só com autorização da pessoa. O site corta em quadrado. Sem foto, aparecem as iniciais.', options: { media: fotos } }
+          - { name: resumo, label: Minibiografia, type: text, description: Duas a quatro frases. }
+          - { name: lattes, label: Currículo Lattes, type: string, description: Link que começa com https:// }
+          - { name: orcid, label: ORCID, type: string, description: 'Link completo, como https://orcid.org/0000-0000-0000-0000' }
+          - { name: registro, label: Registro profissional, type: string, description: 'Só com o número do conselho, como COREN-BA 000000.' }
+          - { name: revisou_em, label: Revisou o conteúdo de saúde em, type: date, default: '', description: Preencha só se a pessoa leu e conferiu todo o conteúdo de saúde do site. }
+          - { name: ordem, component: ordem }
+      - name: instituicoes
+        label: Instituições e parceiras
+        icon: Building03
+        type: collection
+        path: conteudo/instituicoes
+        format: json
+        filename: '{nome}.json'
+        create: { label: Adicionar instituição }
+        view: { fields: [nome, papel, quem_somos, situacao], primary: nome, sort: [nome, papel, ordem], search: [nome], default: { sort: ordem, order: asc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: nome, label: Nome por extenso, type: string, required: true, description: 'Com a sigla no fim, como Universidade Federal da Bahia (UFBA).' }
+          - { name: logo, label: Símbolo ou logo, type: image, description: 'De preferência PNG com fundo branco ou transparente.', options: { media: logos } }
+          - { name: url, label: Site oficial, type: string, description: Link que abre quando a pessoa clica no símbolo ou no nome. }
+          - { name: papel, label: Papel, type: select, required: true, options: { values: [Realização, Parceria, Apoio] } }
+          - { name: quem_somos, label: Mostrar em Quem somos, type: boolean, default: false, description: Marque só depois que a instituição autorizar. }
+          - { name: pesquisa, label: Mostrar na página da pesquisa, type: boolean, default: false }
+          - { name: ordem, component: ordem }
+      - name: artigos
+        label: Artigos da equipe
+        icon: Book02
+        type: collection
+        path: conteudo/artigos
+        format: json
+        filename: '{titulo}.json'
+        create: { label: Adicionar artigo }
+        view: { fields: [tema, revista, situacao], primary: titulo, sort: [ordem, titulo], search: [titulo, tema], default: { sort: ordem, order: asc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: tema, label: Do que trata, type: string, required: true, description: Uma frase em português simples. }
+          - { name: titulo, label: Título original do artigo, type: string, required: true }
+          - { name: revista, label: Revista e ano, type: string, required: true, description: 'Como Vaccines, 2024' }
+          - { name: de, label: Quem da equipe participou, type: string, required: true }
+          - { name: url, label: Link do artigo, type: string, required: true, description: 'De preferência o DOI, como https://doi.org/...' }
+          - { name: ordem, component: ordem }
+
+  - name: informacao
+    label: Informação
+    type: group
+    items:
+      - name: noticias
+        label: Notícias
+        icon: News01
+        type: collection
+        path: conteudo/noticias
+        format: json
+        filename: '{data}-{titulo}.json'
+        create: { label: Adicionar notícia }
+        view: { fields: [titulo, data, fonte, situacao], primary: titulo, sort: [data, titulo], search: [titulo, fonte], default: { sort: data, order: desc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: titulo, label: Título, type: string, required: true, description: Escreva com as suas palavras. Não copie o título do jornal., options: { maxlength: 140 } }
+          - { name: data, label: Data da notícia, type: date, required: true, options: { format: yyyy-MM-dd } }
+          - { name: fonte, label: Veículo ou órgão, type: string, required: true }
+          - { name: url, component: link_fonte, required: true }
+      - name: documentos
+        label: Documentos
+        icon: File02
+        type: collection
+        path: conteudo/documentos
+        format: json
+        filename: '{titulo}.json'
+        create: { label: Adicionar documento }
+        view: { fields: [titulo, grupo, de, situacao], primary: titulo, sort: [titulo, grupo, ordem], search: [titulo, de], default: { sort: ordem, order: asc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: titulo, label: Título, type: string, required: true }
+          - { name: de, label: Quem publicou, type: string, required: true }
+          - { name: data, label: Data, type: string, description: 'Como 17/12/2026, 12/2026 ou 2025. Pode deixar vazio.' }
+          - { name: grupo, label: Grupo, type: select, required: true, options: { values: [Manifesto, Vacina, Atendimento, Proteção e isolamento, Comunicação e dados] } }
+          - { name: arquivo, label: Arquivo PDF, type: file, description: 'Envie o PDF só se pudermos distribuir. Se ele já está na internet, use o link.', options: { media: pdfs, extensions: [pdf] } }
+          - { name: link, label: Link, type: string, description: 'Use quando não enviar o arquivo. Começa com https://' }
+          - { name: nota, label: Observação, type: text }
+          - { name: profissionais, label: Mostrar também em Profissionais, type: boolean, default: false }
+          - { name: ordem, component: ordem }
+      - name: duvidas
+        label: Dúvidas e mitos
+        icon: HelpCircle
+        type: collection
+        path: conteudo/duvidas
+        format: json
+        filename: '{pergunta}.json'
+        create: { label: Adicionar dúvida }
+        view: { fields: [pergunta, grupo, situacao], primary: pergunta, sort: [pergunta, grupo, ordem], search: [pergunta, resposta], default: { sort: ordem, order: asc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: pergunta, label: Pergunta, type: string, required: true }
+          - { name: resposta, label: Resposta, type: text, required: true, description: 'Até quatro frases. Para negrito, use dois asteriscos antes e depois da palavra.' }
+          - { name: grupo, label: Grupo, type: select, required: true, options: { values: [A doença, Como se pega, Sintomas e exame, Tratamento e rotina, 'HIV, PrEP, gravidez e crianças', Vacina] } }
+          - { name: fonte, label: Fonte, type: string, description: 'Obrigatória em dúvida nova. Como Organização Mundial da Saúde, 2026.' }
+          - { name: url, component: link_fonte }
+          - { name: ordem, component: ordem }
+      - name: eventos
+        label: Festas e eventos
+        icon: Calendar03
+        type: collection
+        path: conteudo/eventos
+        format: json
+        filename: '{nome}-{ini}.json'
+        create: { label: Adicionar evento }
+        view: { fields: [nome, onde, ini, situacao], primary: nome, sort: [ini, nome], search: [nome, onde], default: { sort: ini, order: asc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: nome, label: Nome da festa, type: string, required: true }
+          - { name: onde, label: Onde, type: string, required: true }
+          - { name: ini, label: Começa em, type: date, required: true, options: { format: yyyy-MM-dd } }
+          - { name: fim, label: Termina em, type: date, required: true, options: { format: yyyy-MM-dd } }
+          - { name: ufs, component: uf, label: Estados, required: false, description: Deixe vazio se for no país todo., options: { multiple: true, values: [AC, AL, AP, AM, BA, CE, DF, ES, GO, MA, MT, MS, MG, PA, PB, PR, PE, PI, RJ, RN, RS, RO, RR, SC, SP, SE, TO] } }
+          - { name: nota, label: Observação, type: string }
+          - { name: fonte, label: Fonte da data, type: string }
+          - { name: url, component: link_fonte }
+
+  - name: atendimento
+    label: Atendimento
+    type: group
+    items:
+      - name: locais
+        label: Locais de vacina, exame e atendimento
+        icon: Location01
+        type: collection
+        path: conteudo/locais
+        format: json
+        filename: '/{uf}/{cidade}-{nome}.json'
+        create: { label: Adicionar local }
+        view: { fields: [nome, cidade, selo, conferido, situacao], primary: nome, sort: [cidade, nome, conferido], search: [nome, cidade, bairro], default: { sort: cidade, order: asc } }
+        fields:
+          - { name: situacao, component: situacao }
+          - { name: uf, component: uf }
+          - { name: cidade, label: Cidade, type: string, required: true, description: Escreva o nome oficial do município. }
+          - { name: nome, label: Nome do serviço, type: string, required: true }
+          - name: selo
+            label: O que o local oferece
+            type: select
+            required: true
+            description: '**Vacina confirmada** só quando a fonte disser que este serviço aplica.'
+            options:
+              values:
+                - { value: vacina, label: Vacina confirmada }
+                - { value: doses, label: Cidade ou rede com doses }
+                - { value: referencia, label: Serviço de referência }
+                - { value: exame, label: Faz o exame }
+          - { name: endereco, label: Endereço, type: string, description: Rua e número. }
+          - { name: bairro, label: Bairro, type: string }
+          - { name: telefone, label: Telefone do serviço, type: string, description: 'Com DDD, como (71) 3333-4444. Nunca telefone pessoal.' }
+          - { name: nota, label: Observação, type: text, description: 'Horário, público ou agendamento.' }
+          - { name: fonte, label: Fonte, type: string, required: true, description: 'Como Secretaria da Saúde da Bahia. Se você ligou, escreva Contato com o serviço.' }
+          - { name: url, component: link_fonte }
+          - { name: conferido, label: Conferido em, type: string, required: true, description: 'Mês e ano, como 01/2027. Atualize sempre que conferir.', pattern: { regex: '^(0[1-9]|1[0-2])/20[0-9]{2}$', message: 'Use mês e ano, como 01/2027' } }
+          - { name: cnes, label: Código CNES, type: string }
+          - { name: lat, label: Latitude, type: number, description: Pode deixar vazio. O site usa o centro da cidade. }
+          - { name: lon, label: Longitude, type: number }
+      - name: estados
+        label: Situação de cada estado
+        icon: Maps
+        type: collection
+        path: conteudo/estados
+        format: json
+        operations: false
+        view: { fields: [nome, uf, vacina.nivel, vacina.data], primary: nome, sort: [nome, vacina.data], search: [nome, uf], default: { sort: nome, order: asc } }
+        fields:
+          - { name: nome, label: Estado, type: string, readonly: true }
+          - name: vacina
+            label: Vacina
+            type: object
+            fields:
+              - { name: texto, label: O que se sabe, type: text, description: Quem pode tomar e como conseguir. Os endereços ficam em Locais. }
+              - { name: locais, label: Avisos em lista, type: string, list: true }
+              - name: nivel
+                label: De onde veio
+                type: select
+                options:
+                  values:
+                    - { value: oficial, label: Fonte oficial }
+                    - { value: imprensa, label: Imprensa }
+                    - { value: geral, label: 'Orientação geral, sem lista de locais' }
+              - { name: fonte, label: Fonte, type: string }
+              - { name: url, component: link_fonte }
+              - { name: data, label: Data da informação, type: date, default: '', options: { format: yyyy-MM-dd } }
+          - name: teste
+            label: Exame
+            type: object
+            fields:
+              - { name: texto, label: Onde fazer, type: text }
+              - { name: fonte, label: Fonte, type: string }
+              - { name: url, component: link_fonte }
+              - { name: data, label: Data da informação, type: date, default: '', options: { format: yyyy-MM-dd } }
+          - name: secretaria
+            label: Casos segundo o estado
+            type: object
+            fields:
+              - { name: casos, label: Casos confirmados no ano, type: number }
+              - { name: fonte, label: Fonte, type: string }
+              - { name: url, component: link_fonte }
+              - { name: data, label: Data do número, type: date, default: '', options: { format: yyyy-MM-dd } }
+              - { name: oficial, label: É fonte oficial, type: boolean }
+          - { name: site, label: Site da secretaria, type: string }
+          - name: link
+            label: Outro link oficial
+            type: object
+            fields:
+              - { name: texto, label: Nome do link, type: string }
+              - { name: url, label: Endereço, type: string }
+
+  - name: site
+    label: Site
+    type: group
+    items:
+      - name: textos
+        label: Textos das páginas
+        icon: TextFont
+        type: file
+        path: conteudo/textos.json
+        format: json
+        operations: false
+        fields:
+          - name: inicio
+            label: Página inicial
+            type: object
+            fields:
+              - { name: titulo, label: Título, type: string, required: true }
+              - { name: chamada, label: Frase abaixo do título, type: text, required: true }
+              - { name: pesquisa_titulo, label: 'Pesquisa: título', type: string, required: true }
+              - { name: pesquisa_texto, label: 'Pesquisa: texto', type: text, required: true }
+          - name: pesquisa
+            label: Página da pesquisa
+            type: object
+            fields:
+              - { name: chamada, label: Frase abaixo do título, type: text, required: true }
+              - { name: sobre, label: Sobre a pesquisa, type: text, required: true, description: Deixe uma linha em branco entre os parágrafos. }
+          - name: quem_somos
+            label: Quem somos
+            type: object
+            fields:
+              - { name: titulo, label: Título, type: string, required: true }
+              - { name: chamada, label: Frase abaixo do título, type: text, required: true }
+              - { name: independencia, label: Independência, type: text, required: true, description: Deixe uma linha em branco entre os parágrafos. }
+          - name: contato
+            label: Contato
+            type: object
+            fields:
+              - { name: instagram, label: Instagram, type: string, description: 'Como @cuida_homem' }
+      - name: pesquisa
+        label: Respostas da pesquisa
+        icon: ChartIncrease
+        type: file
+        path: conteudo/pesquisa.json
+        format: json
+        operations: false
+        fields:
+          - { name: respostas, label: Total de respostas, type: number, description: Só o número total. O termômetro aparece quando total e meta estiverem preenchidos. }
+          - { name: meta, label: Meta, type: number }
+          - { name: atualizado_em, label: Atualizado em, type: date, default: '', options: { format: yyyy-MM-dd } }

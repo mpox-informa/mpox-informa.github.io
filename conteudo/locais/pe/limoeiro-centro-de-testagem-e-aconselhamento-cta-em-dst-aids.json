@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Limoeiro",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Avenida Virgínia Heráclio, 352",
+  "bairro": "Dr Severino Pinheiro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "5924308",
+  "lat": -7.8773,
+  "lon": -35.452,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Sarandi",
+  "nome": "Serviço de Assistência Especializada SAE CTA",
+  "selo": "doses",
+  "endereco": "Avenida Maringá, 2157",
+  "bairro": "Paulista",
+  "telefone": "(44) 3126-3561",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "9214259",
+  "lat": -23.4381,
+  "lon": -51.8811,
+  "exato": true,
+  "base": true
+}

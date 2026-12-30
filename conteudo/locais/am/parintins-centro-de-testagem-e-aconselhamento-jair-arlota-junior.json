@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Parintins",
+  "nome": "Centro de Testagem e Aconselhamento Jair Arlota Júnior",
+  "selo": "referencia",
+  "endereco": "Rua Agostinho Cunha",
+  "bairro": "Nazaré",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "6750524",
+  "lat": -2.6374,
+  "lon": -56.7284,
+  "exato": true,
+  "base": true
+}

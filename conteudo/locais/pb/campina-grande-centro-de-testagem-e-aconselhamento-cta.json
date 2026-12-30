@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "Campina Grande",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "vacina",
+  "endereco": "Avenida Floriano Peixoto, 1877",
+  "bairro": "Jardim Tavares",
+  "telefone": "(83) 3077-0103",
+  "nota": "Serviço de referência do estado para a vacina. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "2677733",
+  "lat": -7.2165,
+  "lon": -35.8782,
+  "exato": true,
+  "base": true
+}

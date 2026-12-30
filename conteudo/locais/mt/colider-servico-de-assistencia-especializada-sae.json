@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Colíder",
+  "nome": "Serviço de Assistência Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Prof Isabel Martins da Silva, 211",
+  "bairro": "Centro",
+  "telefone": "(66) 3541-1919",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "9381759",
+  "lat": -10.8022,
+  "lon": -55.457,
+  "exato": true,
+  "base": true
+}

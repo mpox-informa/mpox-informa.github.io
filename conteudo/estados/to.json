@@ -1,0 +1,19 @@
+{
+  "uf": "TO",
+  "nome": "Tocantins",
+  "em": "no",
+  "populacao": 1595994,
+  "ministerio": 2,
+  "secretaria": null,
+  "vacina": {
+    "texto": "A vacina é aplicada nos Serviços de Assistência Especializada (SAE) de Palmas, Porto Nacional, Araguaína, Gurupi e Paraíso do Tocantins.",
+    "locais": [],
+    "data": "2026-12-19",
+    "fonte": "Surgiu, citando a SES-TO",
+    "url": "https://surgiu.com.br/2026/12/19/vacina-contra-mpox-chega-ao-tocantins-veja-quem-pode-receber-as-doses/",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://www.to.gov.br/saude",
+  "link": null
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "São Gabriel da Palha",
+  "nome": "CTA São Gabriel da Palha",
+  "selo": "referencia",
+  "endereco": "Avenida Bertolo Malacarne, 41",
+  "bairro": "Glória",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2988429",
+  "lat": -19.0204,
+  "lon": -40.5338,
+  "exato": true,
+  "base": true
+}

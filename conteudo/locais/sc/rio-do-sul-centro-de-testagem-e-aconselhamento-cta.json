@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Rio do Sul",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Dom Bosco, 814",
+  "bairro": "Jardi América",
+  "telefone": "(47) 3531-1400",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "9056947",
+  "lat": -27.2115,
+  "lon": -49.6364,
+  "exato": true,
+  "base": true
+}

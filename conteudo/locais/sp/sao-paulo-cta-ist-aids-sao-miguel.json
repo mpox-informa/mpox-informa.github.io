@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS São Miguel",
+  "selo": "referencia",
+  "endereco": "Rua José Aldo Piassi, 85",
+  "bairro": "São Miguel Paulista",
+  "telefone": "(11) 5237-8622",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2752069",
+  "lat": -23.4939,
+  "lon": -46.4444,
+  "exato": true,
+  "base": true
+}

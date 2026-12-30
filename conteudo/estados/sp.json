@@ -1,0 +1,28 @@
+{
+  "uf": "SP",
+  "nome": "São Paulo",
+  "em": "em",
+  "populacao": 46179008,
+  "ministerio": 1111,
+  "secretaria": {
+    "casos": 1108,
+    "data": "2026-12-30",
+    "fonte": "CIEVS São Paulo",
+    "url": "https://cievs.saude.sp.gov.br/mpox/",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "Na capital, a vacina é aplicada conforme a disponibilidade de doses nos Serviços de Atenção Especializada (SAE), no CRT DST/Aids e nos CRIE. O estado enviou doses a todas as regiões em 21/12: nas outras cidades, a aplicação é em serviços especializados, e cada município organiza a sua.",
+    "locais": [],
+    "data": "2026-12-22",
+    "fonte": "Governo de São Paulo",
+    "url": "https://www.agenciasp.sp.gov.br/saude/mpox-tire-suas-duvidas-sobre-vacinacao-sintomas-e-prevencao/",
+    "nivel": "oficial"
+  },
+  "teste": null,
+  "site": "https://www.saude.sp.gov.br/",
+  "link": {
+    "texto": "Painel do CIEVS",
+    "url": "https://cievs.saude.sp.gov.br/mpox/"
+  }
+}

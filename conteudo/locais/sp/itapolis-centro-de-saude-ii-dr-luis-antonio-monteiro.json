@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itápolis",
+  "nome": "Centro de Saúde II - Dr. Luís Antônio Monteiro",
+  "selo": "referencia",
+  "endereco": "Rua José Rossi, 824",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.5942,
+  "lon": -48.8149,
+  "exato": false,
+  "base": true
+}

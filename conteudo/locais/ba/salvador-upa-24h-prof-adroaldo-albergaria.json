@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h Prof Adroaldo Albergaria",
+  "selo": "exame",
+  "endereco": "Rua das Pedrinhas, 358",
+  "bairro": "Periperi",
+  "telefone": "(71) 99606-3692",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "0004774",
+  "lat": -12.9244,
+  "lon": -38.357,
+  "exato": true,
+  "base": true
+}

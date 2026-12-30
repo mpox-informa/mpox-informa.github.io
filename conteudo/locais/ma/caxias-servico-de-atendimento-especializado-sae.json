@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Caxias",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Saturnino Belo",
+  "bairro": "Centro",
+  "telefone": "(99) 3521-3965",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "3824446",
+  "lat": -4.8549,
+  "lon": -43.356,
+  "exato": true,
+  "base": true
+}

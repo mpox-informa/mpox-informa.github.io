@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Ribeirão das Neves",
+  "nome": "Ambulatório de Referência Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Rua Antônio Miguel Cerqueira Neto, 684",
+  "bairro": "São Pedro",
+  "telefone": "(31) 3624-1023",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2756692",
+  "lat": -19.7695,
+  "lon": -44.0905,
+  "exato": true,
+  "base": true
+}

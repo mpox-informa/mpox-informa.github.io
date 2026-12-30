@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Manicoré",
+  "nome": "CTA Manicoré - Policlínica João Pereira de Oliveira",
+  "selo": "referencia",
+  "endereco": "Rua Eduardo Ribeiro, s/nº - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -5.8046,
+  "lon": -61.2895,
+  "exato": false,
+  "base": true
+}

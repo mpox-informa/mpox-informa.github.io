@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Imperatriz",
+  "nome": "Serviço de Atenção Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Rafael de Almeida",
+  "bairro": "Parque Anhanguera",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "7328664",
+  "lat": -5.5476,
+  "lon": -47.4716,
+  "exato": true,
+  "base": true
+}

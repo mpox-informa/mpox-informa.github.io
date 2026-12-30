@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Teotônio Vilela II",
+  "selo": "exame",
+  "endereco": "Alameda Almirante Marques de Leão",
+  "bairro": "Fazenda Coutos III",
+  "telefone": "(71) 3202-0678",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0074098",
+  "lat": -12.8481,
+  "lon": -38.4582,
+  "exato": true,
+  "base": true
+}

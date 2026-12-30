@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Ipojuca",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Cristóvão José Pimentel",
+  "bairro": "Centro",
+  "telefone": "(81) 3551-0842",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "6819699",
+  "lat": -8.4007,
+  "lon": -35.0644,
+  "exato": true,
+  "base": true
+}

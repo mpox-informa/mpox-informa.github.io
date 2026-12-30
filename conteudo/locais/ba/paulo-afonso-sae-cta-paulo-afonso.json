@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Paulo Afonso",
+  "nome": "SAE/CTA Paulo Afonso",
+  "selo": "doses",
+  "endereco": "Rua Marechal Castelo Branco, 662",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "2549964",
+  "lat": -9.4046,
+  "lon": -38.2275,
+  "exato": true,
+  "base": true
+}

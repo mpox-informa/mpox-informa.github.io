@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "pergunta": "O serviço avisa alguém?",
+  "resposta": "Sim. Todo caso suspeito é notificado à vigilância em saúde em até 24 horas. A notificação serve para proteger a comunidade, não para expor você.",
+  "grupo": "Sintomas e exame",
+  "fonte": "",
+  "url": "",
+  "ordem": 16,
+  "base": true
+}

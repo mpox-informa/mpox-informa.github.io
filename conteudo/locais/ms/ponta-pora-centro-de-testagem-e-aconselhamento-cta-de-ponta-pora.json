@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Ponta Porã",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Ponta Porã",
+  "selo": "doses",
+  "endereco": "Soilo de Freitas",
+  "bairro": "São Domingos",
+  "telefone": "",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "4625005",
+  "lat": -22.5361,
+  "lon": -55.726,
+  "exato": true,
+  "base": true
+}

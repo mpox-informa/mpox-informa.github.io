@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Baião",
+  "nome": "CTA Baião",
+  "selo": "referencia",
+  "endereco": "Travessa Santa Luzia",
+  "bairro": "Cidade Nova",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "6762972",
+  "lat": -2.7924,
+  "lon": -49.6696,
+  "exato": true,
+  "base": true
+}

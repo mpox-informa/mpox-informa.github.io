@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Osasco",
+  "nome": "SAE/CTA de Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Dom Ercílio Turco, 100",
+  "bairro": "Bela Vista",
+  "telefone": "(11) 2183-0763",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "2024098",
+  "lat": -23.5389,
+  "lon": -46.7836,
+  "exato": true,
+  "base": true
+}

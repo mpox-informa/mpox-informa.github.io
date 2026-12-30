@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Bauru",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Bauru",
+  "selo": "referencia",
+  "endereco": "Rua 15 de Novembro, 336",
+  "bairro": "Centro",
+  "telefone": "(14) 3234-2576",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6682774",
+  "lat": -22.3276,
+  "lon": -49.0752,
+  "exato": true,
+  "base": true
+}

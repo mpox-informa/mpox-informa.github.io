@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Jacareí",
+  "nome": "Casa do Abraco SAE CTA",
+  "selo": "referencia",
+  "endereco": "Rua Purus, 79",
+  "bairro": "Jd Paraíba",
+  "telefone": "(12) 3955-9653",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "2085054",
+  "lat": -23.3017,
+  "lon": -45.9759,
+  "exato": true,
+  "base": true
+}

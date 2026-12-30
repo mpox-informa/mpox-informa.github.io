@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Pontal do Paraná",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "doses",
+  "endereco": "Avenida Santa Mônica, 450",
+  "bairro": "Praia de Leste",
+  "telefone": "",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "5673429",
+  "lat": -25.6986,
+  "lon": -48.4782,
+  "exato": true,
+  "base": true
+}

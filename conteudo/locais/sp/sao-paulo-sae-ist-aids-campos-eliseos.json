@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Campos Eliseos",
+  "selo": "vacina",
+  "endereco": "AL Cleveland, 374",
+  "bairro": "Campos Eliseos",
+  "telefone": "(11) 5237-7551",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "2786702",
+  "lat": -23.53,
+  "lon": -46.64,
+  "exato": true,
+  "base": true
+}

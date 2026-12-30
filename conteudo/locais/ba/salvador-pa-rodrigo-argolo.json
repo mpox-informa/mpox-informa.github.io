@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "PA Rodrigo Argolo",
+  "selo": "exame",
+  "endereco": "Rua Pernambuco",
+  "bairro": "Tancredo Neves",
+  "telefone": "(71) 3202-1272",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7033850",
+  "lat": -12.9454,
+  "lon": -38.4463,
+  "exato": true,
+  "base": true
+}

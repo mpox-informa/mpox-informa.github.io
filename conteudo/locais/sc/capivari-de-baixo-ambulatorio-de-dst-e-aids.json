@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Capivari de Baixo",
+  "nome": "Ambulatório de DST e Aids",
+  "selo": "referencia",
+  "endereco": "R. João Ernesto Ramos, 110, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -28.4498,
+  "lon": -48.9631,
+  "exato": false,
+  "base": true
+}

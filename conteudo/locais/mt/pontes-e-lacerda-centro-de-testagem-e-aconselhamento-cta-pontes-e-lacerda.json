@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Pontes e Lacerda",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Pontes e Lacerda",
+  "selo": "referencia",
+  "endereco": "Av Bahia",
+  "bairro": "Centro",
+  "telefone": "(65) 3180-0038",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "9384332",
+  "lat": -15.234,
+  "lon": -59.3395,
+  "exato": true,
+  "base": true
+}

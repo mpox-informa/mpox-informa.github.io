@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Curiúva",
+  "nome": "Centro de Saúde de Curiúva",
+  "selo": "referencia",
+  "endereco": "Rua Alberto Martins, 262, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -24.0362,
+  "lon": -50.4576,
+  "exato": false,
+  "base": true
+}

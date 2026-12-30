@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Eirunepé",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Eirunepé",
+  "selo": "referencia",
+  "endereco": "Rua Padre João Hosphel",
+  "bairro": "N S Aparecida",
+  "telefone": "(97) 3481-1007",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "7520336",
+  "lat": -6.6624,
+  "lon": -69.8671,
+  "exato": true,
+  "base": true
+}

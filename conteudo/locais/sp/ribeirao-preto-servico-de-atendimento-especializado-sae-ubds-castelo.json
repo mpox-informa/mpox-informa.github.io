@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Ribeirão Preto",
+  "nome": "Serviço de Atendimento Especializado SAE Ubds Castelo",
+  "selo": "referencia",
+  "endereco": "Rua Dom Luís do Amaral Mousinho, 3300",
+  "bairro": "Castelo Branco",
+  "telefone": "(16) 3618-3439",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "0999059",
+  "lat": -21.1923,
+  "lon": -47.7771,
+  "exato": true,
+  "base": true
+}

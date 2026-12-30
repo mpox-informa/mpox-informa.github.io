@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cravinhos",
+  "nome": "Ambulatório de Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Cesário Mota, 194",
+  "bairro": "Centro",
+  "telefone": "(16) 3482-1120",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "9401563",
+  "lat": -21.3373,
+  "lon": -47.7341,
+  "exato": true,
+  "base": true
+}

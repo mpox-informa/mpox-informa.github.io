@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Caraguatatuba",
+  "nome": "UAMI Unidade Atendimento a Moléstias Infectocontagiosas",
+  "selo": "referencia",
+  "endereco": "Avenida Presidente Castelo Branco, 750",
+  "bairro": "Sumaré",
+  "telefone": "(12) 3883-1373",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2025248",
+  "lat": -23.6187,
+  "lon": -45.3998,
+  "exato": true,
+  "base": true
+}

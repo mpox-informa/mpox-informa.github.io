@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Cocalinho",
+  "nome": "SAE Serviço de Atendimento Especializado Cocalinho",
+  "selo": "referencia",
+  "endereco": "Rua Alceu Bezerra Vilarins",
+  "bairro": "Centro",
+  "telefone": "(66) 3586-1589",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "4505034",
+  "lat": -14.3947,
+  "lon": -50.9999,
+  "exato": true,
+  "base": true
+}

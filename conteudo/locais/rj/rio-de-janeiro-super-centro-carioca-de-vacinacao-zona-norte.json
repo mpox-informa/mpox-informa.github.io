@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio de Janeiro",
+  "nome": "Super Centro Carioca de Vacinação, Zona Norte",
+  "selo": "vacina",
+  "endereco": "Shopping Nova América",
+  "bairro": "Del Castilho",
+  "telefone": "",
+  "nota": "Informação de novembro. A oferta depende do estoque: confirme antes de ir.",
+  "fonte": "Secretaria de saúde",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "",
+  "lat": -22.8785,
+  "lon": -43.2716,
+  "exato": true,
+  "base": true
+}

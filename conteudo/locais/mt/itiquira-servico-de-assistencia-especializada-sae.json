@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Itiquira",
+  "nome": "Serviço de Assistência Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua Poxoreo",
+  "bairro": "Poxoreo",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "9789413",
+  "lat": -17.2053,
+  "lon": -54.1506,
+  "exato": true,
+  "base": true
+}

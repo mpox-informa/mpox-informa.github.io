@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itapira",
+  "nome": "Ambulatório de Especialidades -dst/aids",
+  "selo": "referencia",
+  "endereco": "Rua Farmaceutico José Serra, 123",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.4357,
+  "lon": -46.8224,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Nova Venécia",
+  "nome": "CTA Nova Venécia",
+  "selo": "referencia",
+  "endereco": "Rua Ibiraçú, 26",
+  "bairro": "Margareth",
+  "telefone": "(27) 3772-6884",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2022",
+  "cnes": "9301941",
+  "lat": -18.7075,
+  "lon": -40.3966,
+  "exato": true,
+  "base": true
+}

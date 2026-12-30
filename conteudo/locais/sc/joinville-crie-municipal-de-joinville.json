@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Joinville",
+  "nome": "CRIE Municipal de Joinville",
+  "selo": "referencia",
+  "endereco": "Abdon Batista, 172",
+  "bairro": "Centro",
+  "telefone": "(47) 3417-1394",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "5918928",
+  "lat": -26.3062,
+  "lon": -48.8434,
+  "exato": true,
+  "base": true
+}

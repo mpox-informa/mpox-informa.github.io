@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Santa Luzia",
+  "nome": "CTA Santa Luzia",
+  "selo": "referencia",
+  "endereco": "Rua Jabaquara, 1018",
+  "bairro": "São Benedito",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2024",
+  "cnes": "6970869",
+  "lat": -19.7655,
+  "lon": -43.8601,
+  "exato": true,
+  "base": true
+}

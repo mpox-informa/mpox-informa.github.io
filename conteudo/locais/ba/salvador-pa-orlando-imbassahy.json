@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "PA Orlando Imbassahy",
+  "selo": "exame",
+  "endereco": "Rua Tancredo Neves",
+  "bairro": "Bairro da Paz",
+  "telefone": "(71) 98791-1206",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "9729968",
+  "lat": -12.9348,
+  "lon": -38.3808,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Frederico Westphalen",
+  "nome": "Serviço de Assitencia Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Rua José Canellas, 455",
+  "bairro": "Centro",
+  "telefone": "(55) 3744-4911",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "7821182",
+  "lat": -27.3542,
+  "lon": -53.3993,
+  "exato": true,
+  "base": true
+}

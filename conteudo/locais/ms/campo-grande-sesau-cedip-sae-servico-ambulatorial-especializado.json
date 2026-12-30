@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Campo Grande",
+  "nome": "SESAU CEDIP SAE Serviço Ambulatorial Especializado",
+  "selo": "doses",
+  "endereco": "Rua dos Coqueiros",
+  "bairro": "Parque dos Novos Est",
+  "telefone": "(67) 2020-1887",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "0010405",
+  "lat": -20.411,
+  "lon": -54.5723,
+  "exato": true,
+  "base": true
+}

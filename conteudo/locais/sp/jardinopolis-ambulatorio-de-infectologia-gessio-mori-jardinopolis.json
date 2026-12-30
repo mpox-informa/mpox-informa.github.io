@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Jardinópolis",
+  "nome": "Ambulatório de Infectologia Gessio Mori Jardinópolis",
+  "selo": "referencia",
+  "endereco": "Praça Olavo Bilac, 7",
+  "bairro": "Centro",
+  "telefone": "(16) 3690-2982",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "7806566",
+  "lat": -21.0208,
+  "lon": -47.7693,
+  "exato": true,
+  "base": true
+}

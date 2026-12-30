@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Marapanim",
+  "nome": "SAE/CTA Marapanim",
+  "selo": "referencia",
+  "endereco": "Rua Diniz Botelho, 344",
+  "bairro": "São Raimundo",
+  "telefone": "(91) 93723-1388",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2024",
+  "cnes": "9777288",
+  "lat": -0.7168,
+  "lon": -47.6989,
+  "exato": true,
+  "base": true
+}

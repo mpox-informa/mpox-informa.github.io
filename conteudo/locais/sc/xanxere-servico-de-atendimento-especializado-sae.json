@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Xanxerê",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Araguaia, 235",
+  "bairro": "João Batista Tonial",
+  "telefone": "(49) 3433-6316",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "6436188",
+  "lat": -26.8792,
+  "lon": -52.3966,
+  "exato": true,
+  "base": true
+}

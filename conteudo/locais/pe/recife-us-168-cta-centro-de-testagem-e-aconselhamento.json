@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Recife",
+  "nome": "Us 168 CTA Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Largo da Santa Cruz",
+  "bairro": "Boa Vista",
+  "telefone": "(81) 3355-1514",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "0002046",
+  "lat": -8.0624,
+  "lon": -34.8902,
+  "exato": true,
+  "base": true
+}

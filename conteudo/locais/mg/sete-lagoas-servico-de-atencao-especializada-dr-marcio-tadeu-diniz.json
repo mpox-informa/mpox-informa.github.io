@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Sete Lagoas",
+  "nome": "Serviço de Atenção Especializada Dr Marcio Tadeu Diniz",
+  "selo": "referencia",
+  "endereco": "Rua Goiás, 39",
+  "bairro": "Boa Vista",
+  "telefone": "(31) 3771-1478",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "9122176",
+  "lat": -19.4627,
+  "lon": -44.2377,
+  "exato": true,
+  "base": true
+}

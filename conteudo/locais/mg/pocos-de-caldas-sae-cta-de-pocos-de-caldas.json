@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Poços de Caldas",
+  "nome": "SAE/CTA de Poços de Caldas",
+  "selo": "referencia",
+  "endereco": "Rua para, 284",
+  "bairro": "Centro",
+  "telefone": "(35) 3697-2136",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "3517454",
+  "lat": -21.7792,
+  "lon": -46.5641,
+  "exato": true,
+  "base": true
+}

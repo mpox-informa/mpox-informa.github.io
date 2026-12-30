@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Assis",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Cândido Mota, 68",
+  "bairro": "Centro",
+  "telefone": "(18) 3324-2620",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "8006539",
+  "lat": -22.6614,
+  "lon": -50.4238,
+  "exato": true,
+  "base": true
+}

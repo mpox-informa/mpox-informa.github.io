@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "São Francisco do Sul",
+  "nome": "Ambulatório de DST e AIDS",
+  "selo": "referencia",
+  "endereco": "R. Duque de Caxias, 2000, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -26.2579,
+  "lon": -48.6344,
+  "exato": false,
+  "base": true
+}

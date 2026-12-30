@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Bodocó",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Av Mal Castelo Branco, 981",
+  "bairro": "Centro",
+  "telefone": "(87) 3878-1142",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7067119",
+  "lat": -7.7793,
+  "lon": -39.9328,
+  "exato": true,
+  "base": true
+}

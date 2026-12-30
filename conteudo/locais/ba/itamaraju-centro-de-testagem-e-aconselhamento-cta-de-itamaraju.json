@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Itamaraju",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Itamaraju",
+  "selo": "doses",
+  "endereco": "Rua Paraíso Próximo ao Colégio Duque de Caxias, 50",
+  "bairro": "Centro",
+  "telefone": "(73) 3294-2737",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "6215815",
+  "lat": -17.0446,
+  "lon": -39.5319,
+  "exato": true,
+  "base": true
+}

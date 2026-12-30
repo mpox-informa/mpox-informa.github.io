@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Terra Santa",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Sete de Maio",
+  "bairro": "Cidade Nova",
+  "telefone": "(93) 3538-1198",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "7238150",
+  "lat": -2.0958,
+  "lon": -56.4882,
+  "exato": true,
+  "base": true
+}

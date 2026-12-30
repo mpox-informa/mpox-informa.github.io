@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Vicente",
+  "nome": "SAE/CTA Serviço de Atendimento Especializado São Vicente",
+  "selo": "referencia",
+  "endereco": "Av Quintino Bocaiúva, 1261",
+  "bairro": "Centro",
+  "telefone": "(13) 3569-3500",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2084775",
+  "lat": -23.9693,
+  "lon": -46.3838,
+  "exato": true,
+  "base": true
+}

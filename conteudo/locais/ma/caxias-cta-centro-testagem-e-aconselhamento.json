@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Caxias",
+  "nome": "CTA Centro Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Santo Antônio, 1264",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "2453827",
+  "lat": -4.8751,
+  "lon": -43.3707,
+  "exato": true,
+  "base": true
+}

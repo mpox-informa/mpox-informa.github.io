@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Andradas",
+  "nome": "SAE/CTA Infectologia Andradas",
+  "selo": "referencia",
+  "endereco": "Rua João Fernandes Lobo, 155",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "8611513",
+  "lat": -22.0669,
+  "lon": -46.5689,
+  "exato": true,
+  "base": true
+}

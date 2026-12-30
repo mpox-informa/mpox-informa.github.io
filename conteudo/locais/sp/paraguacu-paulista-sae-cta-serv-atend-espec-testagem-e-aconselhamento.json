@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Paraguaçu Paulista",
+  "nome": "SAE/CTA Serv Atend Espec Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Marechal Costa e Silva, 551",
+  "bairro": "Jardim Tenis Clube",
+  "telefone": "(18) 3361-9620",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "9540172",
+  "lat": -22.4126,
+  "lon": -50.5878,
+  "exato": true,
+  "base": true
+}

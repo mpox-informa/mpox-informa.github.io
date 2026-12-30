@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "TO",
+  "cidade": "Palmas",
+  "nome": "Núcleo de Assistência Henfil",
+  "selo": "doses",
+  "endereco": "108 - Norte, Alameda - 10, casa - 25",
+  "bairro": "",
+  "telefone": "",
+  "nota": "O estado aplica a vacina no SAE desta cidade. Ligue antes. Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -10.24,
+  "lon": -48.3558,
+  "exato": false,
+  "base": true
+}

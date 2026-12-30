@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Petrópolis",
+  "nome": "SAE Dra Susie a Nogueira e Ambulatório Geral de Dip",
+  "selo": "referencia",
+  "endereco": "Rua Paulino Afonso, 455",
+  "bairro": "Centro",
+  "telefone": "(24) 2246-9204",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7939892",
+  "lat": -22.5073,
+  "lon": -43.1925,
+  "exato": true,
+  "base": true
+}

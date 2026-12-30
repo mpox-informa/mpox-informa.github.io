@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "nome": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "logo": "img/marcas/unirio.webp",
+  "papel": "Parceria",
+  "url": "https://www.unirio.br/",
+  "quem_somos": false,
+  "pesquisa": true,
+  "ordem": 12
+}

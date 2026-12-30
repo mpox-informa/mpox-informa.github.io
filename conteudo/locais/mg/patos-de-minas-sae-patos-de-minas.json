@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Patos de Minas",
+  "nome": "SAE - Patos de Minas",
+  "selo": "referencia",
+  "endereco": "Rua Dr. Noé Ferreira, 121- Bela Vista",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -18.5699,
+  "lon": -46.5013,
+  "exato": false,
+  "base": true
+}

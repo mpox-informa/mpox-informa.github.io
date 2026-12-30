@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Benevides",
+  "nome": "CTA Benfica",
+  "selo": "referencia",
+  "endereco": "Rua Henry Oliveira",
+  "bairro": "Benfica",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "0892033",
+  "lat": -1.31,
+  "lon": -48.303,
+  "exato": true,
+  "base": true
+}

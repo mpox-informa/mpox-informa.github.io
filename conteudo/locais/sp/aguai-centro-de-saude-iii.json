@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Aguaí",
+  "nome": "Centro de Saúde III",
+  "selo": "referencia",
+  "endereco": "Rua Almirante Tamandaré, 519, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.0572,
+  "lon": -46.9735,
+  "exato": false,
+  "base": true
+}

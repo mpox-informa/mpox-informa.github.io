@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "São Félix do Xingu",
+  "nome": "SAE/CTA Serviço de Assistência Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Fortaleza, 3346",
+  "bairro": "São José",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6129072",
+  "lat": -6.6384,
+  "lon": -51.9858,
+  "exato": true,
+  "base": true
+}

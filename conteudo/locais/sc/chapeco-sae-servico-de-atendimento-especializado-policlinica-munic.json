@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Chapecó",
+  "nome": "SAE Serviço de Atendimento Especializado Policlínica Munic",
+  "selo": "referencia",
+  "endereco": "Rua Jorge Lacerda, 75",
+  "bairro": "Centro",
+  "telefone": "(49) 3331-2514",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2025",
+  "cnes": "3378403",
+  "lat": -27.104,
+  "lon": -52.6161,
+  "exato": true,
+  "base": true
+}

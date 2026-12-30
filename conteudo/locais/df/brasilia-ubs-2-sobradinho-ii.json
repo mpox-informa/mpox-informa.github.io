@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "UBS 2 Sobradinho II",
+  "selo": "vacina",
+  "endereco": "Rodovia DF 420, ao lado da UPA",
+  "bairro": "Sobradinho II",
+  "telefone": "(61) 3449-5679",
+  "nota": "A secretaria chama quem tem direito. Você também pode ir para saber como agendar. Segunda, quarta e sexta, 8h às 12h.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "7368895",
+  "lat": -15.639,
+  "lon": -47.8198,
+  "exato": true,
+  "base": true
+}

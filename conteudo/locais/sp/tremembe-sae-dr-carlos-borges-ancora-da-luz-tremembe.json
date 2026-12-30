@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Tremembé",
+  "nome": "SAE Dr Carlos Borges Ancora da Luz Tremembé",
+  "selo": "referencia",
+  "endereco": "Ismael Dias da Silva, 680",
+  "bairro": "Centro",
+  "telefone": "(12) 3607-1000",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7247907",
+  "lat": -22.9616,
+  "lon": -45.5457,
+  "exato": true,
+  "base": true
+}

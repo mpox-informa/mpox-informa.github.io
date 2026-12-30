@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Várzea Paulista",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Avenida Eduardo de Castro, 65",
+  "bairro": "Centro",
+  "telefone": "(11) 4596-5130",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "5932173",
+  "lat": -23.2121,
+  "lon": -46.8309,
+  "exato": true,
+  "base": true
+}

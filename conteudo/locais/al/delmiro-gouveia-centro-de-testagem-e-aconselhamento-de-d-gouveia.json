@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AL",
+  "cidade": "Delmiro Gouveia",
+  "nome": "Centro de Testagem e Aconselhamento de D Gouveia",
+  "selo": "referencia",
+  "endereco": "Rua G, 80",
+  "bairro": "Eldorado",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "3005941",
+  "lat": -9.3877,
+  "lon": -38.0132,
+  "exato": true,
+  "base": true
+}

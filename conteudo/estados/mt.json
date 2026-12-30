@@ -1,0 +1,18 @@
+{
+  "uf": "MT",
+  "nome": "Mato Grosso",
+  "em": "em",
+  "populacao": 3950330,
+  "ministerio": 10,
+  "secretaria": {
+    "casos": 7,
+    "data": "2026-12-15",
+    "fonte": "Muvuca Popular, citando a SES-MT",
+    "url": "https://www.muvucapopular.com.br/2026/12/23/casos-de-mpox-chegam-a-nove-em-mato-grosso-e-ministerio-da-saude-reforca-alerta-para-festas-de-fim-de-ano/",
+    "oficial": false
+  },
+  "vacina": null,
+  "teste": null,
+  "site": "https://www.saude.mt.gov.br/",
+  "link": null
+}

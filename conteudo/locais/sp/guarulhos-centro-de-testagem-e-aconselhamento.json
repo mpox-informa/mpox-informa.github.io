@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Guarulhos",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Avenida Tiradentes, 2529",
+  "bairro": "Paraventi",
+  "telefone": "(11) 2421-0649",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6811221",
+  "lat": -23.4586,
+  "lon": -46.5211,
+  "exato": true,
+  "base": true
+}

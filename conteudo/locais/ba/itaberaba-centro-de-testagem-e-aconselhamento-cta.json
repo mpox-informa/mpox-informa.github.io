@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Itaberaba",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "doses",
+  "endereco": "Av Rio Branco, 142",
+  "bairro": "Centro",
+  "telefone": "(75) 3251-1324",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "5890268",
+  "lat": -12.5242,
+  "lon": -40.3059,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UBS Ministro Alkimin",
+  "selo": "exame",
+  "endereco": "Rua Lopes Trovão",
+  "bairro": "Massaranduba",
+  "telefone": "(71) 3202-0641",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0004219",
+  "lat": -12.928,
+  "lon": -38.4991,
+  "exato": true,
+  "base": true
+}

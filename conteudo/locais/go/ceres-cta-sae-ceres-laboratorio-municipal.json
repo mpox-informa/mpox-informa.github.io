@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Ceres",
+  "nome": "CTA/SAE - Ceres / Laboratório Municipal",
+  "selo": "referencia",
+  "endereco": "Rua 31 - Quadra 11ASetor Vila Nova",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -15.3061,
+  "lon": -49.6,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Apucarana",
+  "nome": "Núcleo de Aconselhamento Testagem e Tratamento",
+  "selo": "doses",
+  "endereco": "Jamil Soni",
+  "bairro": "Centro",
+  "telefone": "(43) 3901-1066",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "3243788",
+  "lat": -23.5472,
+  "lon": -51.4622,
+  "exato": true,
+  "base": true
+}

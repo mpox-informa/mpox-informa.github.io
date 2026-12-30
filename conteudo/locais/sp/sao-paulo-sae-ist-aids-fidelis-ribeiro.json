@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Fidélis Ribeiro",
+  "selo": "vacina",
+  "endereco": "Rua Peixoto, 100",
+  "bairro": "Ponte Rasa",
+  "telefone": "(11) 5237-8932",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2752123",
+  "lat": -23.548,
+  "lon": -46.6361,
+  "exato": true,
+  "base": true
+}

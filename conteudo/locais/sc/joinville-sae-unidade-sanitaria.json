@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Joinville",
+  "nome": "SAE Unidade Sanitária",
+  "selo": "referencia",
+  "endereco": "Rua Abdon Batista, 172",
+  "bairro": "Centro",
+  "telefone": "(47) 3417-1394",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2511444",
+  "lat": -26.306,
+  "lon": -48.8434,
+  "exato": true,
+  "base": true
+}

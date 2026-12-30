@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Vilhena",
+  "nome": "CRIE Vilhena",
+  "selo": "referencia",
+  "endereco": "Avenida Rony de Castro Pereira",
+  "bairro": "Jardim América",
+  "telefone": "(69) 98119-4672",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "3839230",
+  "lat": -12.7367,
+  "lon": -60.1386,
+  "exato": true,
+  "base": true
+}

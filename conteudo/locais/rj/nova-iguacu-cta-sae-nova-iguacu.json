@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Nova Iguaçu",
+  "nome": "CTA/SAE - Nova Iguaçu",
+  "selo": "referencia",
+  "endereco": "Rua Bernardino de Melo, 1.895, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.7556,
+  "lon": -43.4603,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Curuá",
+  "nome": "Centro de Testagem e Aconselhamento de Curuá",
+  "selo": "referencia",
+  "endereco": "Rua Prof Zuleide Garcia",
+  "bairro": "Santa Terezinha",
+  "telefone": "(93) 3563-1259",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "7441037",
+  "lat": -1.888,
+  "lon": -55.1169,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Guarapari",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Horacio Santana, 279",
+  "bairro": "Parque Areia Preta",
+  "telefone": "(27) 3262-8623",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "5078636",
+  "lat": -20.6732,
+  "lon": -40.504,
+  "exato": true,
+  "base": true
+}

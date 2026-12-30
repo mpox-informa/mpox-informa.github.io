@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Pedreiras",
+  "nome": "Centro de Testagem e Aconselhamento em IST HIV AIDS CTA",
+  "selo": "referencia",
+  "endereco": "Rua Ciro Rego",
+  "bairro": "Centro",
+  "telefone": "(99) 3642-3322",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2025",
+  "cnes": "7210566",
+  "lat": -4.5697,
+  "lon": -44.6048,
+  "exato": true,
+  "base": true
+}

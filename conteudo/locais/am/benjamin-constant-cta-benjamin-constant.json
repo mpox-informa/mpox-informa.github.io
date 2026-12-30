@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Benjamin Constant",
+  "nome": "CTA Benjamin Constant",
+  "selo": "referencia",
+  "endereco": "Avenida 21 de Abril",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2023",
+  "cnes": "9857044",
+  "lat": -4.3758,
+  "lon": -70.0311,
+  "exato": true,
+  "base": true
+}

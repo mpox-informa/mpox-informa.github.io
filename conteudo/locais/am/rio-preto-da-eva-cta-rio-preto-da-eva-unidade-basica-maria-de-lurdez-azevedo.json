@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Rio Preto da Eva",
+  "nome": "CTA Rio Preto da Eva - Unidade Básica Maria de Lurdez Azevedo",
+  "selo": "referencia",
+  "endereco": "Rua Governador Gilberto Mestrinho, nº 17 - Bairro Segunda Etapa",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -2.7045,
+  "lon": -59.6858,
+  "exato": false,
+  "base": true
+}

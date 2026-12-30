@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Rondonópolis",
+  "nome": "SAE Abel Cristian Rodrigues de Melo Rondonópolis",
+  "selo": "referencia",
+  "endereco": "Rua Pedro Guimarães, 1134",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "6392946",
+  "lat": -16.4586,
+  "lon": -54.6329,
+  "exato": true,
+  "base": true
+}

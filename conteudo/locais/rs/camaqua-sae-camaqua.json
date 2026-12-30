@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Camaquã",
+  "nome": "SAE Camaquã",
+  "selo": "referencia",
+  "endereco": "Bernardo Vieira Dias, 485",
+  "bairro": "Olaria",
+  "telefone": "(51) 3671-4840",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9323864",
+  "lat": -30.8509,
+  "lon": -51.802,
+  "exato": true,
+  "base": true
+}

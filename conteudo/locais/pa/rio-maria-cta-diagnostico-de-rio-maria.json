@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Rio Maria",
+  "nome": "CTA Diagnóstico de Rio Maria",
+  "selo": "referencia",
+  "endereco": "Avenida 08, 341",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2024",
+  "cnes": "9545417",
+  "lat": -7.3167,
+  "lon": -50.0461,
+  "exato": true,
+  "base": true
+}

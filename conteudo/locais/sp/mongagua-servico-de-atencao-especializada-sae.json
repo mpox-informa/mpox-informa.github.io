@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Mongaguá",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Capitão Balduino, 114",
+  "bairro": "Centro",
+  "telefone": "(13) 3507-1148",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6717047",
+  "lat": -24.095,
+  "lon": -46.6189,
+  "exato": true,
+  "base": true
+}

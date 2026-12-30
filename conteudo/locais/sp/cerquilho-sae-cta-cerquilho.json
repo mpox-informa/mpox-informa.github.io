@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cerquilho",
+  "nome": "SAE/CTA Cerquilho",
+  "selo": "referencia",
+  "endereco": "Rua do Machado, 222",
+  "bairro": "Centro",
+  "telefone": "(15) 3384-3018",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "4211499",
+  "lat": -23.1527,
+  "lon": -47.7454,
+  "exato": true,
+  "base": true
+}

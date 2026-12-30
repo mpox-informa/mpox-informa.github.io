@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Marcelândia",
+  "nome": "SAE Serviço de Atendimento Especializado DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua José Severino de Moura, 480",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "9926267",
+  "lat": -11.133,
+  "lon": -54.596,
+  "exato": true,
+  "base": true
+}

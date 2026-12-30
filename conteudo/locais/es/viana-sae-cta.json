@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Viana",
+  "nome": "SAE/CTA",
+  "selo": "referencia",
+  "endereco": "Rua Resplendor, 262",
+  "bairro": "Canaã",
+  "telefone": "(27) 99707-9099",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "5467985",
+  "lat": -20.3608,
+  "lon": -40.4368,
+  "exato": true,
+  "base": true
+}

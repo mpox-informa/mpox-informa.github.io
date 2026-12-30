@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Buritis",
+  "nome": "SAE/CTA de Buritis",
+  "selo": "referencia",
+  "endereco": "Rua Ibiara, 1534",
+  "bairro": "Setr 03",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "5640520",
+  "lat": -10.2087,
+  "lon": -63.8278,
+  "exato": true,
+  "base": true
+}

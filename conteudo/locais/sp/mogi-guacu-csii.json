@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Mogi Guaçu",
+  "nome": "Csii",
+  "selo": "referencia",
+  "endereco": "Rua Isalino Lealdini, s/n",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.3675,
+  "lon": -46.9428,
+  "exato": false,
+  "base": true
+}

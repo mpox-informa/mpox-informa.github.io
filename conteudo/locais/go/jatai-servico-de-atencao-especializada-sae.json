@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Jataí",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Capitão Serafim de Barros, 2256",
+  "bairro": "Jardim Rio Claro",
+  "telefone": "(64) 3631-0390",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "3638111",
+  "lat": -17.897,
+  "lon": -51.7274,
+  "exato": true,
+  "base": true
+}

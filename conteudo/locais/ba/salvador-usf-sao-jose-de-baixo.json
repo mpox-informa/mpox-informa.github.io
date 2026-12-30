@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF São José de Baixo",
+  "selo": "exame",
+  "endereco": "Rua Rodovia Sambra",
+  "bairro": "Lobato",
+  "telefone": "(71) 3202-0645",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6388892",
+  "lat": -13.0153,
+  "lon": -38.4881,
+  "exato": true,
+  "base": true
+}

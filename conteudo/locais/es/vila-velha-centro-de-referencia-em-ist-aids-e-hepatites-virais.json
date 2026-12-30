@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Vila Velha",
+  "nome": "Centro de Referência em IST AIDS e Hepatites Virais",
+  "selo": "referencia",
+  "endereco": "Rua Castelo Branco, 1803",
+  "bairro": "Centro",
+  "telefone": "(27) 3139-9151",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6760953",
+  "lat": -20.3329,
+  "lon": -40.2972,
+  "exato": true,
+  "base": true
+}

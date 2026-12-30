@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Caratinga",
+  "nome": "Serviço de Atenção Especiliazada SAE",
+  "selo": "referencia",
+  "endereco": "Praça Cel Rafael da Silva Araújo, 40",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "9695052",
+  "lat": -19.7804,
+  "lon": -42.1371,
+  "exato": true,
+  "base": true
+}

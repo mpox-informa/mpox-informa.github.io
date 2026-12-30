@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Primavera do Leste",
+  "nome": "SAE/CTA Primavera do Leste",
+  "selo": "referencia",
+  "endereco": "Rua São Bernardo do Campo, 431",
+  "bairro": "Primavera I",
+  "telefone": "(66) 99901-8154",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6845649",
+  "lat": -15.5512,
+  "lon": -54.2992,
+  "exato": true,
+  "base": true
+}

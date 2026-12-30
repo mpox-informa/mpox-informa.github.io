@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Anápolis",
+  "nome": "SAE Anápolis Programa IST",
+  "selo": "referencia",
+  "endereco": "Avenida São Francisco, 810",
+  "bairro": "Jundiaí",
+  "telefone": "(62) 99966-3267",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "4806514",
+  "lat": -16.3382,
+  "lon": -48.9443,
+  "exato": true,
+  "base": true
+}

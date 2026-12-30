@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Dracena",
+  "nome": "Centro de Saúde I -dr. Takashi Enokibara",
+  "selo": "referencia",
+  "endereco": "Rua Espirito Santo, 135, Metrópole",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.4843,
+  "lon": -51.535,
+  "exato": false,
+  "base": true
+}

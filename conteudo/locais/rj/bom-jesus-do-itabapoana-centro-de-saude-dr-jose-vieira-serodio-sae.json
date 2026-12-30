@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Bom Jesus do Itabapoana",
+  "nome": "Centro de Saúde Dr. José Vieira Seródio - SAE",
+  "selo": "referencia",
+  "endereco": "RUA FILOMENA FIRILO 50, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.1449,
+  "lon": -41.6822,
+  "exato": false,
+  "base": true
+}

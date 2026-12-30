@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Maringá",
+  "nome": "Serviço de Assistência Especializada",
+  "selo": "doses",
+  "endereco": "Rua Tabaetê, 430",
+  "bairro": "Jd Tabaetê",
+  "telefone": "",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "3995682",
+  "lat": -23.4453,
+  "lon": -51.9291,
+  "exato": true,
+  "base": true
+}

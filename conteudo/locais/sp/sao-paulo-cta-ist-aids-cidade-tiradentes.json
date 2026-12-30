@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS Cidade Tiradentes",
+  "selo": "referencia",
+  "endereco": "Rua Milagre dos Peixes, 357",
+  "bairro": "Conjunto Habitaciona",
+  "telefone": "(11) 5237-8586",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "3009769",
+  "lat": -23.5683,
+  "lon": -46.4097,
+  "exato": true,
+  "base": true
+}

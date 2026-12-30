@@ -1,0 +1,28 @@
+{
+  "uf": "RS",
+  "nome": "Rio Grande do Sul",
+  "em": "no",
+  "populacao": 11233317,
+  "ministerio": 69,
+  "secretaria": {
+    "casos": 53,
+    "data": "2026-12-21",
+    "fonte": "Secretaria da Saúde do RS",
+    "url": "https://saude.rs.gov.br/casos-mpox",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "Em Porto Alegre, a vacina é para pessoas com HIV e CD4 abaixo de 200, contatos de alto risco encaminhados pela Vigilância e quem precisa da segunda dose. Não há atendimento por livre demanda, então confirme antes de ir. Em Caxias do Sul, não havia doses em 22/12.",
+    "locais": [],
+    "data": "2026-12-29",
+    "fonte": "Prefeitura de Porto Alegre",
+    "url": "https://prefeitura.poa.br/sms/noticias/saude-amplia-publico-apto-receber-vacina-contra-mpox-na-capital",
+    "nivel": "oficial"
+  },
+  "teste": null,
+  "site": "https://saude.rs.gov.br/",
+  "link": {
+    "texto": "Página de casos da secretaria",
+    "url": "https://saude.rs.gov.br/casos-mpox"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Tucumã",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Av Brasil",
+  "bairro": "Tapajos",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "3267679",
+  "lat": -6.7576,
+  "lon": -51.1456,
+  "exato": true,
+  "base": true
+}

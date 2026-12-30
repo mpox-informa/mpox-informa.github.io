@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Colatina",
+  "nome": "SAE/CTA Colatina",
+  "selo": "referencia",
+  "endereco": "Rua Aroldo Antolini, 134",
+  "bairro": "Esplanada",
+  "telefone": "(27) 3177-7113",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2025",
+  "cnes": "5326621",
+  "lat": -19.5372,
+  "lon": -40.6298,
+  "exato": true,
+  "base": true
+}

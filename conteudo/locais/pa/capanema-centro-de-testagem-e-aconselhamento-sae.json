@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Capanema",
+  "nome": "Centro de Testagem e Aconselhamento SAE",
+  "selo": "referencia",
+  "endereco": "Passagem Felipe Silva, 192",
+  "bairro": "Centro",
+  "telefone": "(91) 3462-1696",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "6324355",
+  "lat": -1.1943,
+  "lon": -47.1732,
+  "exato": true,
+  "base": true
+}

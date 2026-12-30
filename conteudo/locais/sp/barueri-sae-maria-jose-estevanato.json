@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Barueri",
+  "nome": "SAE Maria José Estevanato",
+  "selo": "referencia",
+  "endereco": "Rua Padre Donizete Tavares de Lima, 74",
+  "bairro": "Vila São Francisco",
+  "telefone": "(11) 4198-8377",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "3040623",
+  "lat": -23.5108,
+  "lon": -46.8814,
+  "exato": true,
+  "base": true
+}

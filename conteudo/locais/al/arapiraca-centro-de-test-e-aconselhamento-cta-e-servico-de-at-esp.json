@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AL",
+  "cidade": "Arapiraca",
+  "nome": "Centro de Test e Aconselhamento CTA e Serviço de At Esp",
+  "selo": "doses",
+  "endereco": "Rua Padre Cícero, 51",
+  "bairro": "Centro",
+  "telefone": "(82) 99647-7567",
+  "nota": "Em Alagoas, os SAE vacinam e chamam os próprios pacientes. Fale com o serviço que acompanha você.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "5183529",
+  "lat": -9.753,
+  "lon": -36.6646,
+  "exato": true,
+  "base": true
+}

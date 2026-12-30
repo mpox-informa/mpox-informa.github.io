@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Ferraz de Vasconcelos",
+  "nome": "SAE Ferraz de Vasconcelos",
+  "selo": "referencia",
+  "endereco": "Rua Estado de Santa Catarina, 32",
+  "bairro": "Vila Romanopolis",
+  "telefone": "(11) 4679-1961",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "6249434",
+  "lat": -23.5425,
+  "lon": -46.366,
+  "exato": true,
+  "base": true
+}

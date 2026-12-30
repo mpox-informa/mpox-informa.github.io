@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Timóteo",
+  "nome": "Centro de Testagem e Aconselhamento de Timóteo",
+  "selo": "referencia",
+  "endereco": "Avenida Vinte, 136",
+  "bairro": "Olaria",
+  "telefone": "(31) 99872-9215",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "4124189",
+  "lat": -19.5462,
+  "lon": -42.6375,
+  "exato": true,
+  "base": true
+}

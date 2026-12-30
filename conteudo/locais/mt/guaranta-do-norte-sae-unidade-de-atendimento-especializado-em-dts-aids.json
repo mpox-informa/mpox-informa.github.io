@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Guarantã do Norte",
+  "nome": "SAE Unidade de Atendimento Especializado em Dts AIDS",
+  "selo": "referencia",
+  "endereco": "Avenida Guarantã II",
+  "bairro": "Cidade Novo",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "4847962",
+  "lat": -9.955,
+  "lon": -54.916,
+  "exato": true,
+  "base": true
+}

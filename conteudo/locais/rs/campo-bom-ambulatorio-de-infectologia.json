@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Campo Bom",
+  "nome": "Ambulatório de Infectologia",
+  "selo": "referencia",
+  "endereco": "Carlos Cerino Feltes, 338",
+  "bairro": "Centro",
+  "telefone": "(51) 3598-8600",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6430570",
+  "lat": -29.6815,
+  "lon": -51.0591,
+  "exato": true,
+  "base": true
+}

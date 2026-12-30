@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Ruy Barbosa",
+  "nome": "SAE Ruy Barbosa",
+  "selo": "referencia",
+  "endereco": "Goiás",
+  "bairro": "Nova Brasília",
+  "telefone": "(75) 3252-1778",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7782926",
+  "lat": -12.2814,
+  "lon": -40.4956,
+  "exato": true,
+  "base": true
+}

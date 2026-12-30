@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "pergunta": "A vacina protege totalmente?",
+  "resposta": "Não. Segundo a OMS, duas doses reduzem em cerca de 82% a chance de ter mpox, e uma dose, em cerca de 76%. A proteção máxima vem duas semanas depois da segunda dose.",
+  "grupo": "Vacina",
+  "fonte": "",
+  "url": "",
+  "ordem": 26,
+  "base": true
+}

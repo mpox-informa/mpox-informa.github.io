@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AL",
+  "cidade": "São Luís do Quitunde",
+  "nome": "CTA de São Luís do Quitunde",
+  "selo": "referencia",
+  "endereco": "Rua Dr Fernnando Sarmento Lins",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "4035453",
+  "lat": -9.318,
+  "lon": -35.561,
+  "exato": true,
+  "base": true
+}

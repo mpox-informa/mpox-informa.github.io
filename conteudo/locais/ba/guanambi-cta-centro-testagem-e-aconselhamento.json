@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Guanambi",
+  "nome": "CTA Centro Testagem e Aconselhamento",
+  "selo": "doses",
+  "endereco": "Avenida Barão do Rio Branco, 533",
+  "bairro": "Centro",
+  "telefone": "(77) 3451-8728",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "5486912",
+  "lat": -14.2218,
+  "lon": -42.7767,
+  "exato": true,
+  "base": true
+}

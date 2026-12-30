@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Barreiras",
+  "nome": "CTA Serviço Ambulatorial Especializado Edgard Pita",
+  "selo": "doses",
+  "endereco": "Rua Sergipe, 1303",
+  "bairro": "Morada Nobre",
+  "telefone": "(77) 3613-9745",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "5601118",
+  "lat": -12.1346,
+  "lon": -45.0162,
+  "exato": true,
+  "base": true
+}

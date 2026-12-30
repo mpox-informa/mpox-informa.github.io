@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Barra de São Francisco",
+  "nome": "CTA Barra de São Francisco",
+  "selo": "referencia",
+  "endereco": "Coronel Djalma Borges",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "9226753",
+  "lat": -18.757,
+  "lon": -40.8901,
+  "exato": true,
+  "base": true
+}

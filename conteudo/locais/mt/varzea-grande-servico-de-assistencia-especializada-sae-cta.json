@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Várzea Grande",
+  "nome": "Serviço de Assistência Especializada SAE CTA",
+  "selo": "referencia",
+  "endereco": "Rua Benedito Curvo",
+  "bairro": "Costa Verde",
+  "telefone": "(65) 3688-3646",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "3589986",
+  "lat": -15.6832,
+  "lon": -56.1134,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AP",
+  "cidade": "Macapá",
+  "nome": "CTA Cabralzinho/Macapá - UBS Cabralzinho",
+  "selo": "referencia",
+  "endereco": "Travessa Campo Belo, 91, Conj. Cabralzinho",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": 0.0349,
+  "lon": -51.0694,
+  "exato": false,
+  "base": true
+}

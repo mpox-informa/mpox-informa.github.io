@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Poá",
+  "nome": "SAE Poa",
+  "selo": "referencia",
+  "endereco": "Rua Marquesa de Santos, 186",
+  "bairro": "Jardim Medina",
+  "telefone": "(11) 4636-3875",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7666519",
+  "lat": -23.5149,
+  "lon": -46.3469,
+  "exato": true,
+  "base": true
+}

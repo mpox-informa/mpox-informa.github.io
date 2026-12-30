@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São João da Boa Vista",
+  "nome": "Ambulatório SAE São João da Boa Vista",
+  "selo": "referencia",
+  "endereco": "Rua Jarbas Amaral de Carvalho, 115",
+  "bairro": "Jardim Progresso",
+  "telefone": "(19) 3633-7405",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "5416981",
+  "lat": -21.992,
+  "lon": -46.779,
+  "exato": true,
+  "base": true
+}

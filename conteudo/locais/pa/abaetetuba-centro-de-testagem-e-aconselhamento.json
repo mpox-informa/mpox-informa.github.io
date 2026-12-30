@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Abaetetuba",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Av 15 de Agosto",
+  "bairro": "Centro",
+  "telefone": "(91) 3751-2003",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "3097730",
+  "lat": -1.7222,
+  "lon": -48.8891,
+  "exato": true,
+  "base": true
+}

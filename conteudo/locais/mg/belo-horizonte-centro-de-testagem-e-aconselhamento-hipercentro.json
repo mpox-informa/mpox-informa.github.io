@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "nome": "Centro de Testagem e Aconselhamento Hipercentro",
+  "selo": "referencia",
+  "endereco": "Rua dos Caetés, 466",
+  "bairro": "Centro",
+  "telefone": "(31) 3277-7007",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "9140204",
+  "lat": -19.9165,
+  "lon": -43.9383,
+  "exato": true,
+  "base": true
+}

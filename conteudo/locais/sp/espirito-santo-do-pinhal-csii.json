@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Espírito Santo do Pinhal",
+  "nome": "Csii",
+  "selo": "referencia",
+  "endereco": "Rua Coronel Amancio Vergeuiro, s/n, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.1909,
+  "lon": -46.7477,
+  "exato": false,
+  "base": true
+}

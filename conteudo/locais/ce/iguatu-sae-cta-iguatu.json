@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Iguatu",
+  "nome": "SAE/CTA Iguatu",
+  "selo": "referencia",
+  "endereco": "Jse Mendonça",
+  "bairro": "São Sebastião",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "5557062",
+  "lat": -6.3613,
+  "lon": -39.2941,
+  "exato": true,
+  "base": true
+}

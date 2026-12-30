@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Lauro Muller",
+  "nome": "Ambulatório de Dst/hiv/aids",
+  "selo": "referencia",
+  "endereco": "R. Valdir Cotrin, s/nº, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -28.3859,
+  "lon": -49.4035,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Santana Marcos Lutemberg",
+  "selo": "vacina",
+  "endereco": "Rua Dr Luiz Lustosa da Silva, 339",
+  "bairro": "Santana",
+  "telefone": "(11) 5237-2166",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2752158",
+  "lat": -23.55,
+  "lon": -46.65,
+  "exato": true,
+  "base": true
+}

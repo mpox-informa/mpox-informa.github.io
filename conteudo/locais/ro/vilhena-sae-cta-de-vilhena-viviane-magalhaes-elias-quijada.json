@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Vilhena",
+  "nome": "SAE/CTA de Vilhena Viviane Magalhães Elias Quijada",
+  "selo": "referencia",
+  "endereco": "Rua Porto Velho, 178",
+  "bairro": "5 Bec",
+  "telefone": "(69) 3322-4216",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "3445429",
+  "lat": -12.7471,
+  "lon": -60.1297,
+  "exato": true,
+  "base": true
+}

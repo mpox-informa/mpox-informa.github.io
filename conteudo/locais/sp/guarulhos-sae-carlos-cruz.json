@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Guarulhos",
+  "nome": "SAE Carlos Cruz",
+  "selo": "referencia",
+  "endereco": "Rua Miracanga, 32",
+  "bairro": "Pq Jurema",
+  "telefone": "(11) 2498-7323",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6626645",
+  "lat": -23.4463,
+  "lon": -46.417,
+  "exato": true,
+  "base": true
+}

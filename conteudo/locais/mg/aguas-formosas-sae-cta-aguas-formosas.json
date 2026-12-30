@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Águas Formosas",
+  "nome": "SAE/CTA Águas Formosas",
+  "selo": "referencia",
+  "endereco": "Rua Joaquim Leandro, 259",
+  "bairro": "São Vicente",
+  "telefone": "(33) 3611-1470",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "2211017",
+  "lat": -17.0881,
+  "lon": -40.9375,
+  "exato": true,
+  "base": true
+}

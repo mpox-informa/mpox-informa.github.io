@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Vigia",
+  "nome": "SAE/CTA de Vigia de Nazaré",
+  "selo": "referencia",
+  "endereco": "Rua São Braz",
+  "bairro": "Arapiranga",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4088948",
+  "lat": -0.8481,
+  "lon": -48.1398,
+  "exato": true,
+  "base": true
+}

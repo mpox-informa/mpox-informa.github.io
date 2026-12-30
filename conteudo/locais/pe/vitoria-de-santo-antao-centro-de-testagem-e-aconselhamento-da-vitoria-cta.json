@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Vitória de Santo Antão",
+  "nome": "Centro de Testagem e Aconselhamento da Vitória CTA",
+  "selo": "doses",
+  "endereco": "Avenida Henrique de Holanda, 727",
+  "bairro": "Matriz",
+  "telefone": "",
+  "nota": "A cidade recebeu doses do estado. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "5308240",
+  "lat": -8.1169,
+  "lon": -35.2951,
+  "exato": true,
+  "base": true
+}

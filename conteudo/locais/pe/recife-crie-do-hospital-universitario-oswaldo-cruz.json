@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Recife",
+  "nome": "CRIE do Hospital Universitário Oswaldo Cruz",
+  "selo": "referencia",
+  "endereco": "Rua Arnobio Marques, 310",
+  "bairro": "Santo Amaro",
+  "telefone": "(81) 3184-1200",
+  "nota": "Centro de vacinas especiais do estado. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "0000477",
+  "lat": -8.0476,
+  "lon": -34.8877,
+  "exato": true,
+  "base": true
+}

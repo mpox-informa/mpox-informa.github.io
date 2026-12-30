@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Catalão",
+  "nome": "SAE/CTA Catalão",
+  "selo": "referencia",
+  "endereco": "Av 20 de Agosto, 2010",
+  "bairro": "Centro",
+  "telefone": "(64) 99216-4524",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "6903827",
+  "lat": -18.1681,
+  "lon": -47.9431,
+  "exato": true,
+  "base": true
+}

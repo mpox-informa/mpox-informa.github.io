@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Colombo",
+  "nome": "SAE/CTA",
+  "selo": "doses",
+  "endereco": "São Pedro, 880",
+  "bairro": "Fátima",
+  "telefone": "(41) 3606-0730",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "5399300",
+  "lat": -25.3616,
+  "lon": -49.1891,
+  "exato": true,
+  "base": true
+}

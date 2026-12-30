@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Tefé",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Tefé",
+  "selo": "referencia",
+  "endereco": "Rua Marechal Deodoro, 660",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "7393350",
+  "lat": -3.3492,
+  "lon": -64.7078,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Trairão",
+  "nome": "CTA de Trairão",
+  "selo": "referencia",
+  "endereco": "Travessa Carlos Furtado",
+  "bairro": "Industrial",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "9448225",
+  "lat": -4.6992,
+  "lon": -55.9948,
+  "exato": true,
+  "base": true
+}

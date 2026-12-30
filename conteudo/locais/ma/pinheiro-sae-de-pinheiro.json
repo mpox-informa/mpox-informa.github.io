@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Pinheiro",
+  "nome": "SAE de Pinheiro",
+  "selo": "referencia",
+  "endereco": "Rua Viriato Costa",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6967698",
+  "lat": -2.5209,
+  "lon": -45.0815,
+  "exato": true,
+  "base": true
+}

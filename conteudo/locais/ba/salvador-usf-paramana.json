@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Paramana",
+  "selo": "exame",
+  "endereco": "Ilha de Bom Jesus dos Passos Rua Beira Mar",
+  "bairro": "Paramana",
+  "telefone": "",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9689052",
+  "lat": -12.7607,
+  "lon": -38.641,
+  "exato": true,
+  "base": true
+}

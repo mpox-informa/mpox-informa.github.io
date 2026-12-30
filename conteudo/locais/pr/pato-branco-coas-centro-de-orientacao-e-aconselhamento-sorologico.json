@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Pato Branco",
+  "nome": "COAS - Centro de Orientação e Aconselhamento Sorológico",
+  "selo": "referencia",
+  "endereco": "Avenida Brasil 707, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -26.2292,
+  "lon": -52.6706,
+  "exato": false,
+  "base": true
+}

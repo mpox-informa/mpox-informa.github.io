@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Pelotas",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Voluntario da Pátria, 1428",
+  "bairro": "Centro",
+  "telefone": "(53) 3227-2510",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "5196604",
+  "lat": -31.7645,
+  "lon": -52.3455,
+  "exato": true,
+  "base": true
+}

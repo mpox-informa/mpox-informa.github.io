@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Santa Rita do Sapucaí",
+  "nome": "SAE/CTA",
+  "selo": "referencia",
+  "endereco": "Rua Deodato Seda, 453",
+  "bairro": "Maristela",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "4285417",
+  "lat": -22.2438,
+  "lon": -45.7094,
+  "exato": true,
+  "base": true
+}

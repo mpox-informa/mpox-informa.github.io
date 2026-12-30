@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Novo Progresso",
+  "nome": "Serviço de Assistência Especializada Amor e Vida",
+  "selo": "referencia",
+  "endereco": "Avenida para, 434",
+  "bairro": "Vista Alegre",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "6440193",
+  "lat": -7.1467,
+  "lon": -55.3813,
+  "exato": true,
+  "base": true
+}

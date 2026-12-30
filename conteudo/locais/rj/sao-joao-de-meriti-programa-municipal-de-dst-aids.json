@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "São João de Meriti",
+  "nome": "Programa Municipal de DST AIDS",
+  "selo": "referencia",
+  "endereco": "R Pastor Joaquim Rosa",
+  "bairro": "Jardim Meriti",
+  "telefone": "(21) 3755-5525",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "3939103",
+  "lat": -22.7809,
+  "lon": -43.3686,
+  "exato": true,
+  "base": true
+}

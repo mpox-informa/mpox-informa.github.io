@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Carpina",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Avenida Conselheiro João Alfredo",
+  "bairro": "Santa Cruz",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7816588",
+  "lat": -7.8472,
+  "lon": -35.2448,
+  "exato": true,
+  "base": true
+}

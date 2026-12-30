@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Coronel Fabriciano",
+  "nome": "SAE - Timóteo",
+  "selo": "referencia",
+  "endereco": "Av. Acessita, 1560 - Primavera",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -19.5179,
+  "lon": -42.6276,
+  "exato": false,
+  "base": true
+}

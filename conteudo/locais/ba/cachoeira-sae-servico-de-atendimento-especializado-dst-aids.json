@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Cachoeira",
+  "nome": "SAE Serviço de Atendimento Especializado DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Inocêncio Boaventura",
+  "bairro": "Caquende",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "9783180",
+  "lat": -12.6097,
+  "lon": -38.9601,
+  "exato": true,
+  "base": true
+}

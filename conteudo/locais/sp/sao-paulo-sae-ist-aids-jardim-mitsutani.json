@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Jardim Mitsutani",
+  "selo": "vacina",
+  "endereco": "Rua Vitório Emamuele Rossi, 97",
+  "bairro": "Jardim Bom Refúgio",
+  "telefone": "(11) 5237-5645",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2069644",
+  "lat": -23.6327,
+  "lon": -46.7757,
+  "exato": true,
+  "base": true
+}

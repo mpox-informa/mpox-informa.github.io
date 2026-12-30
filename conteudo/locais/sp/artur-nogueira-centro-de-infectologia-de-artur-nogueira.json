@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Artur Nogueira",
+  "nome": "Centro de Infectologia de Artur Nogueira",
+  "selo": "referencia",
+  "endereco": "Avenida Fernando Arens, 631",
+  "bairro": "Centro",
+  "telefone": "(19) 3827-9013",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "4385365",
+  "lat": -22.5769,
+  "lon": -47.1679,
+  "exato": true,
+  "base": true
+}

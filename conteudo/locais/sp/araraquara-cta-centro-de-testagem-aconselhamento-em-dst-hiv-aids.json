@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Araraquara",
+  "nome": "CTA Centro de Testagem Aconselhamento em DST HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Itália, 1533",
+  "bairro": "Centro",
+  "telefone": "(16) 3337-2391",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "5860059",
+  "lat": -21.7945,
+  "lon": -48.1801,
+  "exato": true,
+  "base": true
+}

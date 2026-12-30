@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio de Janeiro",
+  "nome": "Centro Especial de Vacinação Dr. Álvaro Aguiar (CEVAA)",
+  "selo": "vacina",
+  "endereco": "Rua Evaristo da Veiga, 16",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Informação de novembro. A oferta depende do estoque: confirme antes de ir.",
+  "fonte": "Secretaria de saúde",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "",
+  "lat": -22.9096,
+  "lon": -43.1764,
+  "exato": true,
+  "base": true
+}

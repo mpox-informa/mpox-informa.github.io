@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Autazes",
+  "nome": "Centro de Testagem e Aconselhamento de Autazes CTA",
+  "selo": "referencia",
+  "endereco": "Rua Júlio Lobo",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "7920423",
+  "lat": -3.5786,
+  "lon": -59.1318,
+  "exato": true,
+  "base": true
+}

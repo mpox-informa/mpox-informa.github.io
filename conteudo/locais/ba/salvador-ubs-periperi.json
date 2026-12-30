@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UBS Periperi",
+  "selo": "exame",
+  "endereco": "Rua Dom Pedro II, 8",
+  "bairro": "Periperi",
+  "telefone": "(71) 3202-0682",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2877708",
+  "lat": -12.8647,
+  "lon": -38.4723,
+  "exato": true,
+  "base": true
+}

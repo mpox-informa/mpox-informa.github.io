@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "São Luís",
+  "nome": "Centro de Testagem e Aconselhamento em DST HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Av São Sebastião",
+  "bairro": "Anil",
+  "telefone": "(98) 3212-8805",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2456826",
+  "lat": -2.5324,
+  "lon": -44.3037,
+  "exato": true,
+  "base": true
+}

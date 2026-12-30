@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Camaçari",
+  "nome": "CRES, Centro de Referência e Especialidades em Saúde",
+  "selo": "doses",
+  "endereco": "Rua Cardeal, 65",
+  "bairro": "Camaçari de Dentro",
+  "telefone": "(71) 3622-0949",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "5219345",
+  "lat": -12.6988,
+  "lon": -38.3333,
+  "exato": true,
+  "base": true
+}

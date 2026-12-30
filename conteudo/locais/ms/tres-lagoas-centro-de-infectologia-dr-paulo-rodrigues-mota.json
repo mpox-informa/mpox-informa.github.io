@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Três Lagoas",
+  "nome": "Centro de Infectologia Dr Paulo Rodrigues Mota",
+  "selo": "doses",
+  "endereco": "Rua João Silva, 86",
+  "bairro": "Centro",
+  "telefone": "(67) 99258-5635",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "6288502",
+  "lat": -20.7888,
+  "lon": -51.7095,
+  "exato": true,
+  "base": true
+}

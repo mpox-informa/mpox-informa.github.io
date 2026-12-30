@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Goiânia",
+  "nome": "Hospital Estadual da Mulher (Hemu)",
+  "selo": "vacina",
+  "endereco": "Rua R7 com Avenida Perimetral",
+  "bairro": "Oeste",
+  "telefone": "(62) 3956-2900",
+  "nota": "Ligue antes de ir.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2339196",
+  "lat": -16.6763,
+  "lon": -49.279,
+  "exato": true,
+  "base": true
+}

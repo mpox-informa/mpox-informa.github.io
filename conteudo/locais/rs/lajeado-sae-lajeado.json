@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Lajeado",
+  "nome": "SAE - Lajeado",
+  "selo": "referencia",
+  "endereco": "Rua Alberto Torres 560",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.4591,
+  "lon": -51.9644,
+  "exato": false,
+  "base": true
+}

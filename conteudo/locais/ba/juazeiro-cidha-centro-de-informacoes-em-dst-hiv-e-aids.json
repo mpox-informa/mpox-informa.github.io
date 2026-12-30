@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Juazeiro",
+  "nome": "CIDHA, Centro de Informações em DST, HIV e Aids",
+  "selo": "doses",
+  "endereco": "Avenida Carmela Dutra, 700",
+  "bairro": "Orla Angary",
+  "telefone": "(74) 3612-3750",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "2770938",
+  "lat": -9.4125,
+  "lon": -40.4965,
+  "exato": true,
+  "base": true
+}

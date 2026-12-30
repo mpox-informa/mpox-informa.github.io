@@ -1,0 +1,24 @@
+{
+  "uf": "PA",
+  "nome": "Pará",
+  "em": "no",
+  "populacao": 8756324,
+  "ministerio": 28,
+  "secretaria": null,
+  "vacina": {
+    "texto": "Em Belém, a prefeitura informou que usou todas as doses que recebeu e espera uma nova remessa. Quando há doses, a aplicação costuma ser no Centro de Testagem e Aconselhamento (CTA).",
+    "locais": [],
+    "data": "2026-12-29",
+    "fonte": "G1 Pará, no Jornal Passaporte, citando a Sesma",
+    "url": "https://www.jornalpassaporte.com.br/2026/12/29/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento/",
+    "nivel": "imprensa"
+  },
+  "teste": {
+    "texto": "Em Belém, vá primeiro a qualquer unidade municipal. Se precisar coletar o exame, ela encaminha para o Postão do Jurunas (8h às 17h), a UBS Satélite (8h às 17h) ou a UMS do Telégrafo (8h às 12h, por enquanto).",
+    "fonte": "G1 Pará, no Jornal Passaporte",
+    "url": "https://www.jornalpassaporte.com.br/2026/12/29/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento/",
+    "data": "2026-12-29"
+  },
+  "site": "https://www.saude.pa.gov.br/",
+  "link": null
+}

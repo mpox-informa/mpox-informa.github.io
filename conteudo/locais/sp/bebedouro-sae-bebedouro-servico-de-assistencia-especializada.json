@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Bebedouro",
+  "nome": "SAE Bebedouro Serviço de Assistência Especializada",
+  "selo": "referencia",
+  "endereco": "Avenida Raul Furquim, 2010",
+  "bairro": "Jardim Júlia",
+  "telefone": "(17) 3344-8101",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "3817822",
+  "lat": -20.9346,
+  "lon": -48.4979,
+  "exato": true,
+  "base": true
+}

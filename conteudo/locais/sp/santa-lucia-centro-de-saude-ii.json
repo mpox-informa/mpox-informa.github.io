@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Santa Lúcia",
+  "nome": "Centro de Saúde II",
+  "selo": "referencia",
+  "endereco": "Av. Xavier de Mendonça, 190, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.685,
+  "lon": -48.0885,
+  "exato": false,
+  "base": true
+}

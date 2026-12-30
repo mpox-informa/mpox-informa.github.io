@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Igarassu",
+  "nome": "Centro de Testagem e Aconselhamento de Igarassu",
+  "selo": "referencia",
+  "endereco": "Av Duarte Coelho, 5",
+  "bairro": "Centro",
+  "telefone": "(81) 4042-9773",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "5825407",
+  "lat": -7.8241,
+  "lon": -34.9124,
+  "exato": true,
+  "base": true
+}

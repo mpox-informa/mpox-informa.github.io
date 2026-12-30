@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Valença",
+  "nome": "Centro de Aconselhamento e Testagem de Valença Cat",
+  "selo": "referencia",
+  "endereco": "Rua Silva Jardim, 322",
+  "bairro": "Belo Horizonte",
+  "telefone": "(24) 3524-0050",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "2697025",
+  "lat": -22.2484,
+  "lon": -43.7012,
+  "exato": true,
+  "base": true
+}

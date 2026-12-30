@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Atibaia",
+  "nome": "Serviço de Atenção Especializada Atibaia",
+  "selo": "referencia",
+  "endereco": "Pc Santo Antônio, 110",
+  "bairro": "Alvinópolis",
+  "telefone": "(11) 4418-2077",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "2039745",
+  "lat": -23.1171,
+  "lon": -46.5563,
+  "exato": false,
+  "base": true
+}

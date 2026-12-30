@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Tabatinga",
+  "nome": "SAE Serviço de Atendimento Especializado em IST HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Marechal Mallet, 520",
+  "bairro": "Centro",
+  "telefone": "(97) 3412-5038",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "9613722",
+  "lat": -4.2274,
+  "lon": -69.9264,
+  "exato": true,
+  "base": true
+}

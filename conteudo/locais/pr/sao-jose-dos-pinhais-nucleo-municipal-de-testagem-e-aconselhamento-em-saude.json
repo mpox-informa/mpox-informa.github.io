@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "São José dos Pinhais",
+  "nome": "Núcleo Municipal de Testagem e Aconselhamento em Saúde",
+  "selo": "doses",
+  "endereco": "Rua Visconde do Rio Branco, 2092",
+  "bairro": "Centro",
+  "telefone": "(41) 3282-4455",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "3517993",
+  "lat": -25.5381,
+  "lon": -49.2008,
+  "exato": true,
+  "base": true
+}

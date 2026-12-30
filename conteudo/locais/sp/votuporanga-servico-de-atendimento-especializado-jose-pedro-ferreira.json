@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Votuporanga",
+  "nome": "Serviço de Atendimento Especializado José Pedro Ferreira",
+  "selo": "referencia",
+  "endereco": "Rua Paraná, 3577",
+  "bairro": "Vila Paes",
+  "telefone": "(17) 3405-1584",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "6750427",
+  "lat": -20.4157,
+  "lon": -49.9739,
+  "exato": true,
+  "base": true
+}

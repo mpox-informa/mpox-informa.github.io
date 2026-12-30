@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "PA Alfredo Bureau",
+  "selo": "exame",
+  "endereco": "Rua Jaime Sapolnik",
+  "bairro": "Boca do Rio",
+  "telefone": "(71) 3273-4699",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7033974",
+  "lat": -12.973,
+  "lon": -38.4298,
+  "exato": true,
+  "base": true
+}

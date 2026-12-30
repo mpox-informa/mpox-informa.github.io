@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Campinas",
+  "nome": "Centro de Referência DST AIDS",
+  "selo": "referencia",
+  "endereco": "R Regente Feijó, 637",
+  "bairro": "Centro",
+  "telefone": "(19) 3735-9344",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2023350",
+  "lat": -22.9088,
+  "lon": -47.0588,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Embu das Artes",
+  "nome": "SAE DST Embu das Artes",
+  "selo": "referencia",
+  "endereco": "Avenida São Paulo, 144",
+  "bairro": "Jardim Silvia",
+  "telefone": "(11) 4781-6953",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "9681035",
+  "lat": -23.6461,
+  "lon": -46.8539,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Jequié",
+  "nome": "Centro de Referência em Saúde Sexual (CATE)",
+  "selo": "doses",
+  "endereco": "Av. Otávio Mangabeira s/n - Mandacaru",
+  "bairro": "",
+  "telefone": "(73) 3527-2272",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação. O CNES mostra este serviço como desativado. Confirme na Secretaria de Saúde de Jequié para onde foi.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -13.8509,
+  "lon": -40.0877,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "São João del Rei",
+  "nome": "SAE - São João Del Rei",
+  "selo": "referencia",
+  "endereco": "Avenida Tiradentes, 136 - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.1311,
+  "lon": -44.2526,
+  "exato": false,
+  "base": true
+}

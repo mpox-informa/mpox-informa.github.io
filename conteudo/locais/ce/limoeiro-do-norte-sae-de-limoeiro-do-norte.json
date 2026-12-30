@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Limoeiro do Norte",
+  "nome": "SAE de Limoeiro do Norte",
+  "selo": "referencia",
+  "endereco": "Rua Sabino Roberto 3005 Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -5.1439,
+  "lon": -38.0847,
+  "exato": false,
+  "base": true
+}

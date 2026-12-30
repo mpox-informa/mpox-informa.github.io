@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "nome": "Universidade de São Paulo (USP), campus de Ribeirão Preto",
+  "logo": "img/marcas/usp.webp",
+  "papel": "Parceria",
+  "url": "https://www.ribeirao.usp.br/",
+  "quem_somos": false,
+  "pesquisa": true,
+  "ordem": 6
+}

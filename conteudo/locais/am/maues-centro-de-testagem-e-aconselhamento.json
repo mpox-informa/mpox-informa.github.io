@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Maués",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua Hilton Nogueira, 13",
+  "bairro": "Santa Luzia",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7312679",
+  "lat": -3.3917,
+  "lon": -57.7118,
+  "exato": true,
+  "base": true
+}

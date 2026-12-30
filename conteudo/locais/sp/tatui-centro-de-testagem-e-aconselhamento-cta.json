@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Tatuí",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Juvenal de Campos, 203",
+  "bairro": "Centro",
+  "telefone": "(15) 3259-1564",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "7044372",
+  "lat": -23.356,
+  "lon": -47.8569,
+  "exato": true,
+  "base": true
+}

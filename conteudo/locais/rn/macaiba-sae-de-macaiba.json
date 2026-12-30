@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "Macaíba",
+  "nome": "SAE de Macaíba",
+  "selo": "referencia",
+  "endereco": "Rua Campo Santo, 91",
+  "bairro": "Alfredo Mesquita",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "4314972",
+  "lat": -5.856,
+  "lon": -35.3567,
+  "exato": true,
+  "base": true
+}

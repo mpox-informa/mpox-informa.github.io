@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Manacapuru",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Paraná, 144",
+  "bairro": "Centro",
+  "telefone": "(92) 98402-1032",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "8065586",
+  "lat": -3.2983,
+  "lon": -60.6264,
+  "exato": true,
+  "base": true
+}

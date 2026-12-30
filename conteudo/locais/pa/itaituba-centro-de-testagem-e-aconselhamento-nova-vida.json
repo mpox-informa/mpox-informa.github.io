@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Itaituba",
+  "nome": "Centro de Testagem e Aconselhamento Nova Vida",
+  "selo": "referencia",
+  "endereco": "Avenida Marechal Rondon",
+  "bairro": "Boa Esperança",
+  "telefone": "(93) 3518-1659",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "3002837",
+  "lat": -4.2765,
+  "lon": -55.9906,
+  "exato": true,
+  "base": true
+}

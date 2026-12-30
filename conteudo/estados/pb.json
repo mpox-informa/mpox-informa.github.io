@@ -1,0 +1,28 @@
+{
+  "uf": "PB",
+  "nome": "Paraíba",
+  "em": "na",
+  "populacao": 4182828,
+  "ministerio": 117,
+  "secretaria": {
+    "casos": 140,
+    "data": "2026-12-28",
+    "fonte": "Governo da Paraíba",
+    "url": "https://paraiba.pb.gov.br/noticias/paraiba-recebe-nova-remessa-de-150-frascos-da-vacina-contra-a-mpox",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "São três serviços de referência: João Pessoa, Campina Grande e Patos (SAE). Confirme na página oficial qual atende o seu município.",
+    "locais": [],
+    "data": "2026-12-29",
+    "fonte": "Governo da Paraíba",
+    "url": "https://paraiba.pb.gov.br/noticias/paraiba-recebe-nova-remessa-de-150-frascos-da-vacina-contra-a-mpox",
+    "nivel": "oficial"
+  },
+  "teste": null,
+  "site": "https://paraiba.pb.gov.br/diretas/saude",
+  "link": {
+    "texto": "Boletins da secretaria",
+    "url": "https://paraiba.pb.gov.br/diretas/saude/consultas/vigilancia-em-saude/boletins-epidemiologicos"
+  }
+}

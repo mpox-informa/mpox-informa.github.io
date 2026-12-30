@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "São José de Ribamar",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) São José de Ribama",
+  "selo": "referencia",
+  "endereco": "Avenida Clodomir Cardoso, 164",
+  "bairro": "Moropoia",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "4117581",
+  "lat": -2.5517,
+  "lon": -44.0708,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Bacabal",
+  "nome": "SAE Serviço Ambulatorial Especializado",
+  "selo": "referencia",
+  "endereco": "Rua Osvaldo Cruz",
+  "bairro": "Centro",
+  "telefone": "(99) 3621-1821",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "6234615",
+  "lat": -4.2363,
+  "lon": -44.7799,
+  "exato": true,
+  "base": true
+}

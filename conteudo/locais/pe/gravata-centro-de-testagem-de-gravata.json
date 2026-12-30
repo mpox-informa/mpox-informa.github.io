@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Gravatá",
+  "nome": "Centro de Testagem de Gravatá",
+  "selo": "doses",
+  "endereco": "Rua Santo Antônio, 30",
+  "bairro": "Bairro Prado",
+  "telefone": "",
+  "nota": "A cidade recebeu doses do estado. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2021",
+  "cnes": "0754048",
+  "lat": -8.2039,
+  "lon": -35.5643,
+  "exato": true,
+  "base": true
+}

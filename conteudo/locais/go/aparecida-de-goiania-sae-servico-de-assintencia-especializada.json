@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Aparecida de Goiânia",
+  "nome": "SAE Serviço de Assintencia Especializada",
+  "selo": "referencia",
+  "endereco": "Av das Nações",
+  "bairro": "Vera Cruz",
+  "telefone": "(62) 3545-1143",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2024",
+  "cnes": "9596348",
+  "lat": -16.8327,
+  "lon": -49.2462,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS M Boi Mirim",
+  "selo": "vacina",
+  "endereco": "Rua Deocleciano de Oliveira Filho, 670",
+  "bairro": "Pq Sto Antônio",
+  "telefone": "(11) 5108-7311",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "7311176",
+  "lat": -23.6695,
+  "lon": -46.7563,
+  "exato": true,
+  "base": true
+}

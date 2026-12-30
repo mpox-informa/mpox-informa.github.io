@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Tramandaí",
+  "nome": "Posto de Atendimento Integrado",
+  "selo": "referencia",
+  "endereco": "Av. da Igreja 346, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.9841,
+  "lon": -50.1322,
+  "exato": false,
+  "base": true
+}

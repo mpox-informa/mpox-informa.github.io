@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "São Luís",
+  "nome": "Centro de Testagem e Aconselhamento em DST Aih AIDS",
+  "selo": "referencia",
+  "endereco": "Prca São Roque",
+  "bairro": "Lira",
+  "telefone": "(98) 3212-8380",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2455811",
+  "lat": -2.5358,
+  "lon": -44.3031,
+  "exato": true,
+  "base": true
+}

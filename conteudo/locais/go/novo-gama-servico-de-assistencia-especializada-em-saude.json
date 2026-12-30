@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Novo Gama",
+  "nome": "Serviço de Assistência Especializada em Saúde",
+  "selo": "referencia",
+  "endereco": "Conjunto 2hi Rua 30, 14",
+  "bairro": "Novo Gama",
+  "telefone": "(61) 3628-1077",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "9222006",
+  "lat": -16.0561,
+  "lon": -48.0337,
+  "exato": true,
+  "base": true
+}

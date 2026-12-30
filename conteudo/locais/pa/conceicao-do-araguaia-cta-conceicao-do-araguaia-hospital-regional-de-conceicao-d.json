@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Conceição do Araguaia",
+  "nome": "CTA Conceição do Araguaia - Hospital Regional de Conceição do Araguaia",
+  "selo": "referencia",
+  "endereco": "Trav. Pará, 840, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -8.2614,
+  "lon": -49.2689,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itapevi",
+  "nome": "SAE Serviço de Atendimento de Especialidades",
+  "selo": "referencia",
+  "endereco": "Rua Professor Dimaraes Antônio Sandei, 1231",
+  "bairro": "Cidade da Saúde",
+  "telefone": "(11) 4205-4700",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7240805",
+  "lat": -23.5364,
+  "lon": -46.9403,
+  "exato": true,
+  "base": true
+}

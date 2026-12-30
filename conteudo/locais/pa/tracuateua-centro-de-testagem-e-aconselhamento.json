@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Tracuateua",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Avenida Maria Nogueira",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2023",
+  "cnes": "6338542",
+  "lat": -1.072,
+  "lon": -46.897,
+  "exato": true,
+  "base": true
+}

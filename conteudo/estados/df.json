@@ -1,0 +1,28 @@
+{
+  "uf": "DF",
+  "nome": "Distrito Federal",
+  "em": "no",
+  "populacao": 3009996,
+  "ministerio": 155,
+  "secretaria": {
+    "casos": 171,
+    "data": "2026-12-22",
+    "fonte": "Secretaria de Saúde do DF",
+    "url": "https://www.saude.df.gov.br/w/saude-amplia-locais-de-vacinacao-contra-mpox",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "A secretaria chama quem tem direito, e quem se encaixa também pode procurar um dos locais para saber como agendar. Hoje a vacina é para pessoas vivendo com HIV ou aids, de 18 anos ou mais, com CD4 abaixo de 200. Em 31/12, só até 13h30. Não há vacinação de 1 a 3 de janeiro.",
+    "locais": [],
+    "data": "2026-12-28",
+    "fonte": "Secretaria de Saúde do DF",
+    "url": "https://www.saude.df.gov.br/pt/vacinacao-mpox",
+    "nivel": "oficial"
+  },
+  "teste": null,
+  "site": "https://www.saude.df.gov.br/",
+  "link": {
+    "texto": "Vacinação contra mpox no DF",
+    "url": "https://www.saude.df.gov.br/vacinacao-mpox"
+  }
+}

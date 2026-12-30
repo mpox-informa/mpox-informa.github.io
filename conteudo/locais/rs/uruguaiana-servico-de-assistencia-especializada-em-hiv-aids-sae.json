@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Uruguaiana",
+  "nome": "Serviço de Assistência Especializada em HIV AIDS SAE",
+  "selo": "referencia",
+  "endereco": "Presidente Vargas, 2990",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7265212",
+  "lat": -29.7584,
+  "lon": -57.0827,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Biguaçu",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Biguaçu",
+  "selo": "referencia",
+  "endereco": "Rua Vereador Emídio Amorim Veríssimo, 114",
+  "bairro": "Praia João Rosa",
+  "telefone": "(48) 3039-8452",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "9035141",
+  "lat": -27.5042,
+  "lon": -48.6445,
+  "exato": true,
+  "base": true
+}

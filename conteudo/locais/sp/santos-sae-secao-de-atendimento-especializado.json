@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Santos",
+  "nome": "SAE Secao de Atendimento Especializado",
+  "selo": "referencia",
+  "endereco": "Rua da Constituicao, 556",
+  "bairro": "Vila Mathias",
+  "telefone": "(13) 3229-8792",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "2707209",
+  "lat": -23.9484,
+  "lon": -46.3239,
+  "exato": true,
+  "base": true
+}

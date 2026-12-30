@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cruzeiro",
+  "nome": "Ambulatório de Infectologia",
+  "selo": "referencia",
+  "endereco": "Avenida Minas Gerais, 500",
+  "bairro": "II Retiro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "8095957",
+  "lat": -22.5628,
+  "lon": -44.954,
+  "exato": true,
+  "base": true
+}

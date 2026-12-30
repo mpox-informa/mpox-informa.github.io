@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Catanduva",
+  "nome": "Hospital Escola Emílio Carlos",
+  "selo": "referencia",
+  "endereco": "Rua dos Estudantes 255 Parque Iracema",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.1314,
+  "lon": -48.977,
+  "exato": false,
+  "base": true
+}

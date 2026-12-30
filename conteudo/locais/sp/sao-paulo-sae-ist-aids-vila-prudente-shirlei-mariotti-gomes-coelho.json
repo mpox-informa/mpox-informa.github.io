@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Vila Prudente Shirlei Mariotti Gomes Coelho",
+  "selo": "vacina",
+  "endereco": "Praça Centenário de Vila Prudente, 108",
+  "bairro": "Vila Prudente",
+  "telefone": "(11) 5237-8480",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7136625",
+  "lat": -23.5821,
+  "lon": -46.5827,
+  "exato": true,
+  "base": true
+}

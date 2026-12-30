@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PB",
+  "cidade": "João Pessoa",
+  "nome": "Complexo de Doenças Infectocontagiosas Clementino Fraga",
+  "selo": "referencia",
+  "endereco": "Ester Borges",
+  "bairro": "Jaguaribe",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "2399717",
+  "lat": -7.1313,
+  "lon": -34.8737,
+  "exato": true,
+  "base": true
+}

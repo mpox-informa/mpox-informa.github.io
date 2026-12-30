@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Taquaritinga",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Av Vicente José Parise, 1011",
+  "bairro": "Centro",
+  "telefone": "(16) 3253-9333",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "7481578",
+  "lat": -21.4107,
+  "lon": -48.4989,
+  "exato": true,
+  "base": true
+}

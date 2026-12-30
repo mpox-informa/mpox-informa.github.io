@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Moju",
+  "nome": "SAE/CTA Centro de Testagem e Aconselhamento de Moju",
+  "selo": "referencia",
+  "endereco": "Rua 31 de Março, 140",
+  "bairro": "Centro",
+  "telefone": "(91) 3756-1331",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2023",
+  "cnes": "2927187",
+  "lat": -1.8845,
+  "lon": -48.7665,
+  "exato": true,
+  "base": true
+}

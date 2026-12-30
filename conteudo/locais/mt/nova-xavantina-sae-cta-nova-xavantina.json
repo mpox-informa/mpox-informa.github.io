@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Nova Xavantina",
+  "nome": "SAE/CTA Nova Xavantina",
+  "selo": "referencia",
+  "endereco": "Av Expedicao Roncador Xingú, 260",
+  "bairro": "Xavantina Velha",
+  "telefone": "(66) 99682-5785",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "4236351",
+  "lat": -14.6746,
+  "lon": -52.3535,
+  "exato": true,
+  "base": true
+}

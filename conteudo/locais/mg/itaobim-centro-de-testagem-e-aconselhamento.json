@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Itaobim",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Rua São Paulo, 450",
+  "bairro": "Centro",
+  "telefone": "(33) 3734-3640",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6618065",
+  "lat": -16.5639,
+  "lon": -41.4999,
+  "exato": true,
+  "base": true
+}

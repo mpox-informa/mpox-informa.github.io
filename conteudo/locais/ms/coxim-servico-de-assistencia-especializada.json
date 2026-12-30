@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Coxim",
+  "nome": "Serviço de Assistência Especializada",
+  "selo": "doses",
+  "endereco": "Rua Barão do Rio Branco",
+  "bairro": "São Judas Tadeu",
+  "telefone": "",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "2752565",
+  "lat": -18.5084,
+  "lon": -54.7532,
+  "exato": true,
+  "base": true
+}

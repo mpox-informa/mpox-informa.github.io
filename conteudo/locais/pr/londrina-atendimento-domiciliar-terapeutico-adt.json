@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Londrina",
+  "nome": "Atendimento Domiciliar Terapêutico - ADT",
+  "selo": "referencia",
+  "endereco": "Av. Duque de Caxias 3877, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.304,
+  "lon": -51.1691,
+  "exato": false,
+  "base": true
+}

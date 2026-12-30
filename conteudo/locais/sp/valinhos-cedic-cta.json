@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Valinhos",
+  "nome": "Cedic CTA",
+  "selo": "referencia",
+  "endereco": "Av Brasil, 144",
+  "bairro": "Vila Santana",
+  "telefone": "(19) 3871-1775",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "5296730",
+  "lat": -22.9658,
+  "lon": -46.9937,
+  "exato": true,
+  "base": true
+}

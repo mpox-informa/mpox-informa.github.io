@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Lorena",
+  "nome": "Centro de Saúde de Especialidade",
+  "selo": "referencia",
+  "endereco": "Rua Benedito Marcondes de Moura Sobrinho, 38",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.7334,
+  "lon": -45.1197,
+  "exato": false,
+  "base": true
+}

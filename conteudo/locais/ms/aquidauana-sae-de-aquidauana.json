@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Aquidauana",
+  "nome": "SAE de Aquidauana",
+  "selo": "referencia",
+  "endereco": "Rua 15 de Agosto 235",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.4666,
+  "lon": -55.7868,
+  "exato": false,
+  "base": true
+}

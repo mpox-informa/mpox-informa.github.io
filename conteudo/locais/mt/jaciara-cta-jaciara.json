@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Jaciara",
+  "nome": "CTA Jaciara",
+  "selo": "referencia",
+  "endereco": "Rua Jaciara, 1080",
+  "bairro": "Centro",
+  "telefone": "(66) 98109-1271",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6438784",
+  "lat": -15.9692,
+  "lon": -54.9705,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "Picos",
+  "nome": "Centro de Testagem e Aconselhamento em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Av Nossa Senhora de Fátima",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "2694662",
+  "lat": -7.0838,
+  "lon": -41.4692,
+  "exato": true,
+  "base": true
+}

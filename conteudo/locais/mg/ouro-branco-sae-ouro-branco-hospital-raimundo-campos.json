@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Ouro Branco",
+  "nome": "SAE - Ouro Branco / Hospital Raimundo Campos",
+  "selo": "referencia",
+  "endereco": "Rua Alto do Cruzeiro, s/n - Siderurgia",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.5263,
+  "lon": -43.6962,
+  "exato": false,
+  "base": true
+}

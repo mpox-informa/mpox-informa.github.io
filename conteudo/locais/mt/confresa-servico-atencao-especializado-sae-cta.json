@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Confresa",
+  "nome": "Serviço Atenção Especializado SAE CTA",
+  "selo": "referencia",
+  "endereco": "Rua Tapiraguaia, 37",
+  "bairro": "Pavilhao",
+  "telefone": "(66) 3564-1936",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2025",
+  "cnes": "3797392",
+  "lat": -10.6447,
+  "lon": -51.5686,
+  "exato": true,
+  "base": true
+}

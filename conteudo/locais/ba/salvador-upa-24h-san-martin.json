@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h San Martin",
+  "selo": "exame",
+  "endereco": "Rua do Forno",
+  "bairro": "San Martin",
+  "telefone": "(71) 99373-1970",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "7521316",
+  "lat": -12.9468,
+  "lon": -38.4811,
+  "exato": true,
+  "base": true
+}

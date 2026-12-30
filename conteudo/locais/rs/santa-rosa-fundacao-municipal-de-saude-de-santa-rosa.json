@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Santa Rosa",
+  "nome": "Fundação Municipal de Saúde de Santa Rosa",
+  "selo": "referencia",
+  "endereco": "R. Boa Vista 401, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -27.8702,
+  "lon": -54.4796,
+  "exato": false,
+  "base": true
+}

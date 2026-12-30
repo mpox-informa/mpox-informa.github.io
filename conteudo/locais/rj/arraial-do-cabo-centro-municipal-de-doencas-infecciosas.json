@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Arraial do Cabo",
+  "nome": "Centro Municipal de Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Travessa Dallas, 2",
+  "bairro": "Canaã",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "4313356",
+  "lat": -22.9676,
+  "lon": -42.0284,
+  "exato": true,
+  "base": true
+}

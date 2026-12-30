@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Diadema",
+  "nome": "Centro de Ref e Trein DST AIDS de Diadema",
+  "selo": "referencia",
+  "endereco": "Avenida Antônio Piranga, 700",
+  "bairro": "Centro",
+  "telefone": "(11) 4043-8075",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2801043",
+  "lat": -23.6822,
+  "lon": -46.6036,
+  "exato": true,
+  "base": true
+}

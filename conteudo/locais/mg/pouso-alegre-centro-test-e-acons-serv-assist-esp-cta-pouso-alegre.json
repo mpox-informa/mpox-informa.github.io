@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Pouso Alegre",
+  "nome": "Centro Test e Acons Serv Assist Esp CTA Pouso Alegre",
+  "selo": "referencia",
+  "endereco": "Rua Afonso Pena, 278",
+  "bairro": "Centro",
+  "telefone": "(35) 3449-4158",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "2211777",
+  "lat": -22.2357,
+  "lon": -45.9364,
+  "exato": true,
+  "base": true
+}

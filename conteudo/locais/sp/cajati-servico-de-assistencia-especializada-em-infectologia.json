@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cajati",
+  "nome": "Serviço de Assistência Especializada em Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Teodoro Ferreira Machado",
+  "bairro": "Centro",
+  "telefone": "(13) 3854-2383",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "4220919",
+  "lat": -24.7264,
+  "lon": -48.1147,
+  "exato": true,
+  "base": true
+}

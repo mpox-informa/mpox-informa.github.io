@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Santiago",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Dr Rivota, 332",
+  "bairro": "Centro",
+  "telefone": "(55) 3249-9950",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9511237",
+  "lat": -29.1965,
+  "lon": -54.8696,
+  "exato": true,
+  "base": true
+}

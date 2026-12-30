@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Timbaúba",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) de Timbaúba",
+  "selo": "referencia",
+  "endereco": "Rua Walfredo Ferreira Lima",
+  "bairro": "Centro",
+  "telefone": "(81) 3631-2071",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "6897932",
+  "lat": -7.5108,
+  "lon": -35.3192,
+  "exato": true,
+  "base": true
+}

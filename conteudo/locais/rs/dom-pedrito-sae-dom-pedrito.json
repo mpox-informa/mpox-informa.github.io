@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Dom Pedrito",
+  "nome": "SAE Dom Pedrito",
+  "selo": "referencia",
+  "endereco": "Rua Dr Trilha de Lemos",
+  "bairro": "Centro",
+  "telefone": "(53) 3243-1868",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "9377069",
+  "lat": -30.9824,
+  "lon": -54.6696,
+  "exato": true,
+  "base": true
+}

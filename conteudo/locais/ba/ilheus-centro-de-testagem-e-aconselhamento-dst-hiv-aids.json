@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Ilhéus",
+  "nome": "Centro de Testagem e Aconselhamento DST HIV AIDS",
+  "selo": "doses",
+  "endereco": "Praça Misael Tavares, 421",
+  "bairro": "Cidade Nova",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "2706202",
+  "lat": -14.7933,
+  "lon": -39.0432,
+  "exato": true,
+  "base": true
+}

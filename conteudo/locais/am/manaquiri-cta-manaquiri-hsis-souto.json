@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Manaquiri",
+  "nome": "CTA Manaquiri - Hsis Souto",
+  "selo": "referencia",
+  "endereco": "Francisco Jacó, s/nº - Bairro Laranjeiras",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -3.4408,
+  "lon": -60.4612,
+  "exato": false,
+  "base": true
+}

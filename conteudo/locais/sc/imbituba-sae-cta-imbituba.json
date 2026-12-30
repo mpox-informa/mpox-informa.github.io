@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Imbituba",
+  "nome": "SAE/CTA Imbituba",
+  "selo": "referencia",
+  "endereco": "Rua Irineu Bornhausen, 390",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "9999590",
+  "lat": -28.2406,
+  "lon": -48.668,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Quatipuru",
+  "nome": "CTA Quatipuru",
+  "selo": "referencia",
+  "endereco": "Rua Bernadino Gomes",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2023",
+  "cnes": "9442510",
+  "lat": -0.8969,
+  "lon": -47.0066,
+  "exato": true,
+  "base": true
+}

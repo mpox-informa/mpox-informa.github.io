@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Brumado",
+  "nome": "SAE de Brumado",
+  "selo": "doses",
+  "endereco": "Rua Antônio Neves",
+  "bairro": "Malhada Branca",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "8378177",
+  "lat": -14.2073,
+  "lon": -41.6678,
+  "exato": true,
+  "base": true
+}

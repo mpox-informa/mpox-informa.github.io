@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "UBS 1 Candangolândia",
+  "selo": "vacina",
+  "endereco": "EQ 5/7",
+  "bairro": "Candangolândia",
+  "telefone": "(61) 2017-1145",
+  "nota": "A secretaria chama quem tem direito. Você também pode ir para saber como agendar. Terça, quinta e sábado, 8h às 11h30.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0011185",
+  "lat": -15.8498,
+  "lon": -47.9514,
+  "exato": true,
+  "base": true
+}

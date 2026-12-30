@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São José dos Campos",
+  "nome": "Cr de Infectologia",
+  "selo": "referencia",
+  "endereco": "Arua Amim Assad, 200, Jardim São Dimas",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.1896,
+  "lon": -45.8841,
+  "exato": false,
+  "base": true
+}

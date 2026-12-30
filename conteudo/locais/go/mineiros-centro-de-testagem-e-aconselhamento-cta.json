@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Mineiros",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Avenida Dom João VI",
+  "bairro": "Nova República",
+  "telefone": "(64) 99219-3486",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "7259115",
+  "lat": -17.5699,
+  "lon": -52.5372,
+  "exato": true,
+  "base": true
+}

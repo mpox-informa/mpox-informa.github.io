@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "vacina",
+  "endereco": "Rua Domingos Vieira, 488",
+  "bairro": "Santa Efigênia",
+  "telefone": "(31) 3277-5301",
+  "nota": "Segunda a sexta, 8h às 16h, enquanto houver doses. Hoje, a primeira dose é para pessoas vivendo com HIV e CD4 abaixo de 200.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "3286347",
+  "lat": -19.9218,
+  "lon": -43.9248,
+  "exato": true,
+  "base": true
+}

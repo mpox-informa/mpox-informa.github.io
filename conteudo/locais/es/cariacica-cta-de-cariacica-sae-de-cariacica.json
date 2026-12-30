@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Cariacica",
+  "nome": "CTA de Cariacica / SAE de Cariacica",
+  "selo": "referencia",
+  "endereco": "Rua Luciano Lube, nº 21 - Campo GrandeCampo Grande",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -20.2632,
+  "lon": -40.4165,
+  "exato": false,
+  "base": true
+}

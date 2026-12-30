@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Juína",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Juína",
+  "selo": "referencia",
+  "endereco": "Rua Ives Ortolan",
+  "bairro": "Módulo 03",
+  "telefone": "(66) 3566-2201",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "5407583",
+  "lat": -11.4164,
+  "lon": -58.7628,
+  "exato": true,
+  "base": true
+}

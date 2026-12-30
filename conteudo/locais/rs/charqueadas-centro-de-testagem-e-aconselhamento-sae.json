@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Charqueadas",
+  "nome": "Centro de Testagem e Aconselhamento SAE",
+  "selo": "referencia",
+  "endereco": "Rua Antônio Pereira Brandão",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "3983293",
+  "lat": -29.9639,
+  "lon": -51.6283,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Afogados da Ingazeira",
+  "nome": "SAE/CTA Dr Vicente Jesus de Lima",
+  "selo": "referencia",
+  "endereco": "Rua Padre Luiz de Goes",
+  "bairro": "Centro",
+  "telefone": "(87) 3838-1575",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "5357217",
+  "lat": -7.7577,
+  "lon": -37.6302,
+  "exato": true,
+  "base": true
+}

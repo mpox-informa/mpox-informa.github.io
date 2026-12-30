@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Açailândia",
+  "nome": "Serviço de Assistência Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Marly Sarney",
+  "bairro": "Getat",
+  "telefone": "(99) 3538-3516",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "5600278",
+  "lat": -4.9533,
+  "lon": -47.4936,
+  "exato": true,
+  "base": true
+}

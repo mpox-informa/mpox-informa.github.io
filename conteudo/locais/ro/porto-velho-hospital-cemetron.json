@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "nome": "Hospital CEMETRON",
+  "selo": "referencia",
+  "endereco": "Av Guaporé, 215",
+  "bairro": "Lagoa",
+  "telefone": "(69) 98482-1468",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2493853",
+  "lat": -8.7719,
+  "lon": -63.8587,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Linhares",
+  "nome": "HD e Hospital Geral de Linhares",
+  "selo": "referencia",
+  "endereco": "Av. Prudente de Morais, s/n",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -19.3946,
+  "lon": -40.0643,
+  "exato": false,
+  "base": true
+}

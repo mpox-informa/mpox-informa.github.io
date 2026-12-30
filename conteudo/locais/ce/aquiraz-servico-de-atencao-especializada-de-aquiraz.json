@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Aquiraz",
+  "nome": "Serviço de Atenção Especializada de Aquiraz",
+  "selo": "referencia",
+  "endereco": "Rua Virgílio Coelho, 1075",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "3076431",
+  "lat": -3.9042,
+  "lon": -38.3868,
+  "exato": true,
+  "base": true
+}

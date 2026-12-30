@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio de Janeiro",
+  "nome": "Super Centro Carioca de Vacinação, Botafogo",
+  "selo": "vacina",
+  "endereco": "General Severiano, 91",
+  "bairro": "Botafogo",
+  "telefone": "(21) 2275-6531",
+  "nota": "Informação de novembro. A oferta depende do estoque: confirme antes de ir.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "0134570",
+  "lat": -22.9535,
+  "lon": -43.1766,
+  "exato": true,
+  "base": true
+}

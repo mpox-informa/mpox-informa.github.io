@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Maracanã",
+  "nome": "CTA de Maracanã",
+  "selo": "referencia",
+  "endereco": "Av. Magalhães Barata, s/nº - Bairro Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -0.7789,
+  "lon": -47.452,
+  "exato": false,
+  "base": true
+}

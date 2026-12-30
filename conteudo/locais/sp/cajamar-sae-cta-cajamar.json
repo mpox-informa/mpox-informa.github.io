@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cajamar",
+  "nome": "SAE/CTA Cajamar",
+  "selo": "referencia",
+  "endereco": "Av Dr Antônio João Abdalla, 1500",
+  "bairro": "Cristais",
+  "telefone": "(11) 4446-0119",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "9165509",
+  "lat": -23.3471,
+  "lon": -46.8664,
+  "exato": true,
+  "base": true
+}

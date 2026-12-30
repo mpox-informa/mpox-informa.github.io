@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Barbacena",
+  "nome": "SAE Barbacena",
+  "selo": "referencia",
+  "endereco": "Rua José Francisco Paes, 320 - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.2214,
+  "lon": -43.7703,
+  "exato": false,
+  "base": true
+}

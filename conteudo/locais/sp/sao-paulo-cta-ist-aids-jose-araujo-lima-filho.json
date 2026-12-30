@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS José Araújo Lima Filho",
+  "selo": "referencia",
+  "endereco": "R Louis Boulanger, 120",
+  "bairro": "Bairro Jd Bom Refugi",
+  "telefone": "(11) 5891-6604",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "3417794",
+  "lat": -23.6329,
+  "lon": -46.7761,
+  "exato": true,
+  "base": true
+}

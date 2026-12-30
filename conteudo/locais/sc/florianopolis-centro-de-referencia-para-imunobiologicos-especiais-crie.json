@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Florianópolis",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "referencia",
+  "endereco": "Rua Rui Barbosa, 152",
+  "bairro": "Agronômica",
+  "telefone": "(48) 3251-9066",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "9947167",
+  "lat": -27.5741,
+  "lon": -48.5352,
+  "exato": true,
+  "base": true
+}

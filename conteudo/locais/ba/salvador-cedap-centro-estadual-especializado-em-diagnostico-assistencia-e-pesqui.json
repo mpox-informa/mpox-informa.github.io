@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "CEDAP, Centro Estadual Especializado em Diagnóstico, Assistência e Pesquisa",
+  "selo": "doses",
+  "endereco": "Rua Comendador José Alves Ferreira, 240",
+  "bairro": "Garcia",
+  "telefone": "(71) 3116-8888",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "4031415",
+  "lat": -12.99,
+  "lon": -38.5162,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Guarapuava",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "doses",
+  "endereco": "Rua Getúlio Vargas, 1981",
+  "bairro": "Centro",
+  "telefone": "(42) 3621-4524",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2741792",
+  "lat": -25.3916,
+  "lon": -51.4719,
+  "exato": true,
+  "base": true
+}

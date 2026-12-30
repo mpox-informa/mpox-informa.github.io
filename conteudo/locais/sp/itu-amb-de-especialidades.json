@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itu",
+  "nome": "Amb. de Especialidades",
+  "selo": "referencia",
+  "endereco": "Rua Joaquim Borges, 134",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.2544,
+  "lon": -47.2927,
+  "exato": false,
+  "base": true
+}

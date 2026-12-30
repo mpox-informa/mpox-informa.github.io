@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Estância Velha",
+  "nome": "Serv de Assist Espec DST e AIDS e Velha",
+  "selo": "referencia",
+  "endereco": "Arthur Leopoldo Ritter, 559",
+  "bairro": "Centro",
+  "telefone": "(51) 3561-8729",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2231492",
+  "lat": -29.6484,
+  "lon": -51.1756,
+  "exato": true,
+  "base": true
+}

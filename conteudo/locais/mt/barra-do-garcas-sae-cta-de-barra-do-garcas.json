@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Barra do Garças",
+  "nome": "SAE/CTA de Barra do Garças",
+  "selo": "referencia",
+  "endereco": "Rua Presidente Vargas, 55",
+  "bairro": "Centro",
+  "telefone": "(66) 3401-9141",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "3872351",
+  "lat": -15.8931,
+  "lon": -52.2615,
+  "exato": true,
+  "base": true
+}

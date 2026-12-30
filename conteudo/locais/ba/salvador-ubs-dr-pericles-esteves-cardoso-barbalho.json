@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UBS Dr Pericles Esteves Cardoso Barbalho",
+  "selo": "exame",
+  "endereco": "Rua Prof Artur Mendes de Aguiar, 4",
+  "bairro": "Barbalho",
+  "telefone": "(71) 3202-0602",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "2653354",
+  "lat": -12.9672,
+  "lon": -38.501,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Paracatu",
+  "nome": "SAE/CTA Udm Centro de Saúde Paulo Vilela Loureiro",
+  "selo": "referencia",
+  "endereco": "Rua São Vicente, 25",
+  "bairro": "Centro",
+  "telefone": "(38) 3671-4109",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "2100770",
+  "lat": -17.2112,
+  "lon": -46.8791,
+  "exato": true,
+  "base": true
+}

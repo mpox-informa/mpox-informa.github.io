@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Santana do Araguaia",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Djalma Lira",
+  "bairro": "Biblia",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "6585353",
+  "lat": -9.3326,
+  "lon": -50.3799,
+  "exato": true,
+  "base": true
+}

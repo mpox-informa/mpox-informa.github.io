@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Cacoal",
+  "nome": "Serviço de Atenção Especializada SAE",
+  "selo": "referencia",
+  "endereco": "Amazonas, 2663",
+  "bairro": "Centro",
+  "telefone": "(69) 99997-1774",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "4613864",
+  "lat": -11.4344,
+  "lon": -61.4522,
+  "exato": true,
+  "base": true
+}

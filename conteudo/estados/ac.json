@@ -1,0 +1,28 @@
+{
+  "uf": "AC",
+  "nome": "Acre",
+  "em": "no",
+  "populacao": 887794,
+  "ministerio": 0,
+  "secretaria": {
+    "casos": 1,
+    "data": "2026-12-17",
+    "fonte": "Governo do Acre",
+    "url": "https://agencia.ac.gov.br/nota-publica-sobre-confirmacao-de-um-caso-de-mpox-no-acre/",
+    "oficial": true
+  },
+  "vacina": {
+    "texto": "A vacina não é aplicada nas UBS. Quem faz parte do público indicado deve procurar o serviço de referência onde já faz acompanhamento.",
+    "locais": [],
+    "data": "2026-12-21",
+    "fonte": "Governo do Acre",
+    "url": "https://agencia.ac.gov.br/acre-recebe-doses-de-vacina-contra-a-mpox-destinadas-a-pacientes-de-grupos-prioritarios-entenda/",
+    "nivel": "oficial"
+  },
+  "teste": null,
+  "site": "https://saude.ac.gov.br/",
+  "link": {
+    "texto": "Notícia do governo do estado",
+    "url": "https://agencia.ac.gov.br/acre-recebe-doses-de-vacina-contra-a-mpox-destinadas-a-pacientes-de-grupos-prioritarios-entenda/"
+  }
+}

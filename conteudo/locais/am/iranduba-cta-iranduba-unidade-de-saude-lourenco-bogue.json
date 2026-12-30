@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Iranduba",
+  "nome": "CTA Iranduba - Unidade de Saúde Lourenço Bogue",
+  "selo": "referencia",
+  "endereco": "Rua Juruá, s/nº - Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -3.2748,
+  "lon": -60.19,
+  "exato": false,
+  "base": true
+}

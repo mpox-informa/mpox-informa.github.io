@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Dourados",
+  "nome": "Serviço de Atendimento Especializado SAE CTA",
+  "selo": "doses",
+  "endereco": "Rua dos Missionários, 420",
+  "bairro": "Jardim Caramuru",
+  "telefone": "(67) 3423-8622",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "5526132",
+  "lat": -22.2189,
+  "lon": -54.8016,
+  "exato": true,
+  "base": true
+}

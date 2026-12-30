@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Rio das Ostras",
+  "nome": "Serviço de Assistência Especializada em DST",
+  "selo": "referencia",
+  "endereco": "Rua Paraná",
+  "bairro": "Cidade Praiana",
+  "telefone": "(22) 2760-2736",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "7731582",
+  "lat": -22.5278,
+  "lon": -41.9551,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Amargosa",
+  "nome": "Vigilância em Saúde de Amargosa",
+  "selo": "doses",
+  "endereco": "Av Dr Aloísio Borges, 335",
+  "bairro": "Santa Rita",
+  "telefone": "(75) 3634-3918",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação. Não achamos um SAE nesta cidade. A vigilância informa o fluxo.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9055932",
+  "lat": -13.0244,
+  "lon": -39.6049,
+  "exato": true,
+  "base": true
+}

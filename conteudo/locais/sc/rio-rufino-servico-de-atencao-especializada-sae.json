@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Rio Rufino",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua José Oselame",
+  "bairro": "Graciosa",
+  "telefone": "(49) 99127-7404",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "0795526",
+  "lat": -27.866,
+  "lon": -49.7853,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "São José",
+  "nome": "CTA de São José - UBS Bela Vista",
+  "selo": "referencia",
+  "endereco": "Rua Das Orquídeas, 236",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -27.6136,
+  "lon": -48.6366,
+  "exato": false,
+  "base": true
+}

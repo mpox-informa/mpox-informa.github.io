@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "ES",
+  "cidade": "Conceição da Barra",
+  "nome": "CTA",
+  "selo": "referencia",
+  "endereco": "Prefeito José Luiz da Costa, 1",
+  "bairro": "Centro",
+  "telefone": "(27) 3762-1930",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "8286442",
+  "lat": -18.5827,
+  "lon": -39.739,
+  "exato": true,
+  "base": true
+}

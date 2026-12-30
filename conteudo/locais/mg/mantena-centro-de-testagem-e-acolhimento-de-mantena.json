@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Mantena",
+  "nome": "Centro de Testagem e Acolhimento de Mantena",
+  "selo": "referencia",
+  "endereco": "Rua Olegário Maciel, 415",
+  "bairro": "Nicolini",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "9930450",
+  "lat": -18.7852,
+  "lon": -40.9816,
+  "exato": true,
+  "base": true
+}

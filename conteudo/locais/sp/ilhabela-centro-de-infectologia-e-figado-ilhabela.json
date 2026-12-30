@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Ilhabela",
+  "nome": "Centro de Infectologia e Figado Ilhabela",
+  "selo": "referencia",
+  "endereco": "Rua Alagoas, 470",
+  "bairro": "Barra Velha",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2024",
+  "cnes": "0418242",
+  "lat": -23.8235,
+  "lon": -45.3774,
+  "exato": true,
+  "base": true
+}

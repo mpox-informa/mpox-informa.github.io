@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Bom Jesus do Araguaia",
+  "nome": "SAE/CTA Centro de Testagem e Aconselhamento de Bja",
+  "selo": "referencia",
+  "endereco": "Rua Garces, 377",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2024",
+  "cnes": "2843323",
+  "lat": -12.1763,
+  "lon": -51.5072,
+  "exato": true,
+  "base": true
+}

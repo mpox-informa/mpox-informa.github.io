@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UBS Castelo Branco",
+  "selo": "exame",
+  "endereco": "Rua a 3 Etapa",
+  "bairro": "Castelo Branco",
+  "telefone": "(71) 3202-0786",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "0004243",
+  "lat": -12.9014,
+  "lon": -38.4274,
+  "exato": true,
+  "base": true
+}

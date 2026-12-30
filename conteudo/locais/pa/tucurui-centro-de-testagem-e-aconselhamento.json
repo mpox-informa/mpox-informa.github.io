@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Tucuruí",
+  "nome": "Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Travessa Matriz da Conceição",
+  "bairro": "Mangal",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "2621517",
+  "lat": -3.767,
+  "lon": -49.667,
+  "exato": true,
+  "base": true
+}

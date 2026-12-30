@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Carapicuíba",
+  "nome": "Núcleo de Atendimento de Infectologia de Carapicuíba Naic",
+  "selo": "referencia",
+  "endereco": "Rua Ernestina Vieira, 70",
+  "bairro": "Vila Dirce",
+  "telefone": "(11) 4202-9583",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "6625711",
+  "lat": -23.5527,
+  "lon": -46.8365,
+  "exato": true,
+  "base": true
+}

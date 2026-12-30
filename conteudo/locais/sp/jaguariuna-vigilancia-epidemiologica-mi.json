@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Jaguariúna",
+  "nome": "Vigilância Epidemiológica - Mi",
+  "selo": "referencia",
+  "endereco": "Rua Coronel Amancio Bueno, 493, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -22.7037,
+  "lon": -46.9851,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Venâncio Aires",
+  "nome": "Cadi Centro de Atendimento de Doenças Infecciosas",
+  "selo": "referencia",
+  "endereco": "Primeiro de Março, 821",
+  "bairro": "Centro",
+  "telefone": "(51) 3741-6095",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "2236303",
+  "lat": -29.6077,
+  "lon": -52.1892,
+  "exato": true,
+  "base": true
+}

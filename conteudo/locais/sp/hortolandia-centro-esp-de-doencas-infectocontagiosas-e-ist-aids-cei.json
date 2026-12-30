@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Hortolândia",
+  "nome": "Centro Esp de Doenças Infectocontagiosas e IST AIDS Cei",
+  "selo": "referencia",
+  "endereco": "Av Thereza Ana Cecon Breda, 1115",
+  "bairro": "Vila São Pedro",
+  "telefone": "(19) 3897-3653",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6487173",
+  "lat": -22.8581,
+  "lon": -47.22,
+  "exato": true,
+  "base": true
+}

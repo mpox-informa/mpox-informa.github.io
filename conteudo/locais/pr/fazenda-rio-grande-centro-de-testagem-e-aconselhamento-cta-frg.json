@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Fazenda Rio Grande",
+  "nome": "Centro de Testagem e Aconselhamento (CTA) Frg",
+  "selo": "doses",
+  "endereco": "Rua Tenente Sandro Luiz Kampa, 182",
+  "bairro": "Iguaçu",
+  "telefone": "(41) 3608-7450",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "8499128",
+  "lat": -25.6502,
+  "lon": -49.314,
+  "exato": true,
+  "base": true
+}

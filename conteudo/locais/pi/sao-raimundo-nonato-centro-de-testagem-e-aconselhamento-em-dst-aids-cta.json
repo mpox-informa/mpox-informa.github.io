@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "São Raimundo Nonato",
+  "nome": "Centro de Testagem e Aconselhamento em DST AIDS CTA",
+  "selo": "referencia",
+  "endereco": "Praça Gasparino Ferreira, 100",
+  "bairro": "Aldeia",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "4878930",
+  "lat": -9.0185,
+  "lon": -42.6959,
+  "exato": true,
+  "base": true
+}

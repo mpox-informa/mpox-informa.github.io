@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Serrana",
+  "nome": "Ambulatório de Infectologia",
+  "selo": "referencia",
+  "endereco": "Tancredo de Almeida Neves, 96",
+  "bairro": "Jd Bela Vista",
+  "telefone": "(16) 3489-2867",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "4192117",
+  "lat": -21.2028,
+  "lon": -47.6058,
+  "exato": true,
+  "base": true
+}

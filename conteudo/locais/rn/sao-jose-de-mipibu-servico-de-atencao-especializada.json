@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RN",
+  "cidade": "São José de Mipibu",
+  "nome": "Serviço de Atenção Especializada",
+  "selo": "referencia",
+  "endereco": "Rua Projetada",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2023",
+  "cnes": "7317018",
+  "lat": -6.0705,
+  "lon": -35.242,
+  "exato": true,
+  "base": true
+}

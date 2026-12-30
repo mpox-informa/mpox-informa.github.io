@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Santa Cruz do Sul",
+  "nome": "Centro Municipal de Atendimento à Sorologia DST/AIDS-CEMAS",
+  "selo": "referencia",
+  "endereco": "Rua Thomas Flores, nº 806 Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -29.722,
+  "lon": -52.4343,
+  "exato": false,
+  "base": true
+}

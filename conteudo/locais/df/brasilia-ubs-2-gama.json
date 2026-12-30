@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "nome": "UBS 2 Gama",
+  "selo": "vacina",
+  "endereco": "Área Especial 11, Setor Sul, Quadra 11",
+  "bairro": "Gama",
+  "telefone": "(61) 3449-7371",
+  "nota": "A secretaria chama quem tem direito. Você também pode ir para saber como agendar. Terça, 13h às 17h30; quinta, 7h30 às 11h30.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0010839",
+  "lat": -16.0365,
+  "lon": -48.0612,
+  "exato": true,
+  "base": true
+}

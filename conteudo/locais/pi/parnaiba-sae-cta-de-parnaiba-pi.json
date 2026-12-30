@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "Parnaíba",
+  "nome": "SAE/CTA de Parnaíba PI",
+  "selo": "referencia",
+  "endereco": "Rua Passajarina, 247",
+  "bairro": "Pindorama",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2024",
+  "cnes": "2324024",
+  "lat": -2.9157,
+  "lon": -41.757,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "nome": "COA, Centro de Orientação e Aconselhamento",
+  "selo": "doses",
+  "endereco": "Rua do Rosário, 144",
+  "bairro": "Centro",
+  "telefone": "(41) 3321-2781",
+  "nota": "No Paraná, a vacina fica em serviços como este. Ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2639513",
+  "lat": -25.4283,
+  "lon": -49.2733,
+  "exato": true,
+  "base": true
+}

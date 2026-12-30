@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Jardim",
+  "nome": "Serviço de Atendimento Especializado em DST AIDS",
+  "selo": "doses",
+  "endereco": "R Paraná, 48",
+  "bairro": "Vila Angélica I",
+  "telefone": "(67) 99283-3784",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "6442951",
+  "lat": -21.611,
+  "lon": -56.1764,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RJ",
+  "cidade": "Itaguaí",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Rua Haroldo Heiding, 131",
+  "bairro": "Centro",
+  "telefone": "(21) 2688-6052",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "7468296",
+  "lat": -22.9999,
+  "lon": -43.9999,
+  "exato": true,
+  "base": true
+}

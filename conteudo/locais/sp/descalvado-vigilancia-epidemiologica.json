@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Descalvado",
+  "nome": "Vigilância Epidemiológica",
+  "selo": "referencia",
+  "endereco": "Rua Bezerra Paes, 221, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.9002,
+  "lon": -47.6181,
+  "exato": false,
+  "base": true
+}

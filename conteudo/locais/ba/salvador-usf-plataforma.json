@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Plataforma",
+  "selo": "exame",
+  "endereco": "Rua Formosa do São João",
+  "bairro": "Plataforma",
+  "telefone": "(71) 3401-9430",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "9622861",
+  "lat": -12.9014,
+  "lon": -38.486,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Bacabal",
+  "nome": "Coacta Centro de Testagem Anonima para Hivaids",
+  "selo": "referencia",
+  "endereco": "Rua Osvaldo Cruz",
+  "bairro": "Centro",
+  "telefone": "(99) 3621-1821",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "2460238",
+  "lat": -4.231,
+  "lon": -44.7799,
+  "exato": true,
+  "base": true
+}

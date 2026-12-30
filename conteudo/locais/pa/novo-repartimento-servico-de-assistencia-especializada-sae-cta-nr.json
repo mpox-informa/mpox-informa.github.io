@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Novo Repartimento",
+  "nome": "Serviço de Assistência Especializada SAE CTA Nr",
+  "selo": "referencia",
+  "endereco": "Rua Bahamas, 44",
+  "bairro": "Vale do Sol II",
+  "telefone": "(94) 99282-0387",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "4721160",
+  "lat": -4.2559,
+  "lon": -49.9533,
+  "exato": true,
+  "base": true
+}

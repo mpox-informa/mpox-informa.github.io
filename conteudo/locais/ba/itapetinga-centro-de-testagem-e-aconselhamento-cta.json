@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Itapetinga",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "doses",
+  "endereco": "Rua Olímpio Vieira, 112",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "6436978",
+  "lat": -15.2478,
+  "lon": -40.2453,
+  "exato": true,
+  "base": true
+}

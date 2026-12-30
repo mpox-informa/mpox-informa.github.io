@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Vitória do Mearim",
+  "nome": "SAE de Vitória do Mearim",
+  "selo": "referencia",
+  "endereco": "Rua Santa Terezinho",
+  "bairro": "Tapuitapera",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "8554366",
+  "lat": -3.4603,
+  "lon": -44.8701,
+  "exato": true,
+  "base": true
+}

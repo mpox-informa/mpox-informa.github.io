@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AL",
+  "cidade": "União dos Palmares",
+  "nome": "CTA Maria das Graças L Ferreira",
+  "selo": "referencia",
+  "endereco": "Rua Floriano Peixoto",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "2006030",
+  "lat": -9.1599,
+  "lon": -36.0332,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PI",
+  "cidade": "Floriano",
+  "nome": "Ctacentro de Testagem e Acons DST HIV AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Fernando Marques, 459",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "3036200",
+  "lat": -6.7679,
+  "lon": -43.0206,
+  "exato": true,
+  "base": true
+}

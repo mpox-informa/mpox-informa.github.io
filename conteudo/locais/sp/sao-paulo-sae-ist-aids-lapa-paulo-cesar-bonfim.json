@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "SAE IST AIDS Lapa Paulo César Bonfim",
+  "selo": "vacina",
+  "endereco": "Rua Tomé de Souza, 30",
+  "bairro": "Lapa",
+  "telefone": "(11) 5237-5671",
+  "nota": "A prefeitura aplica nos SAE conforme a disponibilidade de doses.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "2786648",
+  "lat": -23.5252,
+  "lon": -46.707,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Juruti",
+  "nome": "CTA Jurutí",
+  "selo": "referencia",
+  "endereco": "Travessa Turíbio Vieira",
+  "bairro": "Centro",
+  "telefone": "(93) 3536-1257",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "4333888",
+  "lat": -2.1573,
+  "lon": -56.0947,
+  "exato": true,
+  "base": true
+}

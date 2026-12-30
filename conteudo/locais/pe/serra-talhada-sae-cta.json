@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Serra Talhada",
+  "nome": "SAE/CTA",
+  "selo": "referencia",
+  "endereco": "Rua 09",
+  "bairro": "Bom Jesus",
+  "telefone": "(87) 99656-1784",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2026",
+  "cnes": "6676146",
+  "lat": -7.9877,
+  "lon": -38.2984,
+  "exato": true,
+  "base": true
+}

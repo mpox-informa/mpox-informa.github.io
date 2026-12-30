@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "Chapecó",
+  "nome": "Ctacoas Centro de Testagem e Aconselhamento",
+  "selo": "referencia",
+  "endereco": "Borges de Medeiros, 50",
+  "bairro": "Maria Goretti",
+  "telefone": "(49) 3331-2514",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2023",
+  "cnes": "2657783",
+  "lat": -27.1026,
+  "lon": -52.6066,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Augusto Corrêa",
+  "nome": "Centro de Testagem e Aconselhamento de Augusto Corrêa CTA",
+  "selo": "referencia",
+  "endereco": "Praça São Miguel",
+  "bairro": "São Miguel",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "7465610",
+  "lat": -1.0218,
+  "lon": -46.6351,
+  "exato": true,
+  "base": true
+}

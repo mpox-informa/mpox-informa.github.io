@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Montenegro",
+  "nome": "Serviço de Atenção Especializada em Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Campos Neto, 177",
+  "bairro": "Senai",
+  "telefone": "(51) 3632-3102",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "4784332",
+  "lat": -29.6988,
+  "lon": -51.4872,
+  "exato": true,
+  "base": true
+}

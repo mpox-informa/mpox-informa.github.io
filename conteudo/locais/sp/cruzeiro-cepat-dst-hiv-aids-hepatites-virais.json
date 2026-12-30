@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Cruzeiro",
+  "nome": "Cepat DST HIV AIDS Hepatites Virais",
+  "selo": "referencia",
+  "endereco": "R Joaquim do Prado, 91",
+  "bairro": "Centro",
+  "telefone": "(12) 3143-7371",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2024",
+  "cnes": "3911799",
+  "lat": -22.5735,
+  "lon": -44.9645,
+  "exato": true,
+  "base": true
+}

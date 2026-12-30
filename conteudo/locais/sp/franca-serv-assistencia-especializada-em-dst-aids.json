@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Franca",
+  "nome": "Serv Assistência Especializada em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Ouvidor Freire, 2109",
+  "bairro": "Centro",
+  "telefone": "(16) 3722-4763",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "2061627",
+  "lat": -20.5392,
+  "lon": -47.4014,
+  "exato": true,
+  "base": true
+}

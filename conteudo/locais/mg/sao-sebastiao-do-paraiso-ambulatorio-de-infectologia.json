@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "São Sebastião do Paraíso",
+  "nome": "Ambulatório de Infectologia",
+  "selo": "referencia",
+  "endereco": "Rua Doutor Placidino Brigagao, 1660",
+  "bairro": "Centro",
+  "telefone": "(35) 3539-1055",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2025",
+  "cnes": "5256623",
+  "lat": -20.9197,
+  "lon": -46.9874,
+  "exato": true,
+  "base": true
+}

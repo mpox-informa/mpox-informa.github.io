@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Jales",
+  "nome": "SAE/CTA Manoel Paz Landim",
+  "selo": "referencia",
+  "endereco": "Rua França, 2300",
+  "bairro": "Vila Goldone",
+  "telefone": "(17) 99781-7900",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2026",
+  "cnes": "6972942",
+  "lat": -20.2734,
+  "lon": -50.5451,
+  "exato": true,
+  "base": true
+}

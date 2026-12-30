@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "nome": "CRIE",
+  "selo": "referencia",
+  "endereco": "Rua Barão do Rio Branco, 465",
+  "bairro": "Centro",
+  "telefone": "(41) 3304-7537",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "8298653",
+  "lat": -25.433,
+  "lon": -49.2718,
+  "exato": true,
+  "base": true
+}

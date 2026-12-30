@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Sinop",
+  "nome": "SAE Unidade de Atendimento Especializado em DST AIDS",
+  "selo": "referencia",
+  "endereco": "Av das Itaúbas, 2715",
+  "bairro": "Setor Comercial",
+  "telefone": "(66) 3531-5562",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "01/2026",
+  "cnes": "2767295",
+  "lat": -11.8609,
+  "lon": -55.5121,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Itapetininga",
+  "nome": "SAE/CTA Itapetininga",
+  "selo": "referencia",
+  "endereco": "Rua Plácido Cardoso, 140",
+  "bairro": "Jardim Mesquita",
+  "telefone": "(15) 3373-5426",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "7736975",
+  "lat": -23.5945,
+  "lon": -48.0539,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Capão da Canoa",
+  "nome": "SAE Capão da Canoa",
+  "selo": "referencia",
+  "endereco": "Rua 24, 170",
+  "bairro": "Santa Luzia",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "0874922",
+  "lat": -29.7604,
+  "lon": -50.0355,
+  "exato": true,
+  "base": true
+}

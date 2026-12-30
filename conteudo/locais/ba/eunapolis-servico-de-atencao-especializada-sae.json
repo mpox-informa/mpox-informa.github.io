@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Eunápolis",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "doses",
+  "endereco": "Rua Sete de Setembro, 124",
+  "bairro": "Centro",
+  "telefone": "(73) 3261-5412",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "3509222",
+  "lat": -16.3717,
+  "lon": -39.5829,
+  "exato": true,
+  "base": true
+}

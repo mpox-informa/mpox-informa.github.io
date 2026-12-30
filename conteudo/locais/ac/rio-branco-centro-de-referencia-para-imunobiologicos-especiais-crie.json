@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "nome": "Centro de Referência para Imunobiológicos Especiais (CRIE)",
+  "selo": "referencia",
+  "endereco": "Avenida Getúlio Vargas, 595",
+  "bairro": "Bosque",
+  "telefone": "(68) 3224-7546",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "7147422",
+  "lat": -9.9718,
+  "lon": -67.8108,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SE",
+  "cidade": "Nossa Senhora do Socorro",
+  "nome": "CTA",
+  "selo": "referencia",
+  "endereco": "Avenida dos Trabalhadores",
+  "bairro": "João Alves",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "5179734",
+  "lat": -10.8595,
+  "lon": -37.0818,
+  "exato": true,
+  "base": true
+}

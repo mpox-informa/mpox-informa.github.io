@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Jaboticabal",
+  "nome": "Centro de Referência de Infectologia Silvio José Scarpa",
+  "selo": "referencia",
+  "endereco": "Travessa Diogo Barbosa, 35",
+  "bairro": "Recreio dos Bandeira",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "6722121",
+  "lat": -21.2388,
+  "lon": -48.3088,
+  "exato": true,
+  "base": true
+}

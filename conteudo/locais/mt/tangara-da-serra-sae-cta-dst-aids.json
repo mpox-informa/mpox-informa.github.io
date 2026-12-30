@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Tangará da Serra",
+  "nome": "SAE/CTA DST AIDS",
+  "selo": "referencia",
+  "endereco": "Rua Sebastião Barreto, 824",
+  "bairro": "Centro",
+  "telefone": "(65) 3311-9674",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "3935795",
+  "lat": -14.6249,
+  "lon": -57.4898,
+  "exato": true,
+  "base": true
+}

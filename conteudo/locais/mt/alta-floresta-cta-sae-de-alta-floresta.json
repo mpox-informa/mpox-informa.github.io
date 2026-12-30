@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Alta Floresta",
+  "nome": "CTA/ SAE de Alta Floresta",
+  "selo": "referencia",
+  "endereco": "Av. Ariosto da Riva, nº 1933, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -9.8667,
+  "lon": -56.0867,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "União da Vitória",
+  "nome": "Consórcio Intermunicipal de Saúde do Vale do Iguaçu",
+  "selo": "referencia",
+  "endereco": "RUA IPIRANGA 251, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -26.2273,
+  "lon": -51.0873,
+  "exato": false,
+  "base": true
+}

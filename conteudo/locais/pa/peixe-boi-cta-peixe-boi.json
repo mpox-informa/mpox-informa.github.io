@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Peixe-Boi",
+  "nome": "CTA Peixe Boi",
+  "selo": "referencia",
+  "endereco": "Travessa Paulo Frontim",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2023",
+  "cnes": "7708610",
+  "lat": -1.1901,
+  "lon": -47.3184,
+  "exato": true,
+  "base": true
+}

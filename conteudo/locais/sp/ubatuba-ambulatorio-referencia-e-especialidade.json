@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Ubatuba",
+  "nome": "Ambulatório Referência e Especialidade",
+  "selo": "referencia",
+  "endereco": "Rua Cunhambebe, 703, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -23.4332,
+  "lon": -45.0834,
+  "exato": false,
+  "base": true
+}

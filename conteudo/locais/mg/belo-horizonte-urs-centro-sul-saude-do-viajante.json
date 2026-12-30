@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "nome": "URS Centro-Sul, Saúde do Viajante",
+  "selo": "vacina",
+  "endereco": "Rua Paraíba, 890",
+  "bairro": "Funcionários",
+  "telefone": "(31) 3277-5300",
+  "nota": "Segunda a sexta, 8h às 16h, enquanto houver doses. Hoje, a primeira dose é para pessoas vivendo com HIV e CD4 abaixo de 200.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "9207260",
+  "lat": -19.9343,
+  "lon": -43.9333,
+  "exato": true,
+  "base": true
+}

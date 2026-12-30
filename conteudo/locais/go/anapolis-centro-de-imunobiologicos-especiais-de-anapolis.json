@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Anápolis",
+  "nome": "Centro de Imunobiológicos Especiais de Anápolis",
+  "selo": "referencia",
+  "endereco": "Avenida Universitária, 22211",
+  "bairro": "Vila Santa Isabel",
+  "telefone": "(62) 3902-2006",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2024",
+  "cnes": "4886925",
+  "lat": -16.3142,
+  "lon": -48.9515,
+  "exato": true,
+  "base": true
+}

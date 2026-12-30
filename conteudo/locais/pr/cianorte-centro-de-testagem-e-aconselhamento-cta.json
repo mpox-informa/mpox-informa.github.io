@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Cianorte",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "doses",
+  "endereco": "Travessa Itororó, 400",
+  "bairro": "Zona 01",
+  "telefone": "(44) 3619-6391",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "9058583",
+  "lat": -23.656,
+  "lon": -52.6132,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Paço do Lumiar",
+  "nome": "SAE Paço do Lumiar",
+  "selo": "referencia",
+  "endereco": "Av 2",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "4651391",
+  "lat": -2.524,
+  "lon": -44.1032,
+  "exato": true,
+  "base": true
+}

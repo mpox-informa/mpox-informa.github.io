@@ -1,0 +1,25 @@
+{
+  "uf": "RN",
+  "nome": "Rio Grande do Norte",
+  "em": "no",
+  "populacao": 3463737,
+  "ministerio": 30,
+  "secretaria": {
+    "casos": 26,
+    "data": "2026-12-22",
+    "fonte": "Agora RN, citando a Sesap",
+    "url": "https://agorarn.com.br/saude/rn-recebe-300-doses-vacina-mpox-retomada-vacinacao-quarta/",
+    "oficial": false
+  },
+  "vacina": {
+    "texto": "A retomada foi prevista para 23/12, em Natal. Fale antes com o serviço que acompanha você para confirmar dose, critério e agendamento.",
+    "locais": [],
+    "data": "2026-12-22",
+    "fonte": "Agora RN, citando a Sesap",
+    "url": "https://agorarn.com.br/saude/rn-recebe-300-doses-vacina-mpox-retomada-vacinacao-quarta/",
+    "nivel": "imprensa"
+  },
+  "teste": null,
+  "site": "https://www.saude.rn.gov.br/",
+  "link": null
+}

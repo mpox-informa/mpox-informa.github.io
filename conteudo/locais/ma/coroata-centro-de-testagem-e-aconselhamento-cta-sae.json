@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Coroatá",
+  "nome": "Centro de Testagem e Aconselhamento (CTA/SAE)",
+  "selo": "referencia",
+  "endereco": "Av da Bandeira, 1",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "5390206",
+  "lat": -4.1303,
+  "lon": -44.1218,
+  "exato": true,
+  "base": true
+}

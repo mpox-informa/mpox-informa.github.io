@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PR",
+  "cidade": "Umuarama",
+  "nome": "Ambulatório Municipal de Infectologia",
+  "selo": "doses",
+  "endereco": "Avenida Rio Branco, 4488",
+  "bairro": "Centro",
+  "telefone": "(44) 3906-1033",
+  "nota": "No Paraná, a vacina fica em serviços como este. O estado aguardava novas doses em dezembro: ligue antes.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2023",
+  "cnes": "9578234",
+  "lat": -23.7666,
+  "lon": -53.3106,
+  "exato": true,
+  "base": true
+}

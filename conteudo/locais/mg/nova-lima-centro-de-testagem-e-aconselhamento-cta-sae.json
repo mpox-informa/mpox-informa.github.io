@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Nova Lima",
+  "nome": "Centro de Testagem e Aconselhamento (CTA/SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Campos Sales, 118",
+  "bairro": "Centro",
+  "telefone": "(31) 3180-6084",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2025",
+  "cnes": "8061629",
+  "lat": -19.986,
+  "lon": -43.8449,
+  "exato": true,
+  "base": true
+}

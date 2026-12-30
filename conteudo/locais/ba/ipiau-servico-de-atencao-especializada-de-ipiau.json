@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Ipiaú",
+  "nome": "Serviço de Atenção Especializada de Ipiaú",
+  "selo": "doses",
+  "endereco": "Rua Altino Cerqueira",
+  "bairro": "Democracia",
+  "telefone": "(73) 3531-3566",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "9071636",
+  "lat": -14.1293,
+  "lon": -39.752,
+  "exato": true,
+  "base": true
+}

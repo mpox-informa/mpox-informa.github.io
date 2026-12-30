@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "São Lourenço",
+  "nome": "Serviço de Assistência Especializada DST AIDS São Lourenço",
+  "selo": "referencia",
+  "endereco": "Rua Madame Schimdth, 28",
+  "bairro": "Federal",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2025",
+  "cnes": "6435793",
+  "lat": -22.1166,
+  "lon": -45.0533,
+  "exato": true,
+  "base": true
+}

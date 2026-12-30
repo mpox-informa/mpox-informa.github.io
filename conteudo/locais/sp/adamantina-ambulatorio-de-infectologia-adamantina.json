@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Adamantina",
+  "nome": "Ambulatório de Infectologia Adamantina",
+  "selo": "referencia",
+  "endereco": "Alameda Fernão Dias, 111",
+  "bairro": "Centro",
+  "telefone": "(18) 3502-3165",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6514278",
+  "lat": -21.6901,
+  "lon": -51.0697,
+  "exato": true,
+  "base": true
+}

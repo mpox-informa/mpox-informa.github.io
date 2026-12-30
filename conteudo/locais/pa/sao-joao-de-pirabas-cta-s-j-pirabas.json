@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "São João de Pirabas",
+  "nome": "CTA S J Pirabas",
+  "selo": "referencia",
+  "endereco": "Avenida São Pedro",
+  "bairro": "Alto da Colina",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2023",
+  "cnes": "7663706",
+  "lat": -0.77,
+  "lon": -47.175,
+  "exato": true,
+  "base": true
+}

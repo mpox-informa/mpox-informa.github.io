@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "AM",
+  "cidade": "Itacoatiara",
+  "nome": "Serviço de Atendimento Especializado SAE",
+  "selo": "referencia",
+  "endereco": "Rua Afonso de Carvalho",
+  "bairro": "Colônia",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "4272439",
+  "lat": -3.1423,
+  "lon": -58.4524,
+  "exato": true,
+  "base": true
+}

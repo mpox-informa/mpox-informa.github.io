@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Paragominas",
+  "nome": "SAE/CTA Paragominas",
+  "selo": "referencia",
+  "endereco": "Rua São Marcos",
+  "bairro": "Camboatan II",
+  "telefone": "(91) 3729-3238",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "6520839",
+  "lat": -3.0055,
+  "lon": -47.3487,
+  "exato": true,
+  "base": true
+}

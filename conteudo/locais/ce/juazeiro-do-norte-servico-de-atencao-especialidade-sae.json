@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "CE",
+  "cidade": "Juazeiro do Norte",
+  "nome": "Serviço de Atenção Especialidade SAE",
+  "selo": "referencia",
+  "endereco": "Rua São Pedro, 1950",
+  "bairro": "Santa Tereza",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "7423039",
+  "lat": -7.2149,
+  "lon": -39.3265,
+  "exato": true,
+  "base": true
+}

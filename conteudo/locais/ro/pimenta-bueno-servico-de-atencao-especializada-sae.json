@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RO",
+  "cidade": "Pimenta Bueno",
+  "nome": "Serviço de Atenção Especializada (SAE)",
+  "selo": "referencia",
+  "endereco": "Rua Pinheiro Machado, 316",
+  "bairro": "Pioneiros",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2024",
+  "cnes": "7168187",
+  "lat": -11.672,
+  "lon": -61.1838,
+  "exato": true,
+  "base": true
+}

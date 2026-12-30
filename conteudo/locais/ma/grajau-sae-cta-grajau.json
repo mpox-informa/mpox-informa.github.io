@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Grajaú",
+  "nome": "SAE/CTA Grajaú",
+  "selo": "referencia",
+  "endereco": "Rua das Verbenias",
+  "bairro": "Canoeiro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "4584201",
+  "lat": -5.8137,
+  "lon": -46.1462,
+  "exato": false,
+  "base": true
+}

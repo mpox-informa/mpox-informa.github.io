@@ -1,0 +1,10 @@
+{
+  "situacao": "publicado",
+  "nome": "Escola de Enfermagem da Universidade Federal da Bahia",
+  "logo": "img/marcas/enfermagem-ufba.webp",
+  "papel": "Realização",
+  "url": "https://enfermagem.ufba.br/",
+  "quem_somos": true,
+  "pesquisa": true,
+  "ordem": 2
+}

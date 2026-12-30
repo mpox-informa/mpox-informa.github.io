@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SC",
+  "cidade": "São Miguel do Oeste",
+  "nome": "SAE/CTA São Miguel do Oeste SC",
+  "selo": "referencia",
+  "endereco": "Rua Almirante Barroso, 305",
+  "bairro": "Centro",
+  "telefone": "(49) 3631-2002",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "04/2026",
+  "cnes": "7806205",
+  "lat": -26.727,
+  "lon": -53.5166,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PE",
+  "cidade": "Palmares",
+  "nome": "SAE/CTA",
+  "selo": "referencia",
+  "endereco": "Rua Maria Veronica de Melo",
+  "bairro": "São Sebastião",
+  "telefone": "(81) 3661-6910",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2025",
+  "cnes": "7573138",
+  "lat": -8.6887,
+  "lon": -35.5972,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Nova Europa",
+  "nome": "Centro de Saúde III Dr. Álvaro Bruce Mallio",
+  "selo": "referencia",
+  "endereco": "Rua Rodrigues Alves, 50",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -21.7765,
+  "lon": -48.5705,
+  "exato": false,
+  "base": true
+}

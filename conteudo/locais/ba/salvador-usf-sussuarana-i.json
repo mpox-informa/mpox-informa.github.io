@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "USF Sussuarana I",
+  "selo": "exame",
+  "endereco": "Rua Santíssima Trindade",
+  "bairro": "Sussuarana",
+  "telefone": "(71) 3202-0882",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "2972093",
+  "lat": -12.9298,
+  "lon": -38.448,
+  "exato": true,
+  "base": true
+}

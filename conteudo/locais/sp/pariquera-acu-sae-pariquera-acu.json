@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Pariquera-Açu",
+  "nome": "SAE Pariquera Acu",
+  "selo": "referencia",
+  "endereco": "Rua Pedro Bonne, 400",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2026",
+  "cnes": "8079579",
+  "lat": -24.7157,
+  "lon": -47.8797,
+  "exato": true,
+  "base": true
+}

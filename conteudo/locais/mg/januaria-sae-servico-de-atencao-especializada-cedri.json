@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MG",
+  "cidade": "Januária",
+  "nome": "SAE Serviço de Atenção Especializada Cedri",
+  "selo": "referencia",
+  "endereco": "Avenida Marechal Teodoro da Fonseca, 193",
+  "bairro": "Centro",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "06/2026",
+  "cnes": "0175137",
+  "lat": -15.4902,
+  "lon": -44.3638,
+  "exato": true,
+  "base": true
+}

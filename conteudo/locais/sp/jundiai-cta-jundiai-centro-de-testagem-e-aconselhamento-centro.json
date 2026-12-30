@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Jundiaí",
+  "nome": "CTA Jundiaí Centro de Testagem e Aconselhamento Centro",
+  "selo": "referencia",
+  "endereco": "R Palmira Cervi Barbaro, 91",
+  "bairro": "Hortolândia",
+  "telefone": "(11) 4586-2402",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "09/2026",
+  "cnes": "7226152",
+  "lat": -23.1652,
+  "lon": -46.9083,
+  "exato": true,
+  "base": true
+}

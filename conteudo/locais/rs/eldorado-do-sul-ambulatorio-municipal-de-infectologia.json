@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Eldorado do Sul",
+  "nome": "Ambulatório Municipal de Infectologia",
+  "selo": "referencia",
+  "endereco": "Avenida Nestor Jardim Filho, 1000",
+  "bairro": "Chácara",
+  "telefone": "(51) 98585-3976",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "03/2026",
+  "cnes": "9185917",
+  "lat": -29.9874,
+  "lon": -51.313,
+  "exato": true,
+  "base": true
+}

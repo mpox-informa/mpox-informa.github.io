@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UPA 24h Brotas",
+  "selo": "exame",
+  "endereco": "Rua Jardim Madalena, 461",
+  "bairro": "Brotas",
+  "telefone": "(71) 2180-2539",
+  "nota": "Coleta o exame de mpox. Atendimento 24 horas.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2026",
+  "cnes": "7986076",
+  "lat": -12.9865,
+  "lon": -38.4818,
+  "exato": true,
+  "base": true
+}

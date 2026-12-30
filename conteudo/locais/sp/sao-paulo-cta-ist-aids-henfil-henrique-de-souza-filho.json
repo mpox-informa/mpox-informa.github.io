@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "nome": "CTA IST AIDS Henfil Henrique de Souza Filho",
+  "selo": "referencia",
+  "endereco": "Rua do Tesouro, 39",
+  "bairro": "Centro Histórico",
+  "telefone": "(11) 3241-1627",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "02/2025",
+  "cnes": "2752042",
+  "lat": -23.5482,
+  "lon": -46.6342,
+  "exato": true,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Andradina",
+  "nome": "SAE/CTA Andradina",
+  "selo": "referencia",
+  "endereco": "Rua Goiás",
+  "bairro": "Jardim Alvorada",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "6605028",
+  "lat": -20.9053,
+  "lon": -51.3857,
+  "exato": true,
+  "base": true
+}

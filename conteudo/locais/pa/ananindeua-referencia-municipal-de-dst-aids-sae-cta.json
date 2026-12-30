@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Ananindeua",
+  "nome": "Referência Municipal de DST AIDS SAE CTA",
+  "selo": "referencia",
+  "endereco": "Rua Cláudio Sanders, 1520",
+  "bairro": "Maguari",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "05/2026",
+  "cnes": "5562740",
+  "lat": -1.366,
+  "lon": -48.3738,
+  "exato": true,
+  "base": true
+}

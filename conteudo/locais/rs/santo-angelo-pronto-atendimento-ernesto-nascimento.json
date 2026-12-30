@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "RS",
+  "cidade": "Santo Ângelo",
+  "nome": "Pronto Atendimento Ernesto Nascimento",
+  "selo": "referencia",
+  "endereco": "R. 22 de março s/nº, Centro",
+  "bairro": "",
+  "telefone": "",
+  "nota": "Cadastro de 2022. Ligue ou confirme na secretaria antes de ir.",
+  "fonte": "Ministério da Saúde",
+  "url": "",
+  "conferido": "05/2022",
+  "cnes": "",
+  "lat": -28.3001,
+  "lon": -54.2668,
+  "exato": false,
+  "base": true
+}

@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Feira de Santana",
+  "nome": "Ambulatório de Infectologia",
+  "selo": "doses",
+  "endereco": "Rua Prof Fernando S Paulo, 911",
+  "bairro": "São João",
+  "telefone": "",
+  "nota": "A cidade está entre as 36 que recebem as primeiras doses. Ligue antes: o serviço chama e agenda quem tem indicação.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "8020221",
+  "lat": -12.2474,
+  "lon": -38.9527,
+  "exato": true,
+  "base": true
+}

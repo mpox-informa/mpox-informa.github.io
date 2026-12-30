@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "SP",
+  "cidade": "Araras",
+  "nome": "SAE/CTA Enfermeira Adalgisa dos Santos Gonçalves Araras",
+  "selo": "referencia",
+  "endereco": "Rua Francisco Paulo Russo, 119",
+  "bairro": "Centro",
+  "telefone": "(19) 3544-2064",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "6758029",
+  "lat": -22.3554,
+  "lon": -47.3793,
+  "exato": true,
+  "base": true
+}

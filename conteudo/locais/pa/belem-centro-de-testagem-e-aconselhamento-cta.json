@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "PA",
+  "cidade": "Belém",
+  "nome": "Centro de Testagem e Aconselhamento (CTA)",
+  "selo": "referencia",
+  "endereco": "Travessa Rui Barbosa, 1059",
+  "bairro": "Reduto",
+  "telefone": "(91) 3241-7207",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "08/2025",
+  "cnes": "2332949",
+  "lat": -1.451,
+  "lon": -48.4886,
+  "exato": true,
+  "base": true
+}

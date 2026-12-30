@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MT",
+  "cidade": "Ribeirão Cascalheira",
+  "nome": "SAE Dr Dionysio Carvalho Netto",
+  "selo": "referencia",
+  "endereco": "Rua Manoel de Barros Silva, 703",
+  "bairro": "Tangará",
+  "telefone": "",
+  "nota": "Confirme antes se é o serviço que cuida de HIV e IST.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "11/2025",
+  "cnes": "2916495",
+  "lat": -12.9296,
+  "lon": -51.821,
+  "exato": true,
+  "base": true
+}

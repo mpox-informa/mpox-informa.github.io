@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MA",
+  "cidade": "Barra do Corda",
+  "nome": "SAE/CTA de Barra do Corda",
+  "selo": "referencia",
+  "endereco": "Rua Luzia Milhomem",
+  "bairro": "Nsa Sra das Dores",
+  "telefone": "",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "07/2022",
+  "cnes": "0993174",
+  "lat": -5.5144,
+  "lon": -45.2373,
+  "exato": true,
+  "base": true
+}

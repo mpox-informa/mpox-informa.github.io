@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "MS",
+  "cidade": "Paranaíba",
+  "nome": "SAE Serviço Ambulatorial Especializado",
+  "selo": "doses",
+  "endereco": "Travessa Ceres Garcia Gomes, 80",
+  "bairro": "Centro",
+  "telefone": "(67) 3669-0084",
+  "nota": "O estado aplica a vacina nos SAE desta cidade. Ligue antes para agendar.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2025",
+  "cnes": "6596207",
+  "lat": -19.6773,
+  "lon": -51.1873,
+  "exato": true,
+  "base": true
+}

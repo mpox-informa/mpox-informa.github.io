@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "nome": "UBS Dr César de Araújo",
+  "selo": "exame",
+  "endereco": "Rua Manoel Quaresma, 8",
+  "bairro": "Boca do Rio",
+  "telefone": "(71) 3202-0724",
+  "nota": "Coleta o exame de mpox. Segunda a sexta, 8h às 16h, exceto feriados.",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "12/2026",
+  "cnes": "0004766",
+  "lat": -12.9791,
+  "lon": -38.433,
+  "exato": true,
+  "base": true
+}

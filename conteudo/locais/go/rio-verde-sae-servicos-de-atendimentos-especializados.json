@@ -1,0 +1,19 @@
+{
+  "situacao": "publicado",
+  "uf": "GO",
+  "cidade": "Rio Verde",
+  "nome": "SAE Serviços de Atendimentos Especializados",
+  "selo": "referencia",
+  "endereco": "Rua Comendador Leão, 101",
+  "bairro": "Vila Moraes",
+  "telefone": "(64) 3620-2401",
+  "nota": "",
+  "fonte": "CNES",
+  "url": "",
+  "conferido": "10/2026",
+  "cnes": "5052262",
+  "lat": -17.803,
+  "lon": -50.936,
+  "exato": true,
+  "base": true
+}
