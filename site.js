@@ -1,6 +1,16 @@
 (function(){
-var m=document.querySelector('.abre'),n=document.querySelector('.menu');
-if(m)m.addEventListener('click',function(){var o=n.classList.toggle('on');m.setAttribute('aria-expanded',o);m.textContent=o?'Fechar':'Menu'});
+// menu: grupos abrem no clique, no teclado e, no computador, ao passar o mouse
+var m=document.querySelector('.abre'),n=document.querySelector('.menu'),gs=[].slice.call(document.querySelectorAll('.menu .grupo')),largo=window.matchMedia('(min-width:1160px)');
+function abre(g,o){g.classList.toggle('on',o);g.querySelector('button').setAttribute('aria-expanded',o)}
+function so(g){gs.forEach(function(x){if(x!==g)abre(x,false)})}
+gs.forEach(function(g){var b=g.querySelector('button'),t;
+b.addEventListener('click',function(){var o=!g.classList.contains('on')||g.dataset.passou==='1';g.dataset.passou='';so(g);abre(g,o)});
+g.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&largo.matches){clearTimeout(t);so(g);if(!g.classList.contains('on')){g.dataset.passou='1';abre(g,true)}}});
+g.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'&&largo.matches)t=setTimeout(function(){g.dataset.passou='';abre(g,false)},180)});
+g.addEventListener('focusout',function(e){if(largo.matches&&e.relatedTarget&&!g.contains(e.relatedTarget))abre(g,false)})});
+document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var g=document.querySelector('.menu .grupo.on');if(g&&largo.matches){abre(g,false);if(g.contains(document.activeElement))g.querySelector('button').focus()}else if(n.classList.contains('on')){m.click();m.focus()}});
+document.addEventListener('click',function(e){if(largo.matches&&!e.target.closest('.grupo'))so()});
+if(m)m.addEventListener('click',function(){var o=n.classList.toggle('on');m.setAttribute('aria-expanded',o);m.textContent=o?'Fechar':'Menu';if(o){var q=n.querySelector('.aqui');if(q)abre(q.parentNode,true)}});
 document.querySelectorAll('.sel').forEach(function(s){s.querySelector('button').addEventListener('click',function(){var v=s.querySelector('select');if(v.value)location.href=v.value;else v.focus()})});
 // dica dos gráficos e do mapa
 document.querySelectorAll('[data-dicas]').forEach(function(g){var d=document.createElement('div');d.className='dica';g.appendChild(d);

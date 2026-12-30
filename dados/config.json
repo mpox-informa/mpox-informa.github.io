@@ -1,6 +1,6 @@
 {
  "nome": "Mpox Informa",
- "rascunho": true,
+ "buscadores": false,
  "email_correcao": "cuidadodehomens@gmail.com",
  "repositorio": "mpox-informa/mpox-informa.github.io",
  "formulario": "https://forms.gle/vfynb4VniZYaCMg79",

@@ -19,7 +19,8 @@ Site com informações sobre mpox no Brasil, com fonte e data em cada informaç�
 
 - Sem fonte, não entra. Se não deu para confirmar, a página diz que não foi confirmado.
 - Nunca colocar aqui respostas da pesquisa, dados de pacientes ou senhas: este repositório é público.
-- `rascunho: true` em `dados/config.json` mostra o aviso de teste e esconde o site dos buscadores.
+- `buscadores: false` em `dados/config.json` esconde o site do Google. Mude para `true` para ele aparecer nas buscas.
+- As ilustrações ficam em `img/artes/`. O menu é a lista `MENU` em `tools/construir.py`.
 
 Mapa: @svg-maps/brazil (CC BY 4.0). Fontes: Fira Sans (OFL).
 
