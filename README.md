@@ -49,7 +49,7 @@ Tudo aqui é público, inclusive fichas em revisão e o histórico. Nada de dado
 
 ## Contador de acessos
 
-`functions/api/conta.js` soma visitas, páginas vistas e cliques (pesquisa, WhatsApp, telefone, mapa) em um banco D1 da Cloudflare, `mpox-informa-acessos`, ligado ao projeto com o nome `DB`. Só totais por dia: sem cookie, IP ou identificação. Os números aparecem em `/painel`; no rodapé, a partir de 100 visitas.
+`functions/api/conta.js` soma visitas, páginas vistas e cliques (pesquisa, WhatsApp, telefone, mapa) em um banco D1 da Cloudflare, `mpox-informa-acessos`, ligado ao projeto com o nome `DB`. Só totais por dia: sem cookie, IP ou identificação. Os números aparecem em `/painel` e no rodapé de todas as páginas.
 
 ## Vacinômetro
 

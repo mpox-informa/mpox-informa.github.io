@@ -59,10 +59,10 @@ def pagina(nome,titulo,desc,corpo,corrige=True,extra=''):
     uf=next((e['uf'].lower() for e in UF if arq(e)==nome),None); a=contorno(uf) if uf else ARTE[nome]() if nome in ARTE else ''
     if '<div class="titulo">' in corpo: corpo=corpo.replace('<div class="titulo"><div class="w">',f'<div class="titulo{" tem" if a else ""}"><div class="w">{trilha(nome,titulo) if nome!="404.html" else ""}<div class="tt">',1); corpo=re.sub(r'</div></div>(\s*<section)',lambda m:f'</div>{a}</div></div>'+m[1],corpo,count=1)
     if corrige and nome not in ('index.html','pesquisa.html'): corpo+=convite
-    ra=not CF['buscadores'] or nome=='painel.html'
+    ra=(not CF['buscadores'] and nome not in CF.get('liberadas',[])) or nome=='painel.html'
     h=f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(titulo)}</title><meta name="description" content="{esc(desc)}">{'<meta name="robots" content="noindex">' if ra else ''}
+<title>{esc(titulo)}</title><meta name="description" content="{esc(desc)}">{'<meta name="robots" content="noindex">' if ra else ''}{f'<meta name="google-site-verification" content="{CF["google"]}">' if nome=='index.html' and CF.get('google') else ''}
 <meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:image" content="{CF['endereco']}img/compartilhar.jpg"><meta name="theme-color" content="#430f3a">
 <link rel="icon" href="img/icone.svg" type="image/svg+xml"><link rel="stylesheet" href="{ver("estilo.css")}"></head><body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -342,7 +342,7 @@ pq=''.join(f'<li><b>{esc(a)}: {esc(b)}</b><p>{esc(c[0].upper()+c[1:])}.</p></li>
 rv=''.join(f'<li><b>{esc(a)}</b><p>{esc(b)}</p></li>' for a,b in REV)
 pagina('painel.html','Área da equipe','Como a equipe atualiza o Mpox Informa.',f"""
 <div class="titulo"><div class="w"><h1>Área da equipe</h1><p>Para quem cuida do conteúdo. Site montado pela última vez em {agora:%d/%m/%Y, às %Hh%M} (horário da Bahia).</p></div></div>
-<section><div class="w duas"><div><h2>Editar o site</h2><p style="margin-top:1rem">Abra o painel, entre com o e-mail que recebeu o convite e escolha no menu o que quer mudar. Depois de salvar, o site se atualiza em cerca de 2 minutos.</p><p><a class="b" href="{PN}" target="_blank" rel="noopener">Abrir o painel</a></p><p class="fonte">Sem convite? Peça a quem coordena o site.</p></div>
+<section><div class="w duas"><div><h2>Editar o site</h2><p style="margin-top:1rem">O conteúdo é editado no Pages CMS, um serviço externo (app.pagescms.org). Só entra quem recebeu convite. Este site não tem cadastro e nunca pede senha. Depois de salvar, o site se atualiza em cerca de 2 minutos.</p><p><a class="b" href="{PN}" target="_blank" rel="noopener">Ir para o Pages CMS</a></p><p class="fonte">Sem convite? Peça a quem coordena o site.</p></div>
 <div><h2>Como publicar</h2><ol style="margin-top:1rem"><li>Abra a seção e crie uma ficha nova, ou abra uma que já existe.</li><li>Preencha tudo, com o link da fonte. Deixe a situação em <b>Aguardando revisão</b> e salve.</li><li>Outra pessoa abre o link, confere e muda para <b>Publicado</b>.</li><li>Olhe o resultado no site. Se não apareceu, veja a lista abaixo.</li></ol></div></div></section>
 <section class="lil"><div class="w duas"><div><h2>Precisa de ajuste</h2><p style="margin-top:1rem">Fichas marcadas como publicadas que ficaram fora do site.</p>{f'<ul class="risco">{pq}</ul>' if pq else '<p><b>Nenhuma. Está tudo certo.</b></p>'}</div><div><h2>Aguardando revisão</h2><p style="margin-top:1rem">Fichas prontas para outra pessoa conferir.</p>{f'<ul class="risco">{rv}</ul>' if rv else '<p><b>Nenhuma no momento.</b></p>'}</div></div></section>
 <section id="acessos"><div class="w"><div class="cab"><h2>Acessos</h2><p id="ac-st" role="status">Carregando os números.</p></div><div id="ac"></div><p class="fonte" style="margin-top:1rem">Uma visita é uma pessoa abrindo o site em uma aba, mesmo que veja várias páginas. Quem volta outro dia conta de novo. Só guardamos totais por dia, sem cookie, IP ou qualquer identificação. Clique na pesquisa não é o mesmo que resposta enviada: esse número está no Google Forms.</p></div></section>

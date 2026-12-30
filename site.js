@@ -93,7 +93,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 var R=document.getElementById('visitas'),A=document.getElementById('ac');
 fetch(U).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(x){
 if(!x.ligado)throw 0;
-if(R&&x.visitas.total>=100){R.textContent=F(x.visitas.total)+' visitas desde '+D(x.desde);R.hidden=false}
+if(R&&x.visitas.total){var q=(x.cliques.filter(function(r){return r.nome==='pesquisa'})[0]||{total:0}).total,pl=function(n,a,b){return F(n)+' '+(n===1?a:b)};R.innerHTML='<b>'+pl(x.visitas.total,'visita','visitas')+'</b> e <b>'+pl(q,'clique','cliques')+'</b> na pesquisa desde '+D(x.desde);R.hidden=false}
 if(!A)return;
 var N=JSON.parse(A.dataset.n),C={pesquisa:'Abrir o formulário da pesquisa',whatsapp:'Compartilhar no WhatsApp',ligar:'Ligar para um serviço',mapa:'Ver um local no mapa'};
 function tab(t,l,n){return '<div><h3>'+t+'</h3>'+(l.length?'<table><thead><tr><th></th><th class="n">Hoje</th><th class="n">30 dias</th><th class="n">Total</th></tr></thead><tbody>'+l.map(function(r){return '<tr><td>'+(n[r.nome]||r.nome).replace(/</g,'&lt;')+'</td><td class="n">'+F(r.hoje)+'</td><td class="n">'+F(r.mes)+'</td><td class="n">'+F(r.total)+'</td></tr>'}).join('')+'</tbody></table>':'<p>Ainda sem registro.</p>')+'</div>'}
