@@ -33,17 +33,20 @@ O GitHub guarda os arquivos. A Cloudflare percebe a mudança no `main`, roda `py
 
 ## 3. Rotina de cada dia
 
-Faça nesta ordem e pare quando acabar.
+**A prioridade é a vacina: onde tem, para quem, em que dia e horário, e onde acabou.** A pessoa abre o site para saber aonde ir. Faça nesta ordem e pare quando acabar.
 
-1. **Leia o estado atual:** `dados/brasil.json`, `dados/vacinometro.json`, as fichas de `conteudo/noticias/` e a Área da equipe.
-2. **Números do país e dos estados:** Painel Mpox (seção 5).
-3. **Vacinômetro:** painéis do Ministério (seção 6). Pode ser a cada 7 dias.
-4. **Ministério da Saúde e Anvisa:** nota técnica, remessa de vacina, mudança de regra.
-5. **Secretarias estaduais e capitais:** vacina, locais, exame e casos. Comece por SP, RJ, CE, MG, DF e BA. Faça uns 7 estados por dia, para completar os 27 em 4 dias.
-6. **Notícias:** no máximo 2 por dia, só se mudarem algo para quem lê.
-7. **Relatos de visitantes:** na Área da equipe, veja os locais com "não tem", "não atende" ou "endereço errado". Você não telefona: liste para os alunos ligarem.
-8. **Prazos:** rode `python3 tools/verificar.py`. Ele lista o que venceu.
-9. **Prepare a entrega** (seção 7) e **escreva o relatório** (seção 9).
+1. **Leia o estado atual:** as fichas de `conteudo/estados/`, `conteudo/locais/` e `conteudo/noticias/`, e a Área da equipe.
+2. **Disponibilidade da vacina:** procure nas prefeituras e secretarias quem começou, parou, ficou sem dose, recebeu remessa ou mudou local, horário ou público. Comece por SP, RJ, CE, DF, MG, PB, BA e PE e pelas capitais. Faça uns 7 estados por dia, para completar os 27 em 4 dias. Atualize `vacina` do estado e a ficha do local.
+3. **Datas que vencem:** corrija texto com dia que já passou, como "vacina em 4 e 5 de janeiro".
+4. **Relatos de visitantes:** na Área da equipe, veja os locais com "não tem", "não atende" ou "endereço errado". Você não telefona: liste para os alunos ligarem.
+5. **Ministério da Saúde e Anvisa:** nota técnica, remessa de vacina, mudança de regra.
+6. **Números de casos:** só do Painel Mpox do Ministério (seção 5), para o país e os estados. Pode ser a cada 7 dias. Não precisa procurar balanço de cada secretaria.
+7. **Vacinômetro:** painéis do Ministério (seção 6). Pode ser a cada 7 dias.
+8. **Notícias:** no máximo 2 por dia, de preferência sobre vacina, e só se mudarem algo para quem lê.
+9. **Prazos:** rode `python3 tools/verificar.py`. Ele lista o que venceu.
+10. **Prepare a entrega** (seção 7) e **escreva o relatório** (seção 9).
+
+Não existe um painel nacional com o estoque de cada posto. Só diga que um local tem vacina quando a prefeitura, a secretaria ou o próprio serviço disser, sempre com a data.
 
 ### Ordem de confiança das fontes
 
