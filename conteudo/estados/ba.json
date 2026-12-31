@@ -5,18 +5,18 @@
   "populacao": 14889472,
   "ministerio": 108,
   "secretaria": {
-    "casos": 79,
-    "data": "2026-12-16",
+    "casos": 97,
+    "data": "2026-12-21",
     "fonte": "Governo da Bahia, com dados da Sesab",
-    "url": "https://www.ba.gov.br/noticias/386634/bahia-ocupa-a-8-posicao-no-pais-em-casos-de-mpox-em-2026",
+    "url": "https://www.ba.gov.br/noticias/386740/bahia-recebe-novas-doses-de-vacina-contra-mpox-e-reforca-vigilancia-em-periodo-de-grande-circulacao-de-pessoas",
     "oficial": true
   },
   "vacina": {
-    "texto": "As primeiras doses vão para 36 municípios, na capital e no interior. Não há vacinação aberta: o serviço de referência identifica, chama e agenda quem tem indicação, começando por pessoas vivendo com HIV e imunidade muito baixa. Se você acha que se encaixa, ligue para o serviço onde já é acompanhado ou para o mais perto de você. Em Salvador, a prefeitura também faz busca ativa.",
+    "texto": "O estado recebeu mais 1.000 frascos em 22/12. Não há vacinação aberta: o serviço de referência identifica, chama e agenda quem tem indicação. Primeiro vão pessoas vivendo com HIV e CD4 abaixo de 200. Quem tem de 18 a 49 anos e teve contato de alto risco também pode ter indicação. Os demais grupos, como usuários de PrEP, só recebem se sobrarem doses. Se você acha que se encaixa, ligue para o serviço onde já é acompanhado ou para o mais perto de você.",
     "locais": [],
-    "data": "2026-12-18",
+    "data": "2026-12-23",
     "fonte": "Governo da Bahia",
-    "url": "https://www.ba.gov.br/noticias/386634/bahia-ocupa-a-8-posicao-no-pais-em-casos-de-mpox-em-2026",
+    "url": "https://www.ba.gov.br/noticias/386740/bahia-recebe-novas-doses-de-vacina-contra-mpox-e-reforca-vigilancia-em-periodo-de-grande-circulacao-de-pessoas",
     "nivel": "oficial"
   },
   "teste": {
