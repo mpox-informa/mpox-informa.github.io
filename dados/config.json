@@ -1,12 +1,9 @@
 {
  "nome": "Mpox Informa",
- "buscadores": false,
+ "buscadores": true,
  "email_correcao": "cuidadodehomens@gmail.com",
  "repositorio": "mpox-informa/mpox-informa.github.io",
  "formulario": "https://forms.gle/vfynb4VniZYaCMg79",
  "endereco": "https://mpox-informa.pages.dev/",
- "google": "LdkI7Ov8uwGOV7Ey4HNeNP8DincgVOmxhBBBHvgjK_8",
- "liberadas": [
-  "pesquisa.html"
- ]
+ "google": "LdkI7Ov8uwGOV7Ey4HNeNP8DincgVOmxhBBBHvgjK_8"
 }

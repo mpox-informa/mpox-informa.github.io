@@ -61,10 +61,11 @@ def pagina(nome,titulo,desc,corpo,corrige=True,extra=''):
     uf=next((e['uf'].lower() for e in UF if arq(e)==nome),None); a=contorno(uf) if uf else ARTE[nome]() if nome in ARTE else ''
     if '<div class="titulo">' in corpo: corpo=corpo.replace('<div class="titulo"><div class="w">',f'<div class="titulo{" tem" if a else ""}"><div class="w">{trilha(nome,titulo) if nome!="404.html" else ""}<div class="tt">',1); corpo=re.sub(r'</div></div>(\s*<section)',lambda m:f'</div>{a}</div></div>'+m[1],corpo,count=1)
     if corrige and nome not in ('index.html','pesquisa.html'): corpo+=convite
-    ra=(not CF['buscadores'] and nome not in CF.get('liberadas',[])) or nome=='painel.html'
+    ra=not CF['buscadores'] or nome in('painel.html','404.html')
+    url=CF['endereco']+('' if nome=='index.html' else nome[:-5])
     h=f'''<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(titulo)}</title><meta name="description" content="{esc(desc)}">{'<meta name="robots" content="noindex">' if ra else ''}{f'<meta name="google-site-verification" content="{CF["google"]}">' if nome=='index.html' and CF.get('google') else ''}
+<title>{esc(titulo)}</title><meta name="description" content="{esc(desc)}">{'<meta name="robots" content="noindex">' if ra else f'<link rel="canonical" href="{url}">'}{f'<meta name="google-site-verification" content="{CF["google"]}">' if nome=='index.html' and CF.get('google') else ''}
 <meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:image" content="{CF['endereco']}img/compartilhar.jpg"><meta name="theme-color" content="#430f3a">
 <link rel="icon" href="img/icone.svg" type="image/svg+xml"><link rel="stylesheet" href="{ver("estilo.css")}"></head><body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -357,4 +358,6 @@ pagina('404.html','Página não encontrada','Página não encontrada.',f'<div cl
 NOMES={f[:-5]:re.search(r'<title>([^<:]*)',open(f'{R}/{f}',encoding='utf-8').read())[1].strip() for f in sorted(os.listdir(R)) if f.endswith('.html') and f not in('404.html','painel.html')}; NOMES['index']='Página inicial'
 os.makedirs(f'{R}/functions',exist_ok=True); open(f'{R}/functions/_locais.js','w',encoding='utf-8').write('// gerado por tools/construir.py\nexport const LOCAIS = '+json.dumps([o['id'] for o in LO])+'\nexport const REVISTOS = '+json.dumps({o['id']:o['visto'] for o in LO if o['visto']})+'\n'); open(f'{R}/functions/_paginas.js','w',encoding='utf-8').write('// gerado por tools/construir.py\nexport const PAGINAS = '+json.dumps(list(NOMES))+'\n')
 q=f'{R}/painel.html'; h=open(q,encoding='utf-8').read(); open(q,'w',encoding='utf-8').write(h.replace('<div id="ac"></div>',f'<div id="ac" data-n="{esc(json.dumps(NOMES,ensure_ascii=False))}"></div>'))
+open(f'{R}/sitemap.xml','w',encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{CF["endereco"]}{"" if n=="index" else n}</loc></url>\n' for n in NOMES)+'</urlset>\n')
+open(f'{R}/robots.txt','w',encoding='utf-8').write(f'User-agent: *\nDisallow: /api/\nDisallow: /conteudo/\nDisallow: /tools/\n\nSitemap: {CF["endereco"]}sitemap.xml\n')
 print('ok',len([f for f in os.listdir(R) if f.endswith('.html')]),'páginas')

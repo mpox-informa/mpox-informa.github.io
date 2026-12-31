@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /api/
+Disallow: /conteudo/
+Disallow: /tools/
+
+Sitemap: https://mpox-informa.pages.dev/sitemap.xml

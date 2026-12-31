@@ -202,11 +202,11 @@ Se nada mudou: "Conferi as fontes e não há novidade", com a lista do que foi c
 - Escreva "mpox" em minúsculas e "pessoas vivendo com HIV".
 - Vacina: lembre sempre que é para grupos definidos e que a pessoa deve ligar antes.
 
-## 11. Situação em 30/12/2026
+## 11. Situação em 31/12/2026
 
-- O Google marcou o endereço como "página enganosa". Parece alarme falso. O pedido de revisão foi enviado em 30/12. **Não envie outro pedido** e não mude a estrutura do site enquanto não houver resposta.
-- Até o alerta cair, divulgue o link direto do formulário, e não o do site.
-- Só a página da pesquisa está liberada para aparecer na busca do Google. As outras serão liberadas pelo Nilo.
+- O alerta de "página enganosa" do Google caiu em 31/12. O link do site já pode ser divulgado: https://mpox-informa.pages.dev/pesquisa é o melhor para a pesquisa.
+- O site está liberado para a busca do Google. Só a Área da equipe fica de fora.
+- Se o alerta voltar, avise o Nilo na hora e não envie pedido de revisão por conta própria.
 - Regra atual da vacina: Nota Técnica Conjunta 493/2026, de 17/12, com prioridade para pessoas vivendo com HIV e CD4 abaixo de 200. Ela substituiu a que dizia abaixo de 100.
 - 239 locais vieram de uma lista do Ministério de 2022 e precisam de conferência por telefone.
 - Quem somos mostra só as instituições de realização. Parceria e apoio esperam autorização.
