@@ -1,5 +1,5 @@
 {
- "suspeitos": 4807,
+ "suspeitos": 5572,
  "perfil": {
   "casos": 3379,
   "data": "2026-12-22",
@@ -24,12 +24,12 @@
   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
  },
  "ano": 2026,
- "confirmados": 3563,
- "provaveis": 121,
+ "confirmados": 3775,
+ "provaveis": 124,
  "obitos": 6,
- "dados_ate": "2026-12-28",
- "painel_atualizado": "2026-12-29",
- "lido_em": "2026-12-30",
+ "dados_ate": "2026-12-30",
+ "painel_atualizado": "2026-12-30",
+ "lido_em": "2026-12-31",
  "fonte": "Painel Mpox, Ministério da Saúde",
  "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
  "semana_1": "2026-01-04",
@@ -41,7 +41,7 @@
   13,
   15,
   15,
-  38,
+  37,
   31,
   19,
   15,
@@ -80,10 +80,11 @@
   234,
   346,
   452,
-  535,
-  392,
-  422,
-  324,
-  90
+  538,
+  394,
+  425,
+  391,
+  203,
+  28
  ]
 }

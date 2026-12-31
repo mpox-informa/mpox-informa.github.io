@@ -3,13 +3,13 @@
   "nome": "Alagoas",
   "em": "em",
   "populacao": 3221128,
-  "ministerio": 6,
+  "ministerio": 16,
   "secretaria": {
-    "casos": 12,
-    "data": "2026-12-25",
-    "fonte": "Secretaria da Saúde de Alagoas",
-    "url": "https://www.saude.al.gov.br/boletim-epidemiologico-monkeypox/",
-    "oficial": true
+    "casos": 28,
+    "data": "2026-12-30",
+    "fonte": "Francês News, citando a Sesau",
+    "url": "https://francesnews.com.br/post/2026/12/31/51452-mpox-alagoas-chega-a-28-casos-e-193-notificacoes",
+    "oficial": false
   },
   "vacina": {
     "texto": "Nos casos de prevenção, a vacina é aplicada nos Serviços de Assistência Especializada (SAE), que entram em contato com seus pacientes para agendar: não é preciso ir por conta própria. Depois de uma exposição de alto risco, a aplicação é no CRIE de Alagoas, após avaliação.",

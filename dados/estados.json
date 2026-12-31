@@ -32,13 +32,13 @@
   "nome": "Alagoas",
   "em": "em",
   "populacao": 3221128,
-  "ministerio": 6,
+  "ministerio": 16,
   "secretaria": {
-   "casos": 12,
-   "data": "2026-12-25",
-   "fonte": "Secretaria da Saúde de Alagoas",
-   "url": "https://www.saude.al.gov.br/boletim-epidemiologico-monkeypox/",
-   "oficial": true
+   "casos": 28,
+   "data": "2026-12-30",
+   "fonte": "Francês News, citando a Sesau",
+   "url": "https://francesnews.com.br/post/2026/12/31/51452-mpox-alagoas-chega-a-28-casos-e-193-notificacoes",
+   "oficial": false
   },
   "vacina": {
    "texto": "Nos casos de prevenção, a vacina é aplicada nos Serviços de Assistência Especializada (SAE), que entram em contato com seus pacientes para agendar: não é preciso ir por conta própria. Depois de uma exposição de alto risco, a aplicação é no CRIE de Alagoas, após avaliação.",
@@ -106,7 +106,7 @@
   "nome": "Bahia",
   "em": "na",
   "populacao": 14889472,
-  "ministerio": 82,
+  "ministerio": 108,
   "secretaria": {
    "casos": 79,
    "data": "2026-12-16",
@@ -139,7 +139,7 @@
   "nome": "Ceará",
   "em": "no",
   "populacao": 9302211,
-  "ministerio": 503,
+  "ministerio": 552,
   "secretaria": null,
   "vacina": {
    "texto": "Em Fortaleza, a vigilância chama diretamente quem teve contato com um caso e informa local e data. A partir de janeiro, a prefeitura prevê incluir pessoas vivendo com HIV ou aids, usuários de PrEP e técnicos de laboratório, no serviço onde já são acompanhados. Os postos não aplicam, mas cadastram interessados para doses que sobrarem.",
@@ -166,7 +166,7 @@
   "nome": "Distrito Federal",
   "em": "no",
   "populacao": 3009996,
-  "ministerio": 155,
+  "ministerio": 165,
   "secretaria": {
    "casos": 171,
    "data": "2026-12-22",
@@ -222,7 +222,7 @@
   "nome": "Goiás",
   "em": "em",
   "populacao": 7495033,
-  "ministerio": 58,
+  "ministerio": 57,
   "secretaria": {
    "casos": 41,
    "data": "2026-12-22",
@@ -247,7 +247,7 @@
   "nome": "Maranhão",
   "em": "no",
   "populacao": 7024557,
-  "ministerio": 80,
+  "ministerio": 86,
   "secretaria": null,
   "vacina": {
    "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu 500 frascos em dezembro. Ainda não encontramos a lista de serviços por cidade.",
@@ -284,7 +284,7 @@
   "nome": "Mato Grosso do Sul",
   "em": "em",
   "populacao": 2946317,
-  "ministerio": 57,
+  "ministerio": 61,
   "secretaria": {
    "casos": 35,
    "data": "2026-12-10",
@@ -309,7 +309,7 @@
   "nome": "Minas Gerais",
   "em": "em",
   "populacao": 21460311,
-  "ministerio": 157,
+  "ministerio": 163,
   "secretaria": {
    "casos": 77,
    "data": "2026-12-01",
@@ -337,7 +337,7 @@
   "nome": "Pará",
   "em": "no",
   "populacao": 8756324,
-  "ministerio": 28,
+  "ministerio": 31,
   "secretaria": null,
   "vacina": {
    "texto": "Em Belém, a prefeitura informou que usou todas as doses que recebeu e espera uma nova remessa. Quando há doses, a aplicação costuma ser no Centro de Testagem e Aconselhamento (CTA).",
@@ -361,7 +361,7 @@
   "nome": "Paraíba",
   "em": "na",
   "populacao": 4182828,
-  "ministerio": 117,
+  "ministerio": 132,
   "secretaria": {
    "casos": 140,
    "data": "2026-12-28",
@@ -389,7 +389,7 @@
   "nome": "Paraná",
   "em": "no",
   "populacao": 11952456,
-  "ministerio": 39,
+  "ministerio": 40,
   "secretaria": null,
   "vacina": {
    "texto": "A vacina não é aplicada nas UBS, e sim nos Centros de Orientação e Aconselhamento (COA) e nos Serviços de Atenção Especializada em HIV/Aids (SAE), para grupos específicos. O Paraná ficou fora da remessa de 18/12 e aguardava novas doses, então ligue antes.",
@@ -411,13 +411,13 @@
   "nome": "Pernambuco",
   "em": "em",
   "populacao": 9583176,
-  "ministerio": 67,
+  "ministerio": 82,
   "secretaria": {
-   "casos": 54,
-   "data": "2026-12-22",
-   "fonte": "Secretaria de Saúde de Pernambuco",
-   "url": "https://portal.saude.pe.gov.br/saude-de-pernambuco-reune-profissionais-da-rede-de-urgencia-e-emergencia-para-qualificar-o-atendimento-aos-casos-de-mpox-no-estado/",
-   "oficial": true
+   "casos": 62,
+   "data": "2026-12-28",
+   "fonte": "BR104, citando a SES-PE",
+   "url": "https://www.br104.com.br/pernambuco/cidades/todos-62-casos-confirmados-mpox-pernambuco-sao-de-homens",
+   "oficial": false
   },
   "vacina": {
    "texto": "O estado recebeu 250 doses em novembro e mais 180 em 29/12, para grupos prioritários. Quem se encaixa deve falar com o serviço onde já é acompanhado. Caruaru, Gravatá e Vitória de Santo Antão estão entre as cidades que receberam. O programa estadual de imunização informa pelo telefone (81) 3184-4000.",
@@ -439,7 +439,7 @@
   "nome": "Piauí",
   "em": "no",
   "populacao": 3392617,
-  "ministerio": 38,
+  "ministerio": 43,
   "secretaria": {
    "casos": 42,
    "data": "2026-12-28",
@@ -464,14 +464,14 @@
   "nome": "Rio de Janeiro",
   "em": "no",
   "populacao": 17225410,
-  "ministerio": 943,
+  "ministerio": 958,
   "secretaria": null,
   "vacina": {
-   "texto": "Em 14/12, só a capital e Niterói vacinavam, para grupos prioritários. O estado recebeu nova remessa em 19/12, então pergunte também na sua cidade. Na capital, a prefeitura informou cinco unidades em novembro. Confirme antes de ir, porque a oferta depende do estoque.",
+   "texto": "Campos dos Goytacazes começou em 30/12, para pessoas vivendo com HIV e CD4 abaixo de 200. A primeira dose é no Centro de Doenças Infecto-Parasitárias (CDIP), também em 4 e 5 de janeiro, das 9h às 17h. Quem não é paciente do CDIP leva encaminhamento médico e exame de CD4 dos últimos seis meses. A capital e Niterói já vacinavam em dezembro. Nas outras cidades, pergunte à secretaria de saúde. Confirme antes de ir, porque a oferta depende do estoque.",
    "locais": [],
-   "data": "2026-12-14",
-   "fonte": "A Voz da Serra",
-   "url": "http://avozdaserra.com.br/noticias/mpox-estado-registra-terceira-morte-e-vacinacao-ainda-nao-chegou-ao-interior",
+   "data": "2026-12-28",
+   "fonte": "O Fluminense, citando a Prefeitura de Campos",
+   "url": "https://ofluminense.com.br/campos-vacinacao-mpox-cdip-30-dezembro-2026/",
    "nivel": "imprensa"
   },
   "teste": null,
@@ -511,7 +511,7 @@
   "nome": "Rio Grande do Sul",
   "em": "no",
   "populacao": 11233317,
-  "ministerio": 69,
+  "ministerio": 75,
   "secretaria": {
    "casos": 53,
    "data": "2026-12-21",
@@ -579,7 +579,7 @@
   "nome": "Santa Catarina",
   "em": "em",
   "populacao": 8312759,
-  "ministerio": 84,
+  "ministerio": 94,
   "secretaria": {
    "casos": 56,
    "data": "2026-12-21",
@@ -604,7 +604,7 @@
   "nome": "São Paulo",
   "em": "em",
   "populacao": 46179008,
-  "ministerio": 1111,
+  "ministerio": 1142,
   "secretaria": {
    "casos": 1108,
    "data": "2026-12-30",
@@ -613,12 +613,12 @@
    "oficial": true
   },
   "vacina": {
-   "texto": "Na capital, a vacina é aplicada conforme a disponibilidade de doses nos Serviços de Atenção Especializada (SAE), no CRT DST/Aids e nos CRIE. O estado enviou doses a todas as regiões em 21/12: nas outras cidades, a aplicação é em serviços especializados, e cada município organiza a sua.",
+   "texto": "Na capital, a primeira dose acabou nos 17 Serviços de Atenção Especializada (SAE) em 29/12. No mesmo dia, o estado liberou mais 200 frascos, previstos para uso a partir de 30/12 nos SAE e no CRIE do Emílio Ribas. Ligue antes de ir ou veja a disponibilidade no site De Olho na Fila, da prefeitura. Nas outras cidades, cada município define onde aplica.",
    "locais": [],
-   "data": "2026-12-22",
-   "fonte": "Governo de São Paulo",
-   "url": "https://www.agenciasp.sp.gov.br/saude/mpox-tire-suas-duvidas-sobre-vacinacao-sintomas-e-prevencao/",
-   "nivel": "oficial"
+   "data": "2026-12-29",
+   "fonte": "TV Sim Brasil, citando as secretarias de saúde do estado e da capital",
+   "url": "https://tvsimbrasil.com.br/sp/sao-paulo/saude/noticia/2026/12/29/sp-libera-200-frascos-vacina-mpox-falta-capital",
+   "nivel": "imprensa"
   },
   "teste": null,
   "link": {
@@ -651,7 +651,7 @@
   "nome": "Tocantins",
   "em": "no",
   "populacao": 1595994,
-  "ministerio": 2,
+  "ministerio": 3,
   "secretaria": null,
   "vacina": {
    "texto": "A vacina é aplicada nos Serviços de Assistência Especializada (SAE) de Palmas, Porto Nacional, Araguaína, Gurupi e Paraíso do Tocantins.",
