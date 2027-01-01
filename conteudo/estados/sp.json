@@ -12,11 +12,11 @@
     "oficial": true
   },
   "vacina": {
-    "texto": "Na capital, a primeira dose acabou nos 17 Serviços de Atenção Especializada (SAE) em 29/12. No mesmo dia, o estado liberou mais 200 frascos, previstos para uso a partir de 30/12 nos SAE e no CRIE do Emílio Ribas. Ligue antes de ir ou veja a disponibilidade no site De Olho na Fila, da prefeitura. Nas outras cidades, cada município define onde aplica.",
+    "texto": "Na capital, quase todos os Serviços de Atenção Especializada (SAE) estão sem a primeira dose. Na noite de 31/12, só Cidade Dutra e Lapa informavam ter, e 13 dos 17 locais tinham a segunda. Isso muda todo dia: antes de ir, veja o site De Olho na Fila, da prefeitura, ou ligue. Nas outras cidades, cada município define onde aplica.",
     "locais": [],
-    "data": "2026-12-29",
-    "fonte": "TV Sim Brasil, citando as secretarias de saúde do estado e da capital",
-    "url": "https://tvsimbrasil.com.br/sp/sao-paulo/saude/noticia/2026/12/29/sp-libera-200-frascos-vacina-mpox-falta-capital",
+    "data": "2026-12-31",
+    "fonte": "mpox.ia.br, site independente com dados do De Olho na Fila",
+    "url": "https://mpox.ia.br/",
     "nivel": "imprensa"
   },
   "teste": null,
