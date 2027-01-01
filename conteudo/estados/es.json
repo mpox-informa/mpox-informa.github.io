@@ -5,18 +5,18 @@
   "populacao": 4150692,
   "ministerio": 6,
   "secretaria": {
-    "casos": 46,
-    "data": "2026-12-12",
-    "fonte": "Tempo Novo, citando a Sesa",
-    "url": "https://www.portaltemponovo.com.br/es-vai-receber-120-doses-da-vacina-contra-mpox/",
+    "casos": 59,
+    "data": "2026-12-22",
+    "fonte": "ES Brasil, citando a Sesa",
+    "url": "https://esbrasil.com.br/mpox-chega-a-59-casos-confirmados-no-es/",
     "oficial": false
   },
   "vacina": {
-    "texto": "A vacinação é com agendamento, nos Serviços de Assistência Especializada (SAE) e nos Centros de Testagem e Aconselhamento (CTA). Fale primeiro com o serviço que já acompanha você. Em 20/12, ainda não havia data de início.",
+    "texto": "O estado recebeu 120 doses em dezembro. A vacinação é com agendamento, nos Serviços de Assistência Especializada (SAE) e nos Centros de Testagem e Aconselhamento (CTA). As doses ficam congeladas até haver agendamento, então fale antes com o serviço que já acompanha você. Não achamos a data de início publicada.",
     "locais": [],
-    "data": "2026-12-20",
-    "fonte": "Tempo Novo",
-    "url": "https://www.portaltemponovo.com.br/es-vai-receber-120-doses-da-vacina-contra-mpox/",
+    "data": "2026-12-28",
+    "fonte": "ES Brasil, citando a Sesa",
+    "url": "https://esbrasil.com.br/mpox-chega-a-59-casos-confirmados-no-es/",
     "nivel": "imprensa"
   },
   "teste": null,

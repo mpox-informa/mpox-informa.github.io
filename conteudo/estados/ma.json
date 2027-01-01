@@ -6,12 +6,12 @@
   "ministerio": 86,
   "secretaria": null,
   "vacina": {
-    "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu 500 frascos em dezembro. Ainda não encontramos a lista de serviços por cidade.",
+    "texto": "O estado começou a distribuir a vacina em 21/12 para 23 cidades, entre elas Balsas. Ainda não achamos a lista completa. A aplicação é nos serviços de referência, e não nas UBS. Fale com o serviço onde você já é acompanhado para saber se tem dose e se você pode receber.",
     "locais": [],
-    "data": "2026-12-19",
-    "fonte": "Ministério da Saúde",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/maranhao/2026/dezembro/mpox-ministerio-da-saude-entrega-500-frascos-da-vacina-contra-a-mpox-ao-maranhao",
-    "nivel": "geral"
+    "data": "2026-12-26",
+    "fonte": "Diário Sul Maranhense, citando a SES-MA",
+    "url": "https://diariosulmaranhense.com.br/2026/12/26/mpox-avanca-no-maranhao-e-vacinacao-chega-a-balsas-e-outros-22-municipios/",
+    "nivel": "imprensa"
   },
   "teste": null,
   "site": "https://www.saude.ma.gov.br/",

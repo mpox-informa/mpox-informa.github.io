@@ -6,12 +6,12 @@
   "ministerio": 4,
   "secretaria": null,
   "vacina": {
-    "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu 150 frascos em 21/12, mas ainda não encontramos os locais publicados.",
+    "texto": "O estado recebeu 150 frascos em 21/12. A primeira etapa é para pessoas vivendo com HIV e CD4 abaixo de 200. Em 30/12, o local de aplicação ainda não tinha sido divulgado. Se você está nesse grupo, aguarde o contato ou fale com o serviço que já acompanha você.",
     "locais": [],
-    "data": "2026-12-21",
-    "fonte": "Ministério da Saúde",
-    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/sergipe/2026/dezembro/mpox-ministerio-da-saude-entrega-150-frascos-da-vacina-contra-a-mpox-em-sergipe",
-    "nivel": "geral"
+    "data": "2026-12-30",
+    "fonte": "Imprensa 24h, citando a SES-SE",
+    "url": "https://imprensa24h.com.br/sergipe-primeiras-doses-vacina-mpox-grupo-prioritario/",
+    "nivel": "imprensa"
   },
   "teste": null,
   "site": "https://saude.se.gov.br/",

@@ -6,11 +6,11 @@
   "ministerio": 31,
   "secretaria": null,
   "vacina": {
-    "texto": "Em Belém, a prefeitura informou que usou todas as doses que recebeu e espera uma nova remessa. Quando há doses, a aplicação costuma ser no Centro de Testagem e Aconselhamento (CTA).",
+    "texto": "O Pará ficou fora da remessa de dezembro. Em Belém, a prefeitura informou que usou todas as doses que recebeu. A imprensa noticia a previsão de 30 doses emergenciais para o estado, ainda sem data. Quando há doses em Belém, a aplicação costuma ser no Centro de Testagem e Aconselhamento (CTA). Ligue antes de ir.",
     "locais": [],
-    "data": "2026-12-29",
-    "fonte": "G1 Pará, no Jornal Passaporte, citando a Sesma",
-    "url": "https://www.jornalpassaporte.com.br/2026/12/29/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento/",
+    "data": "2027-01-01",
+    "fonte": "Estado do Pará Online",
+    "url": "https://estadodoparaonline.com/maracana-confirma-caso-de-mpox-para-soma-22-registros-da-doenca-em-2026",
     "nivel": "imprensa"
   },
   "teste": {

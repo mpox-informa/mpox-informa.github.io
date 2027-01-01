@@ -196,18 +196,18 @@
   "populacao": 4150692,
   "ministerio": 6,
   "secretaria": {
-   "casos": 46,
-   "data": "2026-12-12",
-   "fonte": "Tempo Novo, citando a Sesa",
-   "url": "https://www.portaltemponovo.com.br/es-vai-receber-120-doses-da-vacina-contra-mpox/",
+   "casos": 59,
+   "data": "2026-12-22",
+   "fonte": "ES Brasil, citando a Sesa",
+   "url": "https://esbrasil.com.br/mpox-chega-a-59-casos-confirmados-no-es/",
    "oficial": false
   },
   "vacina": {
-   "texto": "A vacinação é com agendamento, nos Serviços de Assistência Especializada (SAE) e nos Centros de Testagem e Aconselhamento (CTA). Fale primeiro com o serviço que já acompanha você. Em 20/12, ainda não havia data de início.",
+   "texto": "O estado recebeu 120 doses em dezembro. A vacinação é com agendamento, nos Serviços de Assistência Especializada (SAE) e nos Centros de Testagem e Aconselhamento (CTA). As doses ficam congeladas até haver agendamento, então fale antes com o serviço que já acompanha você. Não achamos a data de início publicada.",
    "locais": [],
-   "data": "2026-12-20",
-   "fonte": "Tempo Novo",
-   "url": "https://www.portaltemponovo.com.br/es-vai-receber-120-doses-da-vacina-contra-mpox/",
+   "data": "2026-12-28",
+   "fonte": "ES Brasil, citando a Sesa",
+   "url": "https://esbrasil.com.br/mpox-chega-a-59-casos-confirmados-no-es/",
    "nivel": "imprensa"
   },
   "teste": null,
@@ -250,12 +250,12 @@
   "ministerio": 86,
   "secretaria": null,
   "vacina": {
-   "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu 500 frascos em dezembro. Ainda não encontramos a lista de serviços por cidade.",
+   "texto": "O estado começou a distribuir a vacina em 21/12 para 23 cidades, entre elas Balsas. Ainda não achamos a lista completa. A aplicação é nos serviços de referência, e não nas UBS. Fale com o serviço onde você já é acompanhado para saber se tem dose e se você pode receber.",
    "locais": [],
-   "data": "2026-12-19",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/maranhao/2026/dezembro/mpox-ministerio-da-saude-entrega-500-frascos-da-vacina-contra-a-mpox-ao-maranhao",
-   "nivel": "geral"
+   "data": "2026-12-26",
+   "fonte": "Diário Sul Maranhense, citando a SES-MA",
+   "url": "https://diariosulmaranhense.com.br/2026/12/26/mpox-avanca-no-maranhao-e-vacinacao-chega-a-balsas-e-outros-22-municipios/",
+   "nivel": "imprensa"
   },
   "teste": null,
   "link": null,
@@ -340,11 +340,11 @@
   "ministerio": 31,
   "secretaria": null,
   "vacina": {
-   "texto": "Em Belém, a prefeitura informou que usou todas as doses que recebeu e espera uma nova remessa. Quando há doses, a aplicação costuma ser no Centro de Testagem e Aconselhamento (CTA).",
+   "texto": "O Pará ficou fora da remessa de dezembro. Em Belém, a prefeitura informou que usou todas as doses que recebeu. A imprensa noticia a previsão de 30 doses emergenciais para o estado, ainda sem data. Quando há doses em Belém, a aplicação costuma ser no Centro de Testagem e Aconselhamento (CTA). Ligue antes de ir.",
    "locais": [],
-   "data": "2026-12-29",
-   "fonte": "G1 Pará, no Jornal Passaporte, citando a Sesma",
-   "url": "https://www.jornalpassaporte.com.br/2026/12/29/belem-registra-15-casos-de-mpox-em-2026-veja-onde-buscar-atendimento/",
+   "data": "2027-01-01",
+   "fonte": "Estado do Pará Online",
+   "url": "https://estadodoparaonline.com/maracana-confirma-caso-de-mpox-para-soma-22-registros-da-doenca-em-2026",
    "nivel": "imprensa"
   },
   "teste": {
@@ -635,12 +635,12 @@
   "ministerio": 4,
   "secretaria": null,
   "vacina": {
-   "texto": "Procure o serviço de referência onde você já é acompanhado. A vacina não é aplicada nas UBS. O estado recebeu 150 frascos em 21/12, mas ainda não encontramos os locais publicados.",
+   "texto": "O estado recebeu 150 frascos em 21/12. A primeira etapa é para pessoas vivendo com HIV e CD4 abaixo de 200. Em 30/12, o local de aplicação ainda não tinha sido divulgado. Se você está nesse grupo, aguarde o contato ou fale com o serviço que já acompanha você.",
    "locais": [],
-   "data": "2026-12-21",
-   "fonte": "Ministério da Saúde",
-   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias-para-os-estados/sergipe/2026/dezembro/mpox-ministerio-da-saude-entrega-150-frascos-da-vacina-contra-a-mpox-em-sergipe",
-   "nivel": "geral"
+   "data": "2026-12-30",
+   "fonte": "Imprensa 24h, citando a SES-SE",
+   "url": "https://imprensa24h.com.br/sergipe-primeiras-doses-vacina-mpox-grupo-prioritario/",
+   "nivel": "imprensa"
   },
   "teste": null,
   "link": null,
