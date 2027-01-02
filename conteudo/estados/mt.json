@@ -5,13 +5,20 @@
   "populacao": 3950330,
   "ministerio": 10,
   "secretaria": {
-    "casos": 7,
-    "data": "2026-12-15",
-    "fonte": "Muvuca Popular, citando a SES-MT",
-    "url": "https://www.muvucapopular.com.br/2026/12/23/casos-de-mpox-chegam-a-nove-em-mato-grosso-e-ministerio-da-saude-reforca-alerta-para-festas-de-fim-de-ano/",
+    "casos": 8,
+    "data": "2026-12-22",
+    "fonte": "Primeira Página, citando a SES-MT",
+    "url": "https://primeirapagina.com.br/saude/mato-grosso-registra-8-casos-de-mpox-investiga-outras-22-suspeitas-e-segue-sem-registro-de-mortes/",
     "oficial": false
   },
-  "vacina": null,
+  "vacina": {
+    "texto": "Até 22/12, o estado aplicava a vacina só em quem teve contato com um caso confirmado, depois de avaliação médica. Rondonópolis recebeu 10 doses. Cuiabá informou em 1º/1/2027 que ainda não tinha recebido. Teve contato com alguém com mpox? Procure um serviço de saúde o quanto antes.",
+    "locais": [],
+    "data": "2027-01-01",
+    "fonte": "JB News (Cuiabá) e Primeira Página (estado)",
+    "url": "https://jbnews.com.br/cuiaba-confirma-quatro-casos-de-mpox-todos-curados-mas-ainda-nao-recebeu-vacina-diz-deisi-veja-o-video/",
+    "nivel": "imprensa"
+  },
   "teste": null,
   "site": "https://www.saude.mt.gov.br/",
   "link": null

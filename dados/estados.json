@@ -268,13 +268,20 @@
   "populacao": 3950330,
   "ministerio": 10,
   "secretaria": {
-   "casos": 7,
-   "data": "2026-12-15",
-   "fonte": "Muvuca Popular, citando a SES-MT",
-   "url": "https://www.muvucapopular.com.br/2026/12/23/casos-de-mpox-chegam-a-nove-em-mato-grosso-e-ministerio-da-saude-reforca-alerta-para-festas-de-fim-de-ano/",
+   "casos": 8,
+   "data": "2026-12-22",
+   "fonte": "Primeira Página, citando a SES-MT",
+   "url": "https://primeirapagina.com.br/saude/mato-grosso-registra-8-casos-de-mpox-investiga-outras-22-suspeitas-e-segue-sem-registro-de-mortes/",
    "oficial": false
   },
-  "vacina": null,
+  "vacina": {
+   "texto": "Até 22/12, o estado aplicava a vacina só em quem teve contato com um caso confirmado, depois de avaliação médica. Rondonópolis recebeu 10 doses. Cuiabá informou em 1º/1/2027 que ainda não tinha recebido. Teve contato com alguém com mpox? Procure um serviço de saúde o quanto antes.",
+   "locais": [],
+   "data": "2027-01-01",
+   "fonte": "JB News (Cuiabá) e Primeira Página (estado)",
+   "url": "https://jbnews.com.br/cuiaba-confirma-quatro-casos-de-mpox-todos-curados-mas-ainda-nao-recebeu-vacina-diz-deisi-veja-o-video/",
+   "nivel": "imprensa"
+  },
   "teste": null,
   "link": null,
   "site": "https://www.saude.mt.gov.br/"
@@ -441,14 +448,14 @@
   "populacao": 3392617,
   "ministerio": 43,
   "secretaria": {
-   "casos": 42,
-   "data": "2026-12-28",
-   "fonte": "ConectaPiauí, citando a Sesapi",
-   "url": "https://conectapiaui.com.br/noticia/saude/piaui-registra-42-casos-confirmados-de-mpox-em-2026-aponta-sesapi-24619.html",
+   "casos": 51,
+   "data": "2027-01-01",
+   "fonte": "Lupa1, citando a Sesapi",
+   "url": "https://lupa1.com.br/noticias/saude/mpox-no-piaui-casos-confirmados-sobem-para-51-teresina-tem-44-86915.html",
    "oficial": false
   },
   "vacina": {
-   "texto": "Em Teresina, a vacina é aplicada no CRIE do Hospital Infantil Lucídio Portella. A partir de 4/1/2027, também nos Centros de Testagem e Aconselhamento (CTA). Nas outras cidades, é preciso solicitar pela rede do município.",
+   "texto": "Em Teresina, a vacina é aplicada no CRIE do Hospital Infantil Lucídio Portella. A partir de 4/1/2027, também nos Centros de Testagem e Aconselhamento (CTA). Nas outras cidades, é preciso solicitar pelo CTA ou pela rede do município. A prioridade é de quem vive com HIV e tem CD4 abaixo de 200; os outros grupos entram conforme as doses.",
    "locais": [],
    "data": "2026-12-29",
    "fonte": "Portal O Dia",
@@ -613,9 +620,9 @@
    "oficial": true
   },
   "vacina": {
-   "texto": "Na capital, quase todos os Serviços de Atenção Especializada (SAE) estão sem a primeira dose. Na noite de 31/12, só Cidade Dutra e Lapa informavam ter, e 13 dos 17 locais tinham a segunda. Isso muda todo dia: antes de ir, veja o site De Olho na Fila, da prefeitura, ou ligue. Nas outras cidades, cada município define onde aplica.",
+   "texto": "Na capital, quase todos os Serviços de Atenção Especializada (SAE) estão sem a primeira dose. Na noite de 1º/1, só Cidade Dutra e Lapa informavam ter, e 14 dos 17 locais tinham a segunda. Isso muda todo dia: antes de ir, veja o site De Olho na Fila, da prefeitura, ou ligue. Nas outras cidades, cada município define onde aplica.",
    "locais": [],
-   "data": "2026-12-31",
+   "data": "2027-01-01",
    "fonte": "mpox.ia.br, site independente com dados do De Olho na Fila",
    "url": "https://mpox.ia.br/",
    "nivel": "imprensa"

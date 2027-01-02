@@ -12,9 +12,9 @@
     "oficial": true
   },
   "vacina": {
-    "texto": "Na capital, quase todos os Serviços de Atenção Especializada (SAE) estão sem a primeira dose. Na noite de 31/12, só Cidade Dutra e Lapa informavam ter, e 13 dos 17 locais tinham a segunda. Isso muda todo dia: antes de ir, veja o site De Olho na Fila, da prefeitura, ou ligue. Nas outras cidades, cada município define onde aplica.",
+    "texto": "Na capital, quase todos os Serviços de Atenção Especializada (SAE) estão sem a primeira dose. Na noite de 1º/1, só Cidade Dutra e Lapa informavam ter, e 14 dos 17 locais tinham a segunda. Isso muda todo dia: antes de ir, veja o site De Olho na Fila, da prefeitura, ou ligue. Nas outras cidades, cada município define onde aplica.",
     "locais": [],
-    "data": "2026-12-31",
+    "data": "2027-01-01",
     "fonte": "mpox.ia.br, site independente com dados do De Olho na Fila",
     "url": "https://mpox.ia.br/",
     "nivel": "imprensa"

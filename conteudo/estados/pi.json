@@ -5,14 +5,14 @@
   "populacao": 3392617,
   "ministerio": 43,
   "secretaria": {
-    "casos": 42,
-    "data": "2026-12-28",
-    "fonte": "ConectaPiauí, citando a Sesapi",
-    "url": "https://conectapiaui.com.br/noticia/saude/piaui-registra-42-casos-confirmados-de-mpox-em-2026-aponta-sesapi-24619.html",
+    "casos": 51,
+    "data": "2027-01-01",
+    "fonte": "Lupa1, citando a Sesapi",
+    "url": "https://lupa1.com.br/noticias/saude/mpox-no-piaui-casos-confirmados-sobem-para-51-teresina-tem-44-86915.html",
     "oficial": false
   },
   "vacina": {
-    "texto": "Em Teresina, a vacina é aplicada no CRIE do Hospital Infantil Lucídio Portella. A partir de 4/1/2027, também nos Centros de Testagem e Aconselhamento (CTA). Nas outras cidades, é preciso solicitar pela rede do município.",
+    "texto": "Em Teresina, a vacina é aplicada no CRIE do Hospital Infantil Lucídio Portella. A partir de 4/1/2027, também nos Centros de Testagem e Aconselhamento (CTA). Nas outras cidades, é preciso solicitar pelo CTA ou pela rede do município. A prioridade é de quem vive com HIV e tem CD4 abaixo de 200; os outros grupos entram conforme as doses.",
     "locais": [],
     "data": "2026-12-29",
     "fonte": "Portal O Dia",
